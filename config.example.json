@@ -1,0 +1,92 @@
+{
+  "_readme": "Copy this file to config.json (setup.sh does it for you). config.json is gitignored. Every value here is a fake placeholder. Keys starting with an underscore are comments and are ignored.",
+
+  "demo_mode": false,
+  "_demo_mode": "true runs the whole app on the fictional data in demo-data/ (no network, no Claude calls). You can also run: CC_DEMO=1 python3 server/app_server.py",
+
+  "profile": {
+    "name": "Alex",
+    "about": "A second-year business student recruiting for finance internships.",
+    "_help": "name is shown in the greeting. about is given to Claude when it writes your morning brief."
+  },
+
+  "timezone": "America/New_York",
+  "_timezone": "IANA time zone name. Decides what 'today' means for the daily build.",
+
+  "port": 4747,
+  "repo_url": "https://github.com/thiergavin-spec/command-center",
+  "_repo_url": "Used for the 'Report an incorrect answer' links in IB Prep. Point it at your fork if you have one.",
+
+  "weather": {
+    "city": "Springfield",
+    "lat": 39.78,
+    "lon": -89.65,
+    "unit": "fahrenheit",
+    "_help": "Optional. Leave city empty to hide the weather chip. Only these coordinates are sent to Open-Meteo (free, no key). unit: fahrenheit or celsius."
+  },
+
+  "watchlist": ["AAPL", "MSFT"],
+  "_watchlist": "Extra tickers shown on the Markets tab (Yahoo Finance symbols).",
+
+  "calendars": [
+    {
+      "name": "Course calendar (example)",
+      "kind": "ics",
+      "url": "https://example.com/calendar/PRIVATE-TOKEN/basic.ics",
+      "deadline_feed": false,
+      "enabled": false
+    },
+    {
+      "name": "Learning-system feed (example)",
+      "kind": "ics",
+      "url": "https://example.com/feed/PRIVATE-TOKEN.ics",
+      "deadline_feed": true,
+      "enabled": false
+    }
+  ],
+  "_calendars": "Secret iCal feed URLs (Google Calendar: Settings > your calendar > 'Secret address in iCal format'). Treat the URL like a password. deadline_feed: true keeps only items whose title ends in '- Due' and files them under School deadlines. Set enabled to true to use an entry.",
+
+  "connector_calendars": [
+    { "id": "you@example.com", "name": "Personal" }
+  ],
+  "_connector_calendars": "Optional. Calendars read through the Claude Google Calendar connector by the morning-brief step. id is the calendar ID. Leave [] if you do not use the connector.",
+
+  "weekly_outreach_goal": 5,
+  "speak_briefing": false,
+  "_speak_briefing": "true reads the 3-sentence voice briefing aloud after each build (macOS 'say').",
+
+  "ib_prep": {
+    "ready_by": "",
+    "_help": "YYYY-MM-DD target date for the IB Prep pace planner. Empty = 90 days from today. You can also change it inside the app."
+  },
+
+  "folders": {
+    "_help": "Used by the /tidy and /project slash commands. Paths may start with ~ or $HOME. /tidy only ever MOVES files (nothing is deleted) and asks you to approve a plan first.",
+    "root": "~/Documents",
+    "layout": ["01 School", "02 Projects", "03 Career", "04 Personal", "05 Archive"],
+    "routes": [
+      { "folder": "01 School", "match": ["syllabus", "lecture", "homework", "assignment", "problem set", "exam"] },
+      { "folder": "02 Projects", "match": ["proposal", "roadmap", "spec", "prototype"] },
+      { "folder": "03 Career", "match": ["resume", "cover letter", "offer", "interview", "networking"] },
+      { "folder": "04 Personal", "match": ["receipt", "invoice", "tax", "insurance", "lease"] }
+    ],
+    "scan": ["~/Downloads", "~/Desktop"],
+    "review_folder": "_Review",
+    "archive_folder": "05 Archive",
+    "archive_older_than": "2026-08-01",
+    "screenshots_folder": "04 Personal/Screenshots",
+    "rename_garbage_names": true,
+    "never_touch": ["*.app", ".*", "~$*", "*.tmp", "git repositories"],
+    "project_roots": ["~/Documents"],
+    "_project_roots": "/project NAME looks for a folder called NAME under each of these (or pass a full folder path). Add cloud-drive folders here if you like."
+  },
+  "_folders": "root: where your files should end up. layout: the top-level folders under root. routes: keyword hints for where a file belongs. scan: folders /tidy cleans. review_folder: junk and ambiguous files go here (inside the same root), never to the trash. archive_older_than: files last modified before this date go under archive_folder.",
+
+  "tab_groups": [
+    { "name": "Docs", "color": "blue", "match": ["docs.google.com", "drive.google.com"] },
+    { "name": "Code", "color": "green", "match": ["github.com"] },
+    { "name": "Network", "color": "purple", "match": ["linkedin.com"] },
+    { "name": "Mail", "color": "red", "match": ["mail.google.com"] }
+  ],
+  "_tab_groups": "Rules for the optional Chrome extension in scripts/chrome-tab-groups/. A tab joins a group when its URL contains any 'match' text. Colors: grey, blue, red, yellow, green, pink, purple, cyan, orange. After editing run: python3 scripts/chrome-tab-groups/sync_rules.py"
+}

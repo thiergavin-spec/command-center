@@ -1,0 +1,33 @@
+name: Bug report
+description: Something in Command Center is not working
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, what you saw instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. ...\n2. ..."
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      description: macOS version, Chrome version, Python version
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant log lines
+      description: "From logs/ (build-*.log, app_server.log). Remove calendar URLs, tokens and any personal details before pasting."
+      render: text
+  - type: checkboxes
+    id: demo
+    attributes:
+      label: Does it also happen in demo mode (CC_DEMO=1)?
+      options:
+        - label: Yes, it also happens in demo mode

@@ -1,0 +1,200 @@
+{
+ "comps": {
+  "core": "Trading comparables value a company using the multiples at which similar public companies trade. You choose peers, gather and clean their financials, compute multiples such as EV/EBITDA, and apply a representative range to the target's metric.",
+  "model": "The market has already priced similar businesses. If peers trade at 10x EBITDA, a target with similar growth, margins and risk should trade near 10x. Differences in growth, margin and risk are what push it above or below the median.",
+  "example": {
+   "setup": "Peers trade at 9x, 10x, 11x and 12x EV/EBITDA. The target has $200mm EBITDA, $350mm debt, $150mm cash and 80mm diluted shares.",
+   "steps": [
+    "Median multiple = 10.5x, so EV = 10.5 x 200 = $2,100mm.",
+    "Equity value = 2,100 - 350 + 150 = $1,900mm.",
+    "Implied price = 1,900 / 80 = $23.75."
+   ],
+   "answer": "Implied value is about $23.75 per share at the median."
+  },
+  "questions": [
+   "Walk me through a comparable companies analysis.",
+   "How do you select comparable companies?",
+   "A comp trades at 25x while the others are 10-12x. What do you do?"
+  ],
+  "mistakes": [
+   "Including peers that are not truly comparable just to have a bigger set.",
+   "Mixing LTM and NTM or different fiscal year ends without calendarizing.",
+   "Using the mean when outliers distort it."
+  ],
+  "reading": [
+   {
+    "title": "Breaking Into Wall Street: Valuation tutorials",
+    "url": "https://breakingintowallstreet.com/kb/valuation/"
+   },
+   {
+    "title": "Mergers & Inquisitions: IB interview questions and answers",
+    "url": "https://mergersandinquisitions.com/investment-banking-interview-questions-and-answers/"
+   },
+   {
+    "title": "Rosenbaum & Pearl, Investment Banking: Valuation, LBOs, and M&A, Chapter 1 (comparable companies analysis)",
+    "url": ""
+   }
+  ],
+  "check": [
+   {
+    "q": "The preferred central measure for comps is usually:",
+    "options": [
+     "Mean",
+     "Median",
+     "Maximum"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Calendarization aligns:",
+    "options": [
+     "Fiscal year ends",
+     "Tax rates",
+     "Share classes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Comps are chosen mainly on:",
+    "options": [
+     "Industry, size, growth and margin",
+     "Ticker length",
+     "Headquarters"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "precedents": {
+  "core": "Precedent transactions value a company using the multiples paid in past acquisitions of similar businesses. They embed a control premium and the buyer's expected synergies, so they usually exceed trading multiples.",
+  "model": "Comps tell you what a minority stake trades at; precedents tell you what buyers actually paid for control. The difference is the premium for control and synergies.",
+  "example": {
+   "setup": "Three recent deals for similar targets were done at 11x, 12x and 13x EBITDA. The target has $150mm EBITDA.",
+   "steps": [
+    "Use the 12x median: EV = 12 x 150 = $1,800mm.",
+    "Compare with trading comps at 10x (EV $1,500mm).",
+    "The $300mm gap reflects the control premium and synergies."
+   ],
+   "answer": "Precedent-implied EV is $1,800mm, above the trading-implied $1,500mm."
+  },
+  "questions": [
+   "Why are precedent multiples usually higher than trading multiples?",
+   "What are the steps in a precedent transactions analysis?",
+   "How do deal timing and market conditions affect precedents?"
+  ],
+  "mistakes": [
+   "Using stale deals from a very different market cycle.",
+   "Ignoring that a strategic buyer paid for synergies the target cannot deliver to others.",
+   "Mixing deals of very different size or business mix."
+  ],
+  "reading": [
+   {
+    "title": "Wall Street Prep: Precedent transaction analysis",
+    "url": "https://www.wallstreetprep.com/knowledge/precedent-transaction-analysis/"
+   },
+   {
+    "title": "Macabacus: Precedent transactions",
+    "url": "https://macabacus.com/valuation/precedent-transactions"
+   },
+   {
+    "title": "Breaking Into Wall Street: Valuation tutorials",
+    "url": "https://breakingintowallstreet.com/kb/valuation/"
+   }
+  ],
+  "check": [
+   {
+    "q": "Precedents typically reflect:",
+    "options": [
+     "A control premium",
+     "A minority discount",
+     "Zero premium"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which is usually higher?",
+    "options": [
+     "Trading multiple",
+     "Precedent multiple",
+     "They are identical"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "An old precedent is less useful because:",
+    "options": [
+     "Market conditions changed",
+     "Math changes",
+     "Taxes disappear"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "multiples": {
+  "core": "Different industries are valued on different multiples. EV/EBITDA is the default for stable operating businesses; EV/Revenue for unprofitable growth companies; P/E, P/B and P/TBV for banks; P/FFO or NAV for REITs; EV/EBITDAX and reserves for oil and gas.",
+  "model": "Pick the metric that best captures how the business creates value and that is comparable across peers. Always pair enterprise-value multiples with operating metrics and equity-value multiples with per-share or net-income metrics.",
+  "example": {
+   "setup": "A bank has $5bn of net income and an equity value of $60bn.",
+   "steps": [
+    "P/E = 60 / 5 = 12x.",
+    "EV/EBITDA is not used because debt (deposits) is an operating input for a bank.",
+    "P/TBV would also be standard."
+   ],
+   "answer": "Use P/E and P/TBV for banks, not EV/EBITDA."
+  },
+  "questions": [
+   "Which multiple would you use for a mature industrial company? A bank? A REIT?",
+   "Why must the numerator and denominator be consistent?",
+   "Why would you use EV/Revenue?"
+  ],
+  "mistakes": [
+   "Pairing equity value with EBITDA, or EV with net income.",
+   "Using EV/EBITDA for banks.",
+   "Comparing multiples across companies with very different growth without adjusting."
+  ],
+  "reading": [
+   {
+    "title": "Breaking Into Wall Street: Valuation tutorials",
+    "url": "https://breakingintowallstreet.com/kb/valuation/"
+   },
+   {
+    "title": "Mergers & Inquisitions: IB interview questions and answers",
+    "url": "https://mergersandinquisitions.com/investment-banking-interview-questions-and-answers/"
+   },
+   {
+    "title": "Macabacus: Enterprise and equity values",
+    "url": "https://macabacus.com/valuation/dcf-enterprise-equity-values"
+   }
+  ],
+  "check": [
+   {
+    "q": "Banks are valued mainly on:",
+    "options": [
+     "EV/EBITDA",
+     "P/E and P/TBV",
+     "EV/Revenue"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "EV pairs with:",
+    "options": [
+     "Net income",
+     "EBITDA",
+     "Book value per share"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "EV/Revenue helps when a company is:",
+    "options": [
+     "Highly profitable",
+     "Unprofitable but growing",
+     "A bank"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "three-statements": {
+  "read": true,
+  "check": true,
+  "reviewed": true
+ },
+ "statement-links": {
+  "read": true,
+  "check": true,
+  "reviewed": false
+ },
+ "flow-throughs": {
+  "read": true,
+  "check": true,
+  "reviewed": false
+ },
+ "working-capital": {
+  "read": true,
+  "check": true,
+  "reviewed": false
+ },
+ "ev-bridge": {
+  "read": true,
+  "check": true,
+  "reviewed": true
+ },
+ "diluted-shares": {
+  "read": true,
+  "check": true,
+  "reviewed": false
+ },
+ "ev-inclusions": {
+  "read": true,
+  "check": true,
+  "reviewed": false
+ },
+ "comps": {
+  "read": true,
+  "check": true,
+  "reviewed": false
+ },
+ "multiples": {
+  "read": true,
+  "check": true,
+  "reviewed": false
+ },
+ "precedents": {
+  "read": true,
+  "check": true,
+  "reviewed": false
+ },
+ "ufcf": {
+  "read": true,
+  "check": true,
+  "reviewed": false
+ },
+ "wacc": {
+  "read": true,
+  "check": true,
+  "reviewed": false
+ },
+ "sources-uses": {
+  "read": true,
+  "check": true,
+  "reviewed": false
+ },
+ "returns": {
+  "read": true,
+  "check": true,
+  "reviewed": false
+ },
+ "accretion-dilution": {
+  "read": true,
+  "check": true,
+  "reviewed": false
+ },
+ "story": {
+  "read": true,
+  "check": true,
+  "reviewed": false
+ },
+ "shortcuts": {
+  "read": true,
+  "check": true,
+  "reviewed": false
+ }
+}

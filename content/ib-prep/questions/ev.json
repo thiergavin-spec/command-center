@@ -1,0 +1,391 @@
+[
+ {
+  "id": "ev-001",
+  "sub": "ev-bridge",
+  "diff": "basic",
+  "type": "concept",
+  "q": "What is the difference between equity value and enterprise value?",
+  "a": "Equity value is the market value of the common equity (share price x diluted shares). Enterprise value is the value of the core business to all capital providers: equity value plus debt, preferred and NCI, minus cash.",
+  "rubric": [
+   "Equity belongs to shareholders",
+   "EV is to all capital providers",
+   "Names the bridge items"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ev-002",
+  "sub": "ev-bridge",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Walk me through the bridge from equity value to enterprise value.",
+  "a": "Start with equity value, add debt, preferred stock and noncontrolling interest, and subtract cash and equivalents (and non-operating investments).",
+  "rubric": [
+   "Adds debt, preferred, NCI",
+   "Subtracts cash"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ev-003",
+  "sub": "ev-bridge",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Why do we subtract cash when calculating EV?",
+  "a": "Cash is not part of the operating business and reduces the effective cost of buying the company. Also, EBITDA excludes interest income, so cash should be excluded from the EV that is paired with it.",
+  "rubric": [
+   "Non-operating",
+   "Net cost of acquisition",
+   "Numerator/denominator consistency"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ev-004",
+  "sub": "ev-bridge",
+  "diff": "standard",
+  "type": "concept",
+  "q": "Why do we add noncontrolling interest to EV?",
+  "a": "Consolidated financials include 100% of a majority-owned subsidiary's EBITDA, but the parent only owns part. NCI represents the other owners' share, so it must be added to keep EV on the same 100% basis.",
+  "rubric": [
+   "100% consolidation",
+   "Match numerator and denominator"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ev-005",
+  "sub": "ev-bridge",
+  "diff": "standard",
+  "type": "concept",
+  "q": "Two companies have the same equity value but one has more debt. Which has the higher EV?",
+  "a": "The more levered company, because EV adds debt (net of cash). Equity value alone does not show the claims of lenders on the business.",
+  "rubric": [
+   "More debt means higher EV",
+   "Equity value ignores lender claims"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ev-006",
+  "sub": "ev-bridge",
+  "diff": "standard",
+  "type": "concept",
+  "q": "Can enterprise value be negative? What would that mean?",
+  "a": "Yes, if cash exceeds equity value plus debt. It suggests the market expects the company to burn cash or destroy value, or that cash is trapped or overstated.",
+  "rubric": [
+   "Cash greater than market value plus debt",
+   "Interpretation: cash burn or trapped cash"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ev-007",
+  "sub": "ev-bridge",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Price $40, 50mm diluted shares, debt $300mm, cash $100mm, preferred $50mm, NCI $25mm. What is EV?",
+  "a": "Equity value $2,000mm + debt $300mm + preferred $50mm + NCI $25mm - cash $100mm = $2,275mm.",
+  "rubric": [
+   "Equity value $2,000mm",
+   "All five items",
+   "$2,275mm"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ev-008",
+  "sub": "ev-bridge",
+  "diff": "hard",
+  "type": "concept",
+  "q": "EV is $1,000mm, debt $300mm, cash $50mm. Implied equity value? What if there is also $100mm of preferred?",
+  "a": "Equity value = EV - debt + cash = $750mm. With $100mm of preferred, equity value = $650mm because preferred also ranks ahead of common.",
+  "rubric": [
+   "$750mm",
+   "$650mm with preferred"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ev-009",
+  "sub": "ev-bridge",
+  "diff": "hard",
+  "type": "concept",
+  "q": "A company pays a $100mm special dividend using cash. What happens to equity value and EV?",
+  "a": "Equity value falls by $100mm (the share price drops by the dividend) and cash falls by $100mm, so EV is unchanged. Paying out cash moves value to shareholders; it does not change the operating business.",
+  "rubric": [
+   "Equity value down $100mm",
+   "Cash down $100mm",
+   "EV unchanged"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ev-010",
+  "sub": "diluted-shares",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Why do we use diluted shares rather than basic shares for equity value?",
+  "a": "Options, warrants, RSUs and convertibles can become shares, so the real claim on the company is larger than basic shares. Using basic shares understates equity value per share.",
+  "rubric": [
+   "Potential dilution",
+   "Understates equity value"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ev-011",
+  "sub": "diluted-shares",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Walk me through the treasury stock method.",
+  "a": "For each in-the-money option, add the options to share count, assume the exercise proceeds (options x strike) are used to repurchase shares at the current price, and add only the net new shares.",
+  "rubric": [
+   "In-the-money only",
+   "Proceeds buy back shares",
+   "Net new shares"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ev-012",
+  "sub": "diluted-shares",
+  "diff": "standard",
+  "type": "concept",
+  "q": "Price $50, strike $30, 10mm options. How many net new shares?",
+  "a": "Proceeds $300mm / $50 = 6mm shares repurchased; net new = 10 - 6 = 4mm.",
+  "rubric": [
+   "Buyback 6mm",
+   "Net 4mm"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ev-013",
+  "sub": "diluted-shares",
+  "diff": "standard",
+  "type": "concept",
+  "q": "How are RSUs treated in the diluted share count?",
+  "a": "Generally added in full, because they have no strike price; vesting conditions can be considered, and many practitioners include unvested RSUs expected to vest.",
+  "rubric": [
+   "No strike so added fully"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ev-014",
+  "sub": "diluted-shares",
+  "diff": "standard",
+  "type": "concept",
+  "q": "How do you treat a convertible bond?",
+  "a": "If in the money (share price above the conversion price) assume conversion: add the new shares and remove the debt from the bridge. If out of the money, treat it as debt.",
+  "rubric": [
+   "In vs. out of the money",
+   "Do not double count the debt"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ev-015",
+  "sub": "diluted-shares",
+  "diff": "hard",
+  "type": "concept",
+  "q": "$25 share price, 100mm basic shares, 20mm options at a $10 strike, 5mm RSUs, and a $200mm convertible with a $20 conversion price. Diluted shares and what changes in the EV bridge?",
+  "a": "Options: 20 - (20 x 10 / 25) = 12mm. RSUs 5mm. Convertible is in the money: 200 / 20 = 10mm new shares and its $200mm leaves debt. Diluted = 100 + 12 + 5 + 10 = 127mm.",
+  "rubric": [
+   "Options 12mm",
+   "Convertible 10mm and remove debt",
+   "127mm"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ev-016",
+  "sub": "diluted-shares",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Why does solving for an implied share price involve a circularity?",
+  "a": "The diluted share count depends on the share price (through TSM), but the implied price is equity value divided by diluted shares. Solve by iteration or algebraically.",
+  "rubric": [
+   "Price drives dilution",
+   "Price comes from dilution",
+   "Iterate or solve algebraically"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ev-017",
+  "sub": "diluted-shares",
+  "diff": "hard",
+  "type": "concept",
+  "q": "A warrant is out of the money at today's price. In an acquisition at a 30% premium it becomes in the money. What do you do?",
+  "a": "Recompute dilution at the offer price: when the buyer pays more, more options and warrants are in the money, increasing the purchase price (equity value) paid.",
+  "rubric": [
+   "Recompute at offer price",
+   "Higher purchase price"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ev-018",
+  "sub": "ev-inclusions",
+  "diff": "basic",
+  "type": "concept",
+  "q": "What items are included in EV besides debt and cash?",
+  "a": "Preferred stock and noncontrolling interest are added; non-operating assets such as equity-method investments are subtracted. Debt-like items such as unfunded pensions and (depending on convention) leases may also be included.",
+  "rubric": [
+   "Preferred",
+   "NCI",
+   "Investments subtracted"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ev-019",
+  "sub": "ev-inclusions",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Is accounts payable part of EV?",
+  "a": "No. It is an operating liability tied to the day-to-day business and already reflected in operating cash flows.",
+  "rubric": [
+   "Operating, not financing"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ev-020",
+  "sub": "ev-inclusions",
+  "diff": "standard",
+  "type": "concept",
+  "q": "How do you treat operating leases when computing EV?",
+  "a": "Be consistent with EBITDA: under US GAAP operating lease expense is already in EBITDA, so leave operating lease liabilities out of EV. If you add them to EV, use EBITDAR so rent is excluded from the denominator.",
+  "rubric": [
+   "Consistency",
+   "EBITDAR"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ev-021",
+  "sub": "ev-inclusions",
+  "diff": "standard",
+  "type": "concept",
+  "q": "How do you treat an equity-method investment?",
+  "a": "Subtract it from EV: its earnings are not part of consolidated EBITDA, so its value should not be in the EV that is divided by that EBITDA.",
+  "rubric": [
+   "Not in EBITDA",
+   "Subtract"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ev-022",
+  "sub": "ev-inclusions",
+  "diff": "standard",
+  "type": "concept",
+  "q": "Why is preferred stock included in EV?",
+  "a": "It is a senior claim on the company's value, paid before common shareholders, so it is part of the capital funding the business.",
+  "rubric": [
+   "Senior claim"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ev-023",
+  "sub": "ev-inclusions",
+  "diff": "standard",
+  "type": "concept",
+  "q": "Should unfunded pension obligations be included in EV?",
+  "a": "They can be treated as debt-like because they are a fixed claim that must be paid, usually on an after-tax basis; the judgment depends on size and whether the metric includes pension costs.",
+  "rubric": [
+   "Debt-like",
+   "After-tax and judgment"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ev-024",
+  "sub": "ev-inclusions",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Should you subtract all of a company's cash? What about restricted or trapped cash?",
+  "a": "Restricted cash is usually excluded because it is not freely available. Cash trapped offshore may be partially discounted for repatriation taxes; treat judgment calls explicitly.",
+  "rubric": [
+   "Restricted excluded",
+   "Trapped cash judgment"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ev-025",
+  "sub": "ev-inclusions",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Consolidated EBITDA includes 100% of a subsidiary owned 60%. Which EV adjustment is needed and at what value?",
+  "a": "Add noncontrolling interest, ideally at its market value (book value is a common proxy), so EV reflects 100% of the subsidiary.",
+  "rubric": [
+   "Add NCI",
+   "Market value preferred, book value as a proxy"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ev-026",
+  "sub": "ev-inclusions",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Is deferred revenue included in EV?",
+  "a": "Typically no: it is an operating liability whose cash has already been received and gets satisfied through operations. In some deals buyers treat part as debt-like to the extent the cost to fulfill is significant.",
+  "rubric": [
+   "Operating liability",
+   "Debt-like nuance"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ev-027",
+  "sub": "ev-bridge",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "A company trades at $30 with 80mm diluted shares, has $400mm of debt and $150mm of cash. Walk me through EV and say what would change it.",
+  "a": "Equity value = 30 x 80 = $2,400mm; EV = 2,400 + 400 - 150 = $2,650mm. EV changes if you add preferred or NCI, if cash or debt change, or if the share price moves. A dividend paid from cash does not change EV.",
+  "rubric": [
+   "Math correct",
+   "Names other bridge items",
+   "Explains EV vs. a cash dividend"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ev-028",
+  "sub": "diluted-shares",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "Walk me through the treasury stock method with an example.",
+  "a": "(Use: price $50, 10mm options at $30. Proceeds $300mm, buy back 6mm shares, net 4mm.)",
+  "rubric": [
+   "Example with numbers",
+   "States in-the-money rule",
+   "Net new shares"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ev-w-ev-inclusions",
+  "sub": "ev-inclusions",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "Walk me through ev inclusions out loud, as you would to a senior banker: the core idea, one worked example, and the mistakes to avoid. Keep it under two minutes.",
+  "a": "EV should include every claim on the operating business and exclude assets that do not generate the operating profit being measured. Debt, preferred stock and noncontrolling interest are added; cash and non-operating investments are subtracted. Operating liabilities like accounts payable are not in EV. Match the numerator to the denominator. If the metric (EBITDA) includes 100% of a subsidiary, EV must include the part owned by others (NCI). If the metric excludes income from an investment, EV must exclude that investment's value. Example: A company's EBITDA consolidates a 60%-owned subsidiary. Add NCI to EV when using consolidated EBITDA. Common mistakes: Including accounts payable or deferred revenue in EV.; Leaving lease liabilities in EV while rent is still in EBITDA.; Subtracting all cash even when it is restricted.",
+  "rubric": [
+   "States the core idea clearly and correctly",
+   "Works through an example with specific numbers or details",
+   "Names at least two common mistakes",
+   "Structured and under two minutes"
+  ],
+  "verified": false
+ }
+]

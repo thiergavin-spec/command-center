@@ -1,0 +1,404 @@
+[
+ {
+  "id": "fit-001",
+  "sub": "story",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Walk me through your resume.",
+  "a": "Framework, not a script: start with your background and what led you to finance, link two or three experiences with the skill each built, and finish with why you are applying to this role now. Keep it 60-90 seconds and chronological, with each step explaining the next.",
+  "rubric": [
+   "Linked through-line",
+   "Two or three experiences",
+   "Ends with why banking",
+   "Under 90 seconds"
+  ],
+  "verified": false
+ },
+ {
+  "id": "fit-002",
+  "sub": "story",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Tell me about yourself.",
+  "a": "Similar to the resume walk-through but more personal: who you are, what shaped your interests, what you have done with them, and what you want next.",
+  "rubric": [
+   "Personal hook",
+   "Relevant experiences",
+   "Direction"
+  ],
+  "verified": false
+ },
+ {
+  "id": "fit-003",
+  "sub": "story",
+  "diff": "standard",
+  "type": "concept",
+  "q": "Why did you choose your school and major?",
+  "a": "Show deliberate choices: what you wanted from the program (finance depth, network, quantitative training, business exposure) and what you did with the opportunities so far.",
+  "rubric": [
+   "Reasoned choice",
+   "Evidence of using it"
+  ],
+  "verified": false
+ },
+ {
+  "id": "fit-004",
+  "sub": "story",
+  "diff": "standard",
+  "type": "concept",
+  "q": "What is your greatest strength and how does it help in banking?",
+  "a": "Pick one skill that matters (work ethic, attention to detail, learning speed, communication), prove it with a short example, and tie it to analyst work.",
+  "rubric": [
+   "One strength",
+   "Example",
+   "Link to analyst role"
+  ],
+  "verified": false
+ },
+ {
+  "id": "fit-005",
+  "sub": "story",
+  "diff": "standard",
+  "type": "concept",
+  "q": "What is your biggest weakness?",
+  "a": "Choose a real, non-fatal weakness, show you recognize it and give specific steps you are taking, with a recent example of progress. Avoid disguised strengths.",
+  "rubric": [
+   "Real weakness",
+   "Action taken",
+   "Evidence of progress"
+  ],
+  "verified": false
+ },
+ {
+  "id": "fit-006",
+  "sub": "story",
+  "diff": "hard",
+  "type": "concept",
+  "q": "You have started your own company. Why are you now pursuing banking?",
+  "a": "Be honest and coherent: what building a company taught you (finance, fundraising, pressure), what you want to learn that banking uniquely gives (valuation, deal exposure, training), and how the two fit together without sounding like a hedge.",
+  "rubric": [
+   "Honest reasoning",
+   "Skills learned",
+   "Commitment to banking"
+  ],
+  "verified": false
+ },
+ {
+  "id": "fit-007",
+  "sub": "story",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Tell me about something on your resume that did not go as planned.",
+  "a": "Pick a real setback, state your role in it, explain what you changed, and show the improved result. Do not blame others; show judgment.",
+  "rubric": [
+   "Real setback",
+   "Ownership",
+   "Improvement"
+  ],
+  "verified": false
+ },
+ {
+  "id": "fit-008",
+  "sub": "why-banking",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Why investment banking?",
+  "a": "Three evidence-based reasons: the learning curve and skills (valuation, modeling, client work), exposure to real transactions and senior people, and a long-term path where this training matters. Support each with something you did to test the interest.",
+  "rubric": [
+   "Specific reasons",
+   "Evidence",
+   "Long-term link"
+  ],
+  "verified": false
+ },
+ {
+  "id": "fit-009",
+  "sub": "why-banking",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Why banking rather than consulting or going straight to private equity?",
+  "a": "Explain what is distinctive about banking (financial skills, deal execution, speed of learning) versus the alternatives, and acknowledge that banking is a strong path to private equity or other finance roles without presenting it as only a stepping stone.",
+  "rubric": [
+   "Contrasts alternatives",
+   "Honest framing"
+  ],
+  "verified": false
+ },
+ {
+  "id": "fit-010",
+  "sub": "why-banking",
+  "diff": "standard",
+  "type": "concept",
+  "q": "What do you know about the lifestyle and hours of an analyst?",
+  "a": "Acknowledge long hours and demanding deadlines realistically, explain why you are prepared (examples of managing heavy workloads), and say what you hope to get in return.",
+  "rubric": [
+   "Realistic",
+   "Proof of preparation"
+  ],
+  "verified": false
+ },
+ {
+  "id": "fit-011",
+  "sub": "why-banking",
+  "diff": "standard",
+  "type": "concept",
+  "q": "Where do you see yourself in five years?",
+  "a": "Give a plausible plan: do well as an analyst, build skills, maybe move to a related path, and stay open to promotion; do not name a job that signals you will leave immediately.",
+  "rubric": [
+   "Plausible",
+   "Commitment"
+  ],
+  "verified": false
+ },
+ {
+  "id": "fit-012",
+  "sub": "why-banking",
+  "diff": "hard",
+  "type": "concept",
+  "q": "You say you want to build companies. Why should we invest in you for two years?",
+  "a": "Frame banking as training you will actually use: valuation, financing, negotiation, how deals work. Commit to the job, not just the exit, and give specific skills you will build.",
+  "rubric": [
+   "Specific skills",
+   "Commitment"
+  ],
+  "verified": false
+ },
+ {
+  "id": "fit-013",
+  "sub": "why-banking",
+  "diff": "hard",
+  "type": "concept",
+  "q": "What are the downsides of banking and why are you still interested?",
+  "a": "Name real downsides (hours, repetitive work early, pressure) and a clear reason the trade-off is worth it for you, with evidence you understand the realities.",
+  "rubric": [
+   "Real downsides",
+   "Reasoned trade-off"
+  ],
+  "verified": false
+ },
+ {
+  "id": "fit-014",
+  "sub": "why-firm",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Why our firm?",
+  "a": "Three specific reasons: a strength you can cite (a group, product or recent deal), what you learned about the culture from people you spoke with, and how the firm's structure fits what you want to learn. Make it impossible to reuse for another bank.",
+  "rubric": [
+   "Three specific reasons",
+   "Names a deal or person",
+   "Firm-specific"
+  ],
+  "verified": false
+ },
+ {
+  "id": "fit-015",
+  "sub": "why-firm",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Why this group or sector?",
+  "a": "Explain the intellectual interest and show you have followed the sector (a deal, a trend, a company), and how your experience connects.",
+  "rubric": [
+   "Sector knowledge",
+   "Personal link"
+  ],
+  "verified": false
+ },
+ {
+  "id": "fit-016",
+  "sub": "why-firm",
+  "diff": "standard",
+  "type": "concept",
+  "q": "What have you learned from speaking with people at our firm?",
+  "a": "Reference one or two real conversations and what they said about culture, training or the work, and how it shaped your interest. Avoid names unless the person agreed.",
+  "rubric": [
+   "Real conversations",
+   "Specific takeaway"
+  ],
+  "verified": false
+ },
+ {
+  "id": "fit-017",
+  "sub": "why-firm",
+  "diff": "standard",
+  "type": "concept",
+  "q": "Which recent deal of ours interests you and why?",
+  "a": "Pick a real deal from a press release, state the rationale and your view, and link it to why you want to work with that team.",
+  "rubric": [
+   "Real deal",
+   "Rationale",
+   "Link to team"
+  ],
+  "verified": false
+ },
+ {
+  "id": "fit-018",
+  "sub": "why-firm",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Why us rather than a competitor you are also applying to?",
+  "a": "Be honest and specific: concrete features of this firm (sector focus, structure, culture) that matter to you; do not disparage others.",
+  "rubric": [
+   "Specific differentiators",
+   "Respectful"
+  ],
+  "verified": false
+ },
+ {
+  "id": "fit-019",
+  "sub": "why-firm",
+  "diff": "hard",
+  "type": "concept",
+  "q": "What challenges does our firm face and how would you address them?",
+  "a": "Show informed awareness (competition, talent, market cycle) and a thoughtful, humble suggestion; do not be arrogant or critical for its own sake.",
+  "rubric": [
+   "Informed",
+   "Humble"
+  ],
+  "verified": false
+ },
+ {
+  "id": "fit-020",
+  "sub": "teamwork-leadership",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Tell me about a time you led a team.",
+  "a": "Use STAR: brief situation, your specific responsibility, concrete actions you took to organize and motivate, and a measurable result with a lesson. Say 'I' for your actions.",
+  "rubric": [
+   "STAR structure",
+   "Your actions",
+   "Result and lesson"
+  ],
+  "verified": false
+ },
+ {
+  "id": "fit-021",
+  "sub": "teamwork-leadership",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Tell me about a conflict on a team and how you handled it.",
+  "a": "Describe the disagreement neutrally, how you listened and found common ground, the resolution, and what it taught you about working with different styles.",
+  "rubric": [
+   "Neutral framing",
+   "Resolution",
+   "Lesson"
+  ],
+  "verified": false
+ },
+ {
+  "id": "fit-022",
+  "sub": "teamwork-leadership",
+  "diff": "standard",
+  "type": "concept",
+  "q": "Tell me about a time you failed.",
+  "a": "Pick a real failure with consequences, take responsibility, explain what you changed, and show a later success shaped by it.",
+  "rubric": [
+   "Ownership",
+   "Change",
+   "Later result"
+  ],
+  "verified": false
+ },
+ {
+  "id": "fit-023",
+  "sub": "teamwork-leadership",
+  "diff": "standard",
+  "type": "concept",
+  "q": "Tell me about a time you worked under a tight deadline.",
+  "a": "Show prioritization, communication and quality under pressure with a concrete result; mention how you handled stress.",
+  "rubric": [
+   "Prioritization",
+   "Outcome"
+  ],
+  "verified": false
+ },
+ {
+  "id": "fit-024",
+  "sub": "teamwork-leadership",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Tell me about a time you disagreed with someone senior.",
+  "a": "Show respect and judgment: how you raised the concern with data, listened, and how the situation resolved, including if you were wrong.",
+  "rubric": [
+   "Respectful",
+   "Evidence",
+   "Outcome"
+  ],
+  "verified": false
+ },
+ {
+  "id": "fit-025",
+  "sub": "teamwork-leadership",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Tell me about a time you had to learn something difficult quickly.",
+  "a": "Explain the stakes, how you structured your learning (resources, mentors, practice), the result and how you retained it.",
+  "rubric": [
+   "Learning approach",
+   "Result"
+  ],
+  "verified": false
+ },
+ {
+  "id": "fit-026",
+  "sub": "story",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "Deliver your full resume walk-through out loud in 90 seconds, then answer: why banking, why now?",
+  "a": "(Your own answer. Check: chronological, linked reasons, ends on why this role.)",
+  "rubric": [
+   "Under 90 seconds",
+   "Linked story",
+   "Why banking now"
+  ],
+  "verified": false
+ },
+ {
+  "id": "fit-027",
+  "sub": "teamwork-leadership",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "Deliver a STAR answer about a time you led a team, in under two minutes.",
+  "a": "(Your own story.)",
+  "rubric": [
+   "Situation brief",
+   "My actions",
+   "Result and lesson",
+   "Under two minutes"
+  ],
+  "verified": false
+ },
+ {
+  "id": "fit-w-why-banking",
+  "sub": "why-banking",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "Walk me through why banking out loud, as you would to a senior banker: the core idea, one worked example, and the mistakes to avoid. Keep it under two minutes.",
+  "a": "'Why investment banking?' tests motivation and realism. A good answer has three parts: what draws you (the work, the learning curve, the people, exposure to deals), what you have done to test that interest, and what you want long term, with a plausible link to the job. Be specific and evidence-based: connect your interest to real experience (a deal you followed, a conversation, coursework, running a startup) rather than generic claims like 'I like finance'. Example: Build a three-part answer. A concrete, believable motivation beats polished generalities. Common mistakes: Giving only money or prestige as reasons.; Not mentioning any real exposure to banking.; Dismissing the downsides.",
+  "rubric": [
+   "States the core idea clearly and correctly",
+   "Works through an example with specific numbers or details",
+   "Names at least two common mistakes",
+   "Structured and under two minutes"
+  ],
+  "verified": false
+ },
+ {
+  "id": "fit-w-why-firm",
+  "sub": "why-firm",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "Walk me through why firm out loud, as you would to a senior banker: the core idea, one worked example, and the mistakes to avoid. Keep it under two minutes.",
+  "a": "'Why this firm?' tests research and genuine interest. You need specific, verifiable reasons: its strengths in sectors or products, culture shown by people you spoke with, and a recent deal or initiative that connects to your interests. Treat it like an investment thesis: three specific reasons backed by evidence from conversations, deals and the firm's positioning. Different firms need different answers. Example: Prepare a three-reason answer for one firm. Specifics and names signal real interest; generic praise does not. Common mistakes: Using a generic answer that could apply to any bank.; Praising prestige alone.; Not knowing the firm's recent work.",
+  "rubric": [
+   "States the core idea clearly and correctly",
+   "Works through an example with specific numbers or details",
+   "Names at least two common mistakes",
+   "Structured and under two minutes"
+  ],
+  "verified": false
+ }
+]

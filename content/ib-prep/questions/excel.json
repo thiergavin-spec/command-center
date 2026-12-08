@@ -1,0 +1,351 @@
+[
+ {
+  "id": "xl-001",
+  "sub": "shortcuts",
+  "diff": "basic",
+  "type": "concept",
+  "q": "What shortcut toggles between absolute and relative references?",
+  "a": "F4 while editing a reference (Cmd+T on Mac). It cycles $A$1, A$1, $A1, A1.",
+  "rubric": [
+   "F4",
+   "Cycle"
+  ],
+  "verified": false
+ },
+ {
+  "id": "xl-002",
+  "sub": "shortcuts",
+  "diff": "basic",
+  "type": "concept",
+  "q": "How do you edit the contents of a cell from the keyboard?",
+  "a": "F2 on Windows (Ctrl+U on Mac).",
+  "rubric": [
+   "F2"
+  ],
+  "verified": false
+ },
+ {
+  "id": "xl-003",
+  "sub": "shortcuts",
+  "diff": "basic",
+  "type": "concept",
+  "q": "How do you jump to the end of a block of data and select it?",
+  "a": "Ctrl+Arrow jumps to the edge of the data region; Ctrl+Shift+Arrow selects to the edge.",
+  "rubric": [
+   "Ctrl+Arrow",
+   "Ctrl+Shift+Arrow"
+  ],
+  "verified": false
+ },
+ {
+  "id": "xl-004",
+  "sub": "shortcuts",
+  "diff": "basic",
+  "type": "concept",
+  "q": "How do you AutoSum?",
+  "a": "Alt+= inserts a SUM of the adjacent range.",
+  "rubric": [
+   "Alt+="
+  ],
+  "verified": false
+ },
+ {
+  "id": "xl-005",
+  "sub": "shortcuts",
+  "diff": "basic",
+  "type": "concept",
+  "q": "How do you fill a formula down or to the right across a selection?",
+  "a": "Ctrl+D fills down; Ctrl+R fills right.",
+  "rubric": [
+   "Ctrl+D",
+   "Ctrl+R"
+  ],
+  "verified": false
+ },
+ {
+  "id": "xl-006",
+  "sub": "shortcuts",
+  "diff": "standard",
+  "type": "concept",
+  "q": "How do you open Format Cells?",
+  "a": "Ctrl+1.",
+  "rubric": [
+   "Ctrl+1"
+  ],
+  "verified": false
+ },
+ {
+  "id": "xl-007",
+  "sub": "shortcuts",
+  "diff": "standard",
+  "type": "concept",
+  "q": "How do you paste values only?",
+  "a": "Ctrl+Alt+V opens Paste Special, then V and Enter; or the older Alt+E, S, V.",
+  "rubric": [
+   "Paste Special values"
+  ],
+  "verified": false
+ },
+ {
+  "id": "xl-008",
+  "sub": "shortcuts",
+  "diff": "standard",
+  "type": "concept",
+  "q": "How do you show all formulas on the sheet?",
+  "a": "Ctrl+` (grave accent) toggles formula view.",
+  "rubric": [
+   "Ctrl+`"
+  ],
+  "verified": false
+ },
+ {
+  "id": "xl-009",
+  "sub": "shortcuts",
+  "diff": "standard",
+  "type": "concept",
+  "q": "How do you enter the same formula in many selected cells at once?",
+  "a": "Type the formula and press Ctrl+Enter.",
+  "rubric": [
+   "Ctrl+Enter"
+  ],
+  "verified": false
+ },
+ {
+  "id": "xl-010",
+  "sub": "shortcuts",
+  "diff": "standard",
+  "type": "concept",
+  "q": "How do you select an entire row or column from the keyboard?",
+  "a": "Shift+Space selects the row; Ctrl+Space selects the column.",
+  "rubric": [
+   "Shift+Space",
+   "Ctrl+Space"
+  ],
+  "verified": false
+ },
+ {
+  "id": "xl-011",
+  "sub": "shortcuts",
+  "diff": "hard",
+  "type": "concept",
+  "q": "How do you trace precedents and dependents of a cell with the keyboard?",
+  "a": "Ctrl+[ jumps to the precedents of the active cell; Ctrl+] jumps to the dependents.",
+  "rubric": [
+   "Ctrl+[",
+   "Ctrl+]"
+  ],
+  "verified": false
+ },
+ {
+  "id": "xl-012",
+  "sub": "shortcuts",
+  "diff": "hard",
+  "type": "concept",
+  "q": "How do you group and ungroup rows with the keyboard, and when do you use grouping?",
+  "a": "Alt+Shift+Right Arrow groups; Alt+Shift+Left Arrow ungroups. Use it to collapse detail in models for readability.",
+  "rubric": [
+   "Alt+Shift+Right",
+   "Use case"
+  ],
+  "verified": false
+ },
+ {
+  "id": "xl-013",
+  "sub": "shortcuts",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Name three modeling habits that save time and reduce errors beyond shortcuts.",
+  "a": "Keep inputs separate and color-coded (blue inputs, black formulas), never hard-code inside formulas, use consistent formulas across rows, add checks (balance check), and name ranges sparingly.",
+  "rubric": [
+   "Color code",
+   "No hard-codes",
+   "Checks"
+  ],
+  "verified": false
+ },
+ {
+  "id": "xl-014",
+  "sub": "three-statement-model",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Walk me through building a three-statement model.",
+  "a": "Enter historicals; set assumptions (revenue growth, margins, working capital days, capex, D&A, interest, taxes); project the income statement; project balance sheet items from drivers; build the cash flow statement from changes; link ending cash to the balance sheet; include debt and interest; check that the balance sheet balances.",
+  "rubric": [
+   "Historicals and assumptions",
+   "IS to BS to CFS",
+   "Balance check"
+  ],
+  "verified": false
+ },
+ {
+  "id": "xl-015",
+  "sub": "three-statement-model",
+  "diff": "basic",
+  "type": "concept",
+  "q": "How do you forecast revenue?",
+  "a": "Driver-based (volume x price, segments, customers x ARPU) or growth-rate based on historical trends and guidance; sanity check against the market.",
+  "rubric": [
+   "Drivers or growth rates"
+  ],
+  "verified": false
+ },
+ {
+  "id": "xl-016",
+  "sub": "three-statement-model",
+  "diff": "basic",
+  "type": "concept",
+  "q": "How do you forecast working capital items?",
+  "a": "Using days or percentages: DSO for receivables, DIO for inventory, DPO for payables, applied to revenue or COGS.",
+  "rubric": [
+   "Days method"
+  ],
+  "verified": false
+ },
+ {
+  "id": "xl-017",
+  "sub": "three-statement-model",
+  "diff": "standard",
+  "type": "concept",
+  "q": "What are the key links between the statements in the model?",
+  "a": "Net income to retained earnings and CFS; D&A and capex to PP&E; working capital changes to CFS; debt changes and interest to the debt schedule; ending cash to the balance sheet.",
+  "rubric": [
+   "Net income",
+   "PP&E",
+   "Cash"
+  ],
+  "verified": false
+ },
+ {
+  "id": "xl-018",
+  "sub": "three-statement-model",
+  "diff": "standard",
+  "type": "concept",
+  "q": "How do you project interest expense and what circularity can arise?",
+  "a": "Interest depends on the debt balance; with average balances the interest depends on ending debt, which depends on cash flow after interest: a circular reference. Use iterative calculation with a circuit breaker or use beginning balances.",
+  "rubric": [
+   "Average balance circularity",
+   "Circuit breaker"
+  ],
+  "verified": false
+ },
+ {
+  "id": "xl-019",
+  "sub": "three-statement-model",
+  "diff": "standard",
+  "type": "concept",
+  "q": "How do you model D&A and capex?",
+  "a": "Capex as a percent of revenue or a schedule; D&A from the existing PP&E base plus new capex over useful lives; PP&E rolls forward: beginning + capex - depreciation.",
+  "rubric": [
+   "PP&E roll-forward"
+  ],
+  "verified": false
+ },
+ {
+  "id": "xl-020",
+  "sub": "three-statement-model",
+  "diff": "hard",
+  "type": "concept",
+  "q": "The balance sheet does not balance. How do you debug it?",
+  "a": "Check the starting balance sheet balances; verify each cash flow line ties to a balance sheet change with the right sign; check retained earnings roll-forward; compare the difference to a single item or its multiple (a sign error doubles); isolate by period.",
+  "rubric": [
+   "Starting point",
+   "Signs",
+   "Isolate the error"
+  ],
+  "verified": false
+ },
+ {
+  "id": "xl-021",
+  "sub": "three-statement-model",
+  "diff": "hard",
+  "type": "concept",
+  "q": "How does a revolver work in a model?",
+  "a": "It draws automatically when cash would fall below a minimum balance and repays with excess cash; it is the balancing item in the cash waterfall and is often a source of circularity.",
+  "rubric": [
+   "Auto draw/repay",
+   "Minimum cash"
+  ],
+  "verified": false
+ },
+ {
+  "id": "xl-022",
+  "sub": "three-statement-model",
+  "diff": "hard",
+  "type": "concept",
+  "q": "How do you model a share buyback or dividend in the model?",
+  "a": "Dividends or repurchases are financing cash outflows that reduce cash and equity (retained earnings or treasury stock); share count falls for buybacks and EPS updates.",
+  "rubric": [
+   "Cash and equity",
+   "EPS effect"
+  ],
+  "verified": false
+ },
+ {
+  "id": "xl-023",
+  "sub": "three-statement-model",
+  "diff": "hard",
+  "type": "concept",
+  "q": "How do you handle stock-based compensation in the three statements?",
+  "a": "Expense on the income statement, add-back on the cash flow statement, APIC increase on the balance sheet; the share count grows over time.",
+  "rubric": [
+   "Three effects"
+  ],
+  "verified": false
+ },
+ {
+  "id": "xl-024",
+  "sub": "three-statement-model",
+  "diff": "standard",
+  "type": "concept",
+  "q": "What checks should every model include?",
+  "a": "A balance sheet check, a cash flow check (ending cash ties), sum checks on schedules, and error flags for circularity.",
+  "rubric": [
+   "Balance and cash checks"
+  ],
+  "verified": false
+ },
+ {
+  "id": "xl-025",
+  "sub": "three-statement-model",
+  "diff": "hard",
+  "type": "concept",
+  "q": "How would you structure a model so another analyst can audit it quickly?",
+  "a": "Separate inputs, calculations and outputs; consistent row and column structure; color coding; no hard-codes; clear labels and units; checks at the top; documentation of assumptions.",
+  "rubric": [
+   "Structure",
+   "Auditability"
+  ],
+  "verified": false
+ },
+ {
+  "id": "xl-026",
+  "sub": "three-statement-model",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "Walk me through building a three-statement model from scratch as if I am a managing director who has five minutes.",
+  "a": "Historicals, drivers, income statement, balance sheet by days and percentages, cash flow from changes, link ending cash, add debt schedule, check the balance.",
+  "rubric": [
+   "Order",
+   "Key links",
+   "Checks"
+  ],
+  "verified": false
+ },
+ {
+  "id": "excel-w-shortcuts",
+  "sub": "shortcuts",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "Walk me through shortcuts out loud, as you would to a senior banker: the core idea, one worked example, and the mistakes to avoid. Keep it under two minutes.",
+  "a": "Speed in Excel is keyboard fluency. Bankers navigate, select, format and audit without the mouse. The core set (Windows; on Mac use Cmd for Ctrl, Ctrl+U for F2 and Cmd+T for F4) covers movement, selection, editing, formatting and auditing. Learn shortcuts in clusters: move (Ctrl+Arrow), select (add Shift), edit (F2, F4), format (Ctrl+1 and number formats), audit (Ctrl+[ precedents, Ctrl+] dependents, Ctrl+` show formulas). Practice until they are automatic. Example: You need to jump to the end of a data column, select it, and copy it as values to another sheet. Each step is a few keystrokes with no mouse. Common mistakes: Using the mouse for tasks with a shortcut.; Pasting formulas when you meant values.; Forgetting to anchor references (F4) before filling a formula.",
+  "rubric": [
+   "States the core idea clearly and correctly",
+   "Works through an example with specific numbers or details",
+   "Names at least two common mistakes",
+   "Structured and under two minutes"
+  ],
+  "verified": false
+ }
+]

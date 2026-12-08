@@ -1,0 +1,388 @@
+[
+ {
+  "id": "ma-001",
+  "sub": "accretion-dilution",
+  "diff": "basic",
+  "type": "concept",
+  "q": "What is accretion/dilution analysis?",
+  "a": "A comparison of the acquirer's pro forma EPS after a deal with its standalone EPS. Higher means accretive; lower means dilutive.",
+  "rubric": [
+   "Pro forma vs. standalone EPS"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ma-002",
+  "sub": "accretion-dilution",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Walk me through a basic merger model.",
+  "a": "Gather standalone financials; set the purchase price and financing mix; compute new shares, foregone interest on cash and new interest on debt; add write-up D&A and synergies; combine net incomes; divide by pro forma shares; compare with standalone EPS.",
+  "rubric": [
+   "Inputs",
+   "Financing effects",
+   "Pro forma EPS"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ma-003",
+  "sub": "accretion-dilution",
+  "diff": "standard",
+  "type": "concept",
+  "q": "When is an all-stock deal accretive?",
+  "a": "When the acquirer's P/E is higher than the P/E being paid for the target; the acquirer is issuing 'expensive' shares to buy cheaper earnings.",
+  "rubric": [
+   "P/E comparison"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ma-004",
+  "sub": "accretion-dilution",
+  "diff": "standard",
+  "type": "concept",
+  "q": "When is a cash or debt-funded deal accretive?",
+  "a": "When the target's earnings yield (net income / price) exceeds the after-tax cost of the cash or debt used.",
+  "rubric": [
+   "Earnings yield vs. after-tax cost"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ma-005",
+  "sub": "accretion-dilution",
+  "diff": "standard",
+  "type": "concept",
+  "q": "Why can an all-stock deal be dilutive even if the target is profitable?",
+  "a": "If the shares issued increase the share count by more than the target's earnings increase net income, EPS falls. That happens when the target's P/E exceeds the acquirer's.",
+  "rubric": [
+   "Share issuance",
+   "P/E"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ma-006",
+  "sub": "accretion-dilution",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Acquirer NI $500mm, 140mm shares, $55 price. Target NI $110mm bought for $1,000mm in stock. Accretive or dilutive?",
+  "a": "New shares 18.2mm; pro forma EPS = 610 / 158.2 = $3.86 vs $3.57 standalone, so about 8% accretive.",
+  "rubric": [
+   "New shares",
+   "Pro forma EPS",
+   "About 8%"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ma-007",
+  "sub": "accretion-dilution",
+  "diff": "hard",
+  "type": "concept",
+  "q": "What other adjustments would you make in a full merger model?",
+  "a": "Foregone interest on cash, interest on new debt, financing fee amortization, D&A on asset write-ups, synergies and integration costs, and tax effects on each.",
+  "rubric": [
+   "Financing",
+   "Write-up D&A",
+   "Synergies"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ma-008",
+  "sub": "ppa",
+  "diff": "basic",
+  "type": "concept",
+  "q": "What is goodwill and how is it created?",
+  "a": "Goodwill is the premium paid over the fair value of net identifiable assets in an acquisition, recorded as an asset.",
+  "rubric": [
+   "Excess of price over FV of net assets"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ma-009",
+  "sub": "ppa",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Is goodwill amortized?",
+  "a": "Not under US GAAP (it is tested annually for impairment); IFRS also prohibits amortization. Private company alternative allows amortization.",
+  "rubric": [
+   "Impairment test"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ma-010",
+  "sub": "ppa",
+  "diff": "standard",
+  "type": "concept",
+  "q": "Walk me through the purchase price allocation.",
+  "a": "Start with the purchase price, subtract the book value of equity adjusted for old goodwill removal, allocate excess to asset write-ups (net of DTL), and the remainder is goodwill.",
+  "rubric": [
+   "Remove old goodwill",
+   "Write-ups and DTL",
+   "Remaining is goodwill"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ma-011",
+  "sub": "ppa",
+  "diff": "standard",
+  "type": "concept",
+  "q": "Why does a write-up in a stock deal create a deferred tax liability?",
+  "a": "The book basis rises but the tax basis does not, so future book depreciation is not tax-deductible. The temporary difference creates a DTL equal to write-up times tax rate.",
+  "rubric": [
+   "Book vs. tax basis",
+   "DTL math"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ma-012",
+  "sub": "ppa",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Price $2,000mm, book equity $400mm including $50mm goodwill, write-up $200mm, tax 25%. New goodwill?",
+  "a": "Net identifiable book = 350; add write-up 200; less DTL 50: FV net assets 500. Goodwill = 2,000 - 500 = $1,500mm.",
+  "rubric": [
+   "DTL $50mm",
+   "FV $500mm",
+   "$1,500mm"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ma-013",
+  "sub": "ppa",
+  "diff": "hard",
+  "type": "concept",
+  "q": "How do write-ups affect pro forma EPS?",
+  "a": "Write-ups of depreciable or amortizable assets create extra D&A, which lowers pro forma net income (after-tax); goodwill itself is not amortized.",
+  "rubric": [
+   "Extra D&A lowers EPS",
+   "Goodwill not amortized"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ma-014",
+  "sub": "synergies",
+  "diff": "basic",
+  "type": "concept",
+  "q": "What types of synergies exist in M&A?",
+  "a": "Cost synergies (overhead, procurement, facilities) and revenue synergies (cross-selling, pricing); also financial synergies such as tax benefits or lower financing costs.",
+  "rubric": [
+   "Cost",
+   "Revenue"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ma-015",
+  "sub": "synergies",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Which synergies are more reliable and why?",
+  "a": "Cost synergies, because they are within the combined company's control; revenue synergies depend on customer behavior and are often overstated.",
+  "rubric": [
+   "Control",
+   "Risk"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ma-016",
+  "sub": "synergies",
+  "diff": "standard",
+  "type": "concept",
+  "q": "How do synergies enter an accretion/dilution analysis?",
+  "a": "They are added to pro forma pre-tax income (phased in over time, net of integration costs) and tax-affected.",
+  "rubric": [
+   "Pre-tax",
+   "Phase-in and costs"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ma-017",
+  "sub": "synergies",
+  "diff": "standard",
+  "type": "concept",
+  "q": "Why do acquirers often overpay?",
+  "a": "They overestimate synergies, face competitive bidding and agency issues, and share the synergies with sellers through the premium.",
+  "rubric": [
+   "Synergy optimism",
+   "Premium"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ma-018",
+  "sub": "synergies",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Acquirer NI $500mm, 140mm shares at $55; target NI $60mm for $1,300mm in stock; tax 25%. Breakeven pre-tax synergies?",
+  "a": "New shares 23.6mm; EPS-neutral NI = $3.57 x 163.6 = $584mm; shortfall $24mm after tax; pre-tax about $33mm.",
+  "rubric": [
+   "Shortfall",
+   "Tax-affect",
+   "About $33mm"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ma-019",
+  "sub": "synergies",
+  "diff": "hard",
+  "type": "concept",
+  "q": "How do integration costs and phase-in affect the analysis?",
+  "a": "One-time costs to achieve synergies reduce early-year earnings, and synergies ramp up over years, so year-1 accretion can be much lower than run-rate accretion.",
+  "rubric": [
+   "One-time costs",
+   "Ramp"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ma-020",
+  "sub": "deal-structures",
+  "diff": "basic",
+  "type": "concept",
+  "q": "What is the difference between a stock purchase and an asset purchase?",
+  "a": "In a stock purchase the buyer acquires the shares and thus the whole company with its liabilities, with no tax basis step-up. In an asset purchase the buyer selects assets and liabilities and steps up the tax basis, but it is more complex and may trigger seller tax.",
+  "rubric": [
+   "Liabilities",
+   "Step-up"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ma-021",
+  "sub": "deal-structures",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Why use cash versus stock as consideration?",
+  "a": "Cash gives the seller certainty and requires the buyer's financing; stock shares risk and upside, preserves cash and may be tax-deferred for sellers.",
+  "rubric": [
+   "Certainty vs. sharing risk"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ma-022",
+  "sub": "deal-structures",
+  "diff": "standard",
+  "type": "concept",
+  "q": "What is the difference between a merger vote and a tender offer?",
+  "a": "A merger needs board and shareholder approval (a vote); a tender offer goes directly to shareholders, who tender their shares, and can be faster or hostile.",
+  "rubric": [
+   "Vote vs. direct offer"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ma-023",
+  "sub": "deal-structures",
+  "diff": "standard",
+  "type": "concept",
+  "q": "Fixed versus floating exchange ratio?",
+  "a": "Fixed exchange ratio: target holders receive a set number of acquirer shares, so value fluctuates with the acquirer's price. Floating: the number of shares adjusts to deliver a fixed value, so the acquirer bears dilution risk. Collars limit swings.",
+  "rubric": [
+   "Who bears price risk",
+   "Collars"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ma-024",
+  "sub": "deal-structures",
+  "diff": "hard",
+  "type": "concept",
+  "q": "What is a 338(h)(10) election and why use it?",
+  "a": "It lets a stock purchase be treated as an asset purchase for tax so the buyer gets a basis step-up, available for certain targets (such as S corporations or subsidiaries of consolidated groups) when both sides agree.",
+  "rubric": [
+   "Step-up",
+   "Treated as an asset sale"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ma-025",
+  "sub": "deal-structures",
+  "diff": "hard",
+  "type": "concept",
+  "q": "What is an earnout and what are its risks?",
+  "a": "Contingent future payments based on performance, used to bridge valuation gaps. Risks: disputes over metrics, incentive conflicts, and integration limits on the seller's control.",
+  "rubric": [
+   "Bridges gap",
+   "Risks"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ma-026",
+  "sub": "accretion-dilution",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "Walk me through whether an all-stock acquisition is accretive using only P/E ratios and a simple example.",
+  "a": "If the acquirer trades at 20x and pays 15x for the target, it issues shares priced at 20x earnings to buy earnings priced at 15x, so EPS rises. If the acquirer trades at 12x and pays 15x, EPS falls.",
+  "rubric": [
+   "P/E logic",
+   "Example",
+   "Mentions synergies/other adjustments"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ma-027",
+  "sub": "ppa",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "Walk me through the goodwill calculation for an acquisition with write-ups and a DTL.",
+  "a": "Goodwill = purchase price - (book equity - old goodwill + write-ups - DTL on write-ups).",
+  "rubric": [
+   "Formula",
+   "DTL included",
+   "Old goodwill removed"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ma-w-synergies",
+  "sub": "synergies",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "Walk me through synergies out loud, as you would to a senior banker: the core idea, one worked example, and the mistakes to avoid. Keep it under two minutes.",
+  "a": "Synergies are benefits from combining companies. Cost synergies (eliminated overhead, procurement, facilities) are more reliable; revenue synergies (cross-selling, pricing) are harder to achieve. Integration costs, phase-in timing and a probability weight matter. Buyers pay a premium because they expect synergies. The more of the synergies the buyer pays away to the seller, the less accretion there is for the buyer's shareholders. Example: Breakeven synergies: acquirer NI $500mm, 140mm shares at $55; target NI $60mm bought for $1,300mm in stock; tax 25%. About $33mm of pre-tax synergies are needed to break even. Common mistakes: Assuming full synergies immediately.; Ignoring one-time integration costs.; Counting revenue synergies at the same confidence as cost synergies.",
+  "rubric": [
+   "States the core idea clearly and correctly",
+   "Works through an example with specific numbers or details",
+   "Names at least two common mistakes",
+   "Structured and under two minutes"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ma-w-deal-structures",
+  "sub": "deal-structures",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "Walk me through deal structures out loud, as you would to a senior banker: the core idea, one worked example, and the mistakes to avoid. Keep it under two minutes.",
+  "a": "Deal structure covers what is bought (stock or assets), how it is paid (cash, stock or a mix), and how it is executed (negotiated merger or tender offer). Each choice affects tax treatment, risk and who shares in future upside. A stock purchase transfers the whole entity with its liabilities; an asset purchase lets the buyer pick assets and step up the tax basis. Cash fixes the price; stock shares risk and upside; earnouts bridge valuation gaps. Example: A buyer wants to avoid unknown liabilities and step up asset basis for tax. An asset deal gives the buyer a step-up, usually at the cost of seller tax friction. Common mistakes: Ignoring tax differences between structures.; Forgetting the shareholder vote and regulatory approvals.; Assuming all-stock always means a tax-free reorganization.",
+  "rubric": [
+   "States the core idea clearly and correctly",
+   "Works through an example with specific numbers or details",
+   "Names at least two common mistakes",
+   "Structured and under two minutes"
+  ],
+  "verified": false
+ }
+]

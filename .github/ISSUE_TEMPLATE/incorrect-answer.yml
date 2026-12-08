@@ -1,0 +1,34 @@
+name: Report an incorrect answer
+description: A question, answer or guide in IB Prep is wrong or misleading
+title: "Incorrect answer: "
+labels: [content, ib-prep]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The IB Prep questions and guides are AI-generated and marked unverified. Thank you for helping fix them.
+        Please cite a reputable source for the correction.
+  - type: input
+    id: question_id
+    attributes:
+      label: Question ID
+      description: Shown in the link you came from (for example acc-001). Leave blank for a guide.
+  - type: input
+    id: topic
+    attributes:
+      label: Subtopic
+      description: For example three-statements or ev-bridge.
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong?
+      description: Quote the incorrect part of the question, answer, rubric or guide.
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: What is correct, and how do you know?
+      description: Include a source (a textbook, filing, or a widely used training guide).
+    validations:
+      required: true

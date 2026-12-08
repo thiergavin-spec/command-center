@@ -1,0 +1,6 @@
+{
+  "name": "command-center",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test tests/ib.test.mjs tests/content.test.mjs" }
+}

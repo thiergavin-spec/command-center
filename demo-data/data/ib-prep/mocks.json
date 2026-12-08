@@ -1,0 +1,38 @@
+[
+ {
+  "id": "m1",
+  "date": "@-16d",
+  "partner": "Peer A",
+  "topics": [
+   "Accounting",
+   "EV"
+  ],
+  "score": 6,
+  "notes": "Slow on the EV bridge; fixed the order of items.",
+  "source": "manual"
+ },
+ {
+  "id": "m2",
+  "date": "@-9d",
+  "partner": "Peer B",
+  "topics": [
+   "Valuation",
+   "DCF"
+  ],
+  "score": 7,
+  "notes": "WACC inputs shaky.",
+  "source": "manual"
+ },
+ {
+  "id": "m3",
+  "date": "@-3d",
+  "partner": "Peer A",
+  "topics": [
+   "LBO",
+   "Fit"
+  ],
+  "score": 7,
+  "notes": "Good story answer; returns math took too long.",
+  "source": "manual"
+ }
+]

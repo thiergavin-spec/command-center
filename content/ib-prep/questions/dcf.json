@@ -1,0 +1,409 @@
+[
+ {
+  "id": "dcf-001",
+  "sub": "ufcf",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Walk me through unlevered free cash flow.",
+  "a": "Start with EBIT, subtract taxes on EBIT to get NOPAT, add back D&A and other non-cash charges, subtract capex and the increase in net working capital. The result is cash available to all capital providers.",
+  "rubric": [
+   "EBIT to NOPAT",
+   "Add back non-cash",
+   "Subtract capex and NWC"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dcf-002",
+  "sub": "ufcf",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Why do we use unlevered rather than levered free cash flow in a DCF?",
+  "a": "Unlevered cash flows are available to all capital providers and are discounted at WACC to get enterprise value; the capital structure is reflected in WACC and in the bridge to equity value, so you avoid double counting financing effects.",
+  "rubric": [
+   "Capital structure neutral",
+   "Pairs with WACC and EV"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dcf-003",
+  "sub": "ufcf",
+  "diff": "standard",
+  "type": "concept",
+  "q": "Why do we use EBIT x (1 - t) instead of net income?",
+  "a": "Net income is after interest. Unlevered flows exclude financing, so we tax EBIT as if the company had no debt.",
+  "rubric": [
+   "After interest",
+   "Unlevered logic"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dcf-004",
+  "sub": "ufcf",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Depreciation increases by $10 with a 25% tax rate. What happens to UFCF?",
+  "a": "EBIT falls $10 and NOPAT falls $7.50, but adding back $10 of depreciation gives UFCF +$2.50 (the tax shield).",
+  "rubric": [
+   "NOPAT -$7.50",
+   "Add back $10",
+   "+$2.50"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dcf-005",
+  "sub": "ufcf",
+  "diff": "hard",
+  "type": "concept",
+  "q": "How should SBC and operating leases be handled in UFCF?",
+  "a": "Treat SBC consistently as an expense (do not add it back) or account for dilution; for leases, either keep rent as an expense (exclude liabilities from EV) or treat leases as debt and remove rent from cash flows. Consistency is the rule.",
+  "rubric": [
+   "SBC",
+   "Leases",
+   "Consistency"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dcf-006",
+  "sub": "wacc",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Walk me through WACC and what it represents.",
+  "a": "WACC is the weighted average of the cost of equity and after-tax cost of debt using market-value weights. It is the required return investors demand for providing capital to the business and the discount rate for UFCF.",
+  "rubric": [
+   "Weighted average",
+   "After-tax Kd",
+   "Discount rate"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dcf-007",
+  "sub": "wacc",
+  "diff": "basic",
+  "type": "concept",
+  "q": "How do you calculate the cost of equity?",
+  "a": "With CAPM: risk-free rate + beta x equity risk premium, sometimes adding a size or company-specific premium.",
+  "rubric": [
+   "rf + beta x ERP"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dcf-008",
+  "sub": "wacc",
+  "diff": "standard",
+  "type": "concept",
+  "q": "Why is the cost of debt tax-affected?",
+  "a": "Interest is tax-deductible, so the effective cost to the company is lower by the tax rate: Kd x (1 - t).",
+  "rubric": [
+   "Interest deductible"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dcf-009",
+  "sub": "wacc",
+  "diff": "hard",
+  "type": "concept",
+  "q": "How do you unlever and relever beta?",
+  "a": "Unlever each comparable's beta to remove its leverage: unlevered beta = levered beta / (1 + (1 - t) x D/E). Average the unlevered betas, then relever at the target's capital structure: levered beta = unlevered x (1 + (1 - t) x D/E).",
+  "rubric": [
+   "Unlever formula",
+   "Average",
+   "Relever at target"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dcf-010",
+  "sub": "wacc",
+  "diff": "hard",
+  "type": "concept",
+  "q": "As a company adds debt, what happens to WACC and why might it eventually rise?",
+  "a": "Initially WACC falls because debt is cheaper and tax-deductible. Beyond a point, financial distress risk raises both the cost of equity and the cost of debt, so WACC rises. There is an optimal capital structure.",
+  "rubric": [
+   "Falls at first",
+   "Distress costs",
+   "Optimal structure"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dcf-011",
+  "sub": "terminal-value",
+  "diff": "basic",
+  "type": "concept",
+  "q": "What are the two ways to compute terminal value?",
+  "a": "The perpetuity growth (Gordon) method, FCF x (1 + g) / (WACC - g), and the exit multiple method, final-year EBITDA x a market multiple.",
+  "rubric": [
+   "Gordon",
+   "Exit multiple"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dcf-012",
+  "sub": "terminal-value",
+  "diff": "standard",
+  "type": "concept",
+  "q": "Which terminal value method do you prefer and why?",
+  "a": "Practitioners often use both: Gordon growth is intrinsic but sensitive to g and WACC; exit multiple reflects market pricing but embeds current market conditions. Cross-check each against the other.",
+  "rubric": [
+   "Pros and cons",
+   "Cross-check"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dcf-013",
+  "sub": "terminal-value",
+  "diff": "standard",
+  "type": "concept",
+  "q": "What perpetuity growth rate is reasonable?",
+  "a": "Generally at or below long-run nominal GDP or inflation, often 2-3%. It cannot exceed the economy's growth indefinitely.",
+  "rubric": [
+   "Below GDP",
+   "About 2-3%"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dcf-014",
+  "sub": "terminal-value",
+  "diff": "hard",
+  "type": "concept",
+  "q": "How do you cross-check a Gordon growth terminal value?",
+  "a": "Compute the implied exit multiple (TV / final-year EBITDA) and compare to trading and precedent multiples; for an exit multiple, compute the implied perpetuity growth rate = (TV x WACC - FCF) / (TV + FCF).",
+  "rubric": [
+   "Implied multiple",
+   "Implied g formula"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dcf-015",
+  "sub": "terminal-value",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Terminal value is 80% of enterprise value. Is that a concern and what do you do?",
+  "a": "It is common but a concern: most value rests on assumptions about far-future cash flows. Extend the forecast, check implied multiples and growth, and show wide sensitivities.",
+  "rubric": [
+   "Common but risky",
+   "Cross-checks"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dcf-016",
+  "sub": "sensitivity",
+  "diff": "basic",
+  "type": "concept",
+  "q": "What would you sensitize in a DCF?",
+  "a": "WACC against terminal growth rate or exit multiple, and also key operating drivers such as revenue growth and margins.",
+  "rubric": [
+   "WACC",
+   "Terminal assumptions"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dcf-017",
+  "sub": "sensitivity",
+  "diff": "basic",
+  "type": "concept",
+  "q": "If WACC rises by one percentage point, what happens to value?",
+  "a": "Value falls, since cash flows are discounted at a higher rate; terminal value is hit hardest.",
+  "rubric": [
+   "Value falls",
+   "TV most sensitive"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dcf-018",
+  "sub": "sensitivity",
+  "diff": "standard",
+  "type": "concept",
+  "q": "Which usually matters more: a 1-point change in WACC or in terminal growth?",
+  "a": "Both matter; the impact depends on the spread between WACC and g. Small spreads make value extremely sensitive to either.",
+  "rubric": [
+   "Spread logic"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dcf-019",
+  "sub": "sensitivity",
+  "diff": "hard",
+  "type": "concept",
+  "q": "FCF $100mm, g 2%. Compare terminal value at WACC 9% and 10%.",
+  "a": "At 9%: 100 x 1.02 / 0.07 = $1,457mm. At 10%: 100 x 1.02 / 0.08 = $1,275mm. A 1-point rise cuts TV about 12.5%.",
+  "rubric": [
+   "Both TVs",
+   "About 12.5%"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dcf-020",
+  "sub": "sensitivity",
+  "diff": "hard",
+  "type": "concept",
+  "q": "How do you present DCF results to a client?",
+  "a": "As a range, not a point: a sensitivity table, and a football field that compares the DCF range to comps and precedents, with the key assumptions stated.",
+  "rubric": [
+   "Range",
+   "Football field",
+   "Assumptions"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dcf-021",
+  "sub": "dcf-pitfalls",
+  "diff": "basic",
+  "type": "concept",
+  "q": "What are the main weaknesses of a DCF?",
+  "a": "High sensitivity to assumptions (growth, margins, WACC, terminal value), reliance on forecasts, and difficulty valuing early-stage companies; small input changes swing value.",
+  "rubric": [
+   "Sensitivity",
+   "Forecast risk"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dcf-022",
+  "sub": "dcf-pitfalls",
+  "diff": "standard",
+  "type": "concept",
+  "q": "What is the mid-year convention?",
+  "a": "It assumes cash flows arrive evenly through the year, so each year's cash flow is discounted at N - 0.5 instead of N. This raises value slightly.",
+  "rubric": [
+   "N - 0.5",
+   "Raises value"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dcf-023",
+  "sub": "dcf-pitfalls",
+  "diff": "standard",
+  "type": "concept",
+  "q": "How do you get from a DCF's enterprise value to a share price?",
+  "a": "Subtract debt, preferred and NCI and add cash to reach equity value, then divide by diluted shares (computed at the implied price, which is circular).",
+  "rubric": [
+   "EV to equity bridge",
+   "Diluted shares"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dcf-024",
+  "sub": "dcf-pitfalls",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Under the mid-year convention, how do you discount a Gordon growth terminal value versus an exit multiple terminal value?",
+  "a": "A Gordon terminal value built on mid-year flows is discounted at N - 0.5 (equivalently, multiply by (1 + WACC)^0.5), while an exit multiple terminal value is discounted at N because it assumes a sale at year end.",
+  "rubric": [
+   "Gordon N - 0.5",
+   "Exit multiple N"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dcf-025",
+  "sub": "dcf-pitfalls",
+  "diff": "hard",
+  "type": "concept",
+  "q": "A DCF assumes 15% revenue growth in perpetuity and a low WACC. What is wrong and how do you spot it?",
+  "a": "Growth that exceeds the economy forever is impossible; with low WACC it can even produce a negative denominator. Spot it by checking implied terminal multiples and growth and taper growth toward long-run GDP.",
+  "rubric": [
+   "Unrealistic growth",
+   "Implied checks"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dcf-026",
+  "sub": "terminal-value",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "Walk me through computing a DCF's terminal value both ways and how you would check them against each other.",
+  "a": "Gordon: FCF x (1+g)/(WACC-g); exit multiple: EBITDA x multiple. Compare implied multiple from Gordon with market multiples and the implied g from the exit multiple with long-run growth. Discount TV to today.",
+  "rubric": [
+   "Both methods",
+   "Cross-check",
+   "Discounting"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dcf-027",
+  "sub": "wacc",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "Walk me through the calculation of WACC for a company, including how you get beta.",
+  "a": "Pick peers, unlever betas, average, relever at the target capital structure; cost of equity via CAPM; after-tax cost of debt; weight by market values.",
+  "rubric": [
+   "Beta process",
+   "Cost of equity",
+   "Weights and tax"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dcf-w-ufcf",
+  "sub": "ufcf",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "Walk me through ufcf out loud, as you would to a senior banker: the core idea, one worked example, and the mistakes to avoid. Keep it under two minutes.",
+  "a": "Unlevered free cash flow is the cash a business generates for all capital providers before any financing. UFCF = EBIT x (1 - tax rate) + D&A - capex - increase in net working capital (with adjustments such as SBC treated consistently). Strip out financing so you value the operations, not the capital structure. Start from operating profit after tax, add back non-cash charges, then subtract the cash the business must reinvest. Example: EBIT $400mm, tax 20%, D&A $40mm, capex $80mm, increase in NWC $15mm. UFCF is $265mm. Common mistakes: Starting from net income without adding back after-tax interest.; Forgetting the change in working capital.; Treating SBC inconsistently.",
+  "rubric": [
+   "States the core idea clearly and correctly",
+   "Works through an example with specific numbers or details",
+   "Names at least two common mistakes",
+   "Structured and under two minutes"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dcf-w-sensitivity",
+  "sub": "sensitivity",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "Walk me through sensitivity out loud, as you would to a senior banker: the core idea, one worked example, and the mistakes to avoid. Keep it under two minutes.",
+  "a": "Sensitivity analysis shows how value changes with key assumptions, typically WACC against terminal growth or exit multiple. It turns a point estimate into a range that can be defended. A DCF is a statement about assumptions. Showing the range makes clear which assumptions drive value and how much margin for error the valuation has. Example: Final-year FCF $100mm, g 2%. Compare WACC 9% and 10%. TV falls about 12.5% when WACC rises 1 point. Common mistakes: Presenting one number as if it were precise.; Using unrealistically wide or narrow ranges.; Hard-coding sensitivity tables instead of using data tables.",
+  "rubric": [
+   "States the core idea clearly and correctly",
+   "Works through an example with specific numbers or details",
+   "Names at least two common mistakes",
+   "Structured and under two minutes"
+  ],
+  "verified": false
+ },
+ {
+  "id": "dcf-w-dcf-pitfalls",
+  "sub": "dcf-pitfalls",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "Walk me through dcf pitfalls out loud, as you would to a senior banker: the core idea, one worked example, and the mistakes to avoid. Keep it under two minutes.",
+  "a": "A DCF is only as good as its inputs. Common problems: terminal value dominating the result, aggressive growth assumptions, inconsistent discounting conventions, wrong WACC weights, double counting, and failing to bridge from EV to equity value correctly. Check the DCF the way a skeptic would: how much of the value is in the terminal year, how realistic are growth and margins, and does the implied exit multiple or growth rate make sense? Example: A DCF gives EV $2,000mm. Net debt is $400mm, 100mm diluted shares. Implied share price is about $16 (iterate the diluted share count). Common mistakes: Discounting a Gordon terminal value at N when using mid-year cash flows.; Using the wrong tax rate or double counting capex.; Forgetting preferred stock and noncontrolling interest in the bridge.",
+  "rubric": [
+   "States the core idea clearly and correctly",
+   "Works through an example with specific numbers or details",
+   "Names at least two common mistakes",
+   "Structured and under two minutes"
+  ],
+  "verified": false
+ }
+]

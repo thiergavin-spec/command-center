@@ -1,0 +1,364 @@
+[
+ {
+  "id": "mkt-001",
+  "sub": "recent-deals",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Tell me about a recent deal you have been following.",
+  "a": "No fixed answer: use a deal you researched. A strong answer states the parties, price and premium, rationale, multiple, financing, risks and your view in under 90 seconds, using only numbers you verified from a press release or filing.",
+  "rubric": [
+   "Parties and price",
+   "Rationale",
+   "Financing or multiple",
+   "Risks",
+   "Your view"
+  ],
+  "verified": false
+ },
+ {
+  "id": "mkt-002",
+  "sub": "recent-deals",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Why did the buyer make this acquisition?",
+  "a": "Name the strategic rationale: scale, new products or markets, cost synergies, vertical integration, defensive reasons, or financial engineering (for sponsors), and connect it to the deal's price.",
+  "rubric": [
+   "Clear rationale",
+   "Linked to price"
+  ],
+  "verified": false
+ },
+ {
+  "id": "mkt-003",
+  "sub": "recent-deals",
+  "diff": "standard",
+  "type": "concept",
+  "q": "How would you evaluate whether the price paid was reasonable?",
+  "a": "Compare the implied EV/EBITDA or EV/revenue to precedents and trading comps, consider premium paid and synergies relative to the premium, and check accretion for the buyer.",
+  "rubric": [
+   "Multiples",
+   "Premium",
+   "Synergies"
+  ],
+  "verified": false
+ },
+ {
+  "id": "mkt-004",
+  "sub": "recent-deals",
+  "diff": "standard",
+  "type": "concept",
+  "q": "What are the main risks to closing or realizing the deal's value?",
+  "a": "Regulatory approval (antitrust), shareholder votes, financing, and integration risks including culture and customer retention.",
+  "rubric": [
+   "Regulatory",
+   "Integration"
+  ],
+  "verified": false
+ },
+ {
+  "id": "mkt-005",
+  "sub": "recent-deals",
+  "diff": "standard",
+  "type": "concept",
+  "q": "Who advised on the deal and what does that tell you?",
+  "a": "Use the real advisors from the press release; discuss the role of sell-side and buy-side advisors, fairness opinions and financing banks. If you do not know, say you would check the filing.",
+  "rubric": [
+   "Advisors from filing",
+   "Roles"
+  ],
+  "verified": false
+ },
+ {
+  "id": "mkt-006",
+  "sub": "recent-deals",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Pitch me an idea: which company should acquire another in a sector you follow, and why?",
+  "a": "Choose a real pair, justify strategic fit, estimate accretion and synergies, address regulatory risk and financing. The point is structured thinking, not being right.",
+  "rubric": [
+   "Fit",
+   "Valuation logic",
+   "Risks"
+  ],
+  "verified": false
+ },
+ {
+  "id": "mkt-007",
+  "sub": "recent-deals",
+  "diff": "hard",
+  "type": "concept",
+  "q": "A deal was announced at a 40% premium. How do you decide if it is too high?",
+  "a": "Compare against typical premiums for the sector and size, against the target's trading history and sum-of-the-parts value, and check what synergies are needed to justify it versus achievable synergies.",
+  "rubric": [
+   "Benchmark premiums",
+   "Synergy test"
+  ],
+  "verified": false
+ },
+ {
+  "id": "mkt-008",
+  "sub": "recent-deals",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Walk me through how the financing of a large deal might be structured.",
+  "a": "A mix of cash on hand, new debt (investment-grade or leveraged loans and bonds), and stock; bridge financing may be committed at announcement and refinanced with bonds, with rating agency implications.",
+  "rubric": [
+   "Cash, debt, stock",
+   "Bridge loan"
+  ],
+  "verified": false
+ },
+ {
+  "id": "mkt-009",
+  "sub": "recent-deals",
+  "diff": "standard",
+  "type": "concept",
+  "q": "What is a break fee (termination fee) and why is it used?",
+  "a": "A fee paid by a target (or buyer) if the deal fails under specified conditions; it compensates for costs and deters competing bids.",
+  "rubric": [
+   "Defines fee",
+   "Purpose"
+  ],
+  "verified": false
+ },
+ {
+  "id": "mkt-010",
+  "sub": "recent-deals",
+  "diff": "standard",
+  "type": "concept",
+  "q": "What is the difference between a strategic and a financial buyer?",
+  "a": "Strategics are operating companies seeking synergies and can pay more; financial sponsors seek returns through leverage and operational improvement, so their price is limited by LBO math.",
+  "rubric": [
+   "Synergies",
+   "LBO math"
+  ],
+  "verified": false
+ },
+ {
+  "id": "mkt-011",
+  "sub": "recent-deals",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Why do many large deals get blocked or delayed?",
+  "a": "Antitrust review (market concentration), national security reviews, shareholder opposition and financing issues; remedies include divestitures.",
+  "rubric": [
+   "Antitrust",
+   "Remedies"
+  ],
+  "verified": false
+ },
+ {
+  "id": "mkt-012",
+  "sub": "recent-deals",
+  "diff": "hard",
+  "type": "concept",
+  "q": "What does the deal tell you about the state of the M&A market?",
+  "a": "Link it to credit availability, equity valuations, regulatory climate and CEO confidence, and say whether it is a one-off or part of a trend with other deals.",
+  "rubric": [
+   "Market link",
+   "Trend vs. one-off"
+  ],
+  "verified": false
+ },
+ {
+  "id": "mkt-013",
+  "sub": "recent-deals",
+  "diff": "standard",
+  "type": "concept",
+  "q": "How do you find reliable information on a deal quickly?",
+  "a": "The company press release and 8-K or merger agreement, then reputable news (Wall Street Journal, Reuters, Financial Times) for context; avoid relying on rumors.",
+  "rubric": [
+   "Primary sources",
+   "Reputable news"
+  ],
+  "verified": false
+ },
+ {
+  "id": "mkt-014",
+  "sub": "market-awareness",
+  "diff": "basic",
+  "type": "concept",
+  "q": "What is the stock market doing today and why?",
+  "a": "Use today's Markets tab: name the S&P 500, Nasdaq and Dow moves, the 10-year yield and the main driver (earnings, data, Fed, geopolitics). The format matters: level, move, reason.",
+  "rubric": [
+   "Levels and moves",
+   "A driver"
+  ],
+  "verified": false
+ },
+ {
+  "id": "mkt-015",
+  "sub": "market-awareness",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Where is the Fed funds rate and what is the market expecting next?",
+  "a": "State the current target range and the expected direction based on the latest FOMC and futures pricing; verify before the interview.",
+  "rubric": [
+   "Current rate",
+   "Expectation"
+  ],
+  "verified": false
+ },
+ {
+  "id": "mkt-016",
+  "sub": "market-awareness",
+  "diff": "basic",
+  "type": "concept",
+  "q": "What is the 10-year Treasury yield and why do bankers care?",
+  "a": "It is the benchmark risk-free rate for long-term discounting; it drives DCF discount rates, mortgage rates and financing costs.",
+  "rubric": [
+   "Risk-free benchmark",
+   "Valuation and financing"
+  ],
+  "verified": false
+ },
+ {
+  "id": "mkt-017",
+  "sub": "market-awareness",
+  "diff": "standard",
+  "type": "concept",
+  "q": "How do rising interest rates affect valuations and M&A activity?",
+  "a": "Higher discount rates reduce DCF values and multiples; higher financing costs hurt LBOs; deal volumes typically fall while uncertainty is high.",
+  "rubric": [
+   "Valuations",
+   "Financing",
+   "Volumes"
+  ],
+  "verified": false
+ },
+ {
+  "id": "mkt-018",
+  "sub": "market-awareness",
+  "diff": "standard",
+  "type": "concept",
+  "q": "What does an inverted yield curve signal?",
+  "a": "Short-term yields exceed long-term yields, historically a signal that markets expect slower growth or rate cuts, and has often preceded recessions.",
+  "rubric": [
+   "Definition",
+   "Signal"
+  ],
+  "verified": false
+ },
+ {
+  "id": "mkt-019",
+  "sub": "market-awareness",
+  "diff": "standard",
+  "type": "concept",
+  "q": "What is the difference between an IPO, a follow-on offering and a debt offering?",
+  "a": "An IPO is the first sale of shares to the public; a follow-on is additional shares sold by a public company; a debt offering raises capital through bonds or notes.",
+  "rubric": [
+   "Three definitions"
+  ],
+  "verified": false
+ },
+ {
+  "id": "mkt-020",
+  "sub": "market-awareness",
+  "diff": "hard",
+  "type": "concept",
+  "q": "How does an environment of falling rates and rising equity prices change the work bankers do?",
+  "a": "ECM volumes (IPOs and follow-ons) rise, M&A strengthens as financing gets cheaper and boards gain confidence, refinancing in DCM picks up, while restructuring slows.",
+  "rubric": [
+   "ECM",
+   "M&A",
+   "DCM and restructuring"
+  ],
+  "verified": false
+ },
+ {
+  "id": "mkt-021",
+  "sub": "market-awareness",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Credit spreads widen sharply. What happens to LBOs, high-yield issuance and M&A?",
+  "a": "Financing becomes more expensive or unavailable, LBO returns fall, high-yield issuance slows, M&A volumes and valuations drop.",
+  "rubric": [
+   "Financing",
+   "Volumes"
+  ],
+  "verified": false
+ },
+ {
+  "id": "mkt-022",
+  "sub": "market-awareness",
+  "diff": "standard",
+  "type": "concept",
+  "q": "What is the VIX and what does it tell you?",
+  "a": "The CBOE volatility index measures expected 30-day S&P 500 volatility implied by options; high readings indicate fear or uncertainty.",
+  "rubric": [
+   "Definition",
+   "Signal"
+  ],
+  "verified": false
+ },
+ {
+  "id": "mkt-023",
+  "sub": "market-awareness",
+  "diff": "standard",
+  "type": "concept",
+  "q": "What are the main drivers of oil and gold prices?",
+  "a": "Oil: supply (OPEC+, shale), demand and geopolitics. Gold: real rates, the dollar, inflation fears and safe-haven demand.",
+  "rubric": [
+   "Oil",
+   "Gold"
+  ],
+  "verified": false
+ },
+ {
+  "id": "mkt-024",
+  "sub": "market-awareness",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Why might the dollar strengthen when global uncertainty rises?",
+  "a": "It is a safe-haven currency, and global dollar funding needs rise in stress; higher US rates also attract capital.",
+  "rubric": [
+   "Safe haven",
+   "Rates"
+  ],
+  "verified": false
+ },
+ {
+  "id": "mkt-025",
+  "sub": "market-awareness",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Explain a market story you could discuss for five minutes that connects rates, earnings and deals.",
+  "a": "Pick one coherent narrative (for example the effect of rates on valuations and M&A in a sector), include data points checked that morning, and finish with what you would watch next.",
+  "rubric": [
+   "Coherent narrative",
+   "Fresh data",
+   "What to watch"
+  ],
+  "verified": false
+ },
+ {
+  "id": "mkt-026",
+  "sub": "recent-deals",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "Give me a 60-second pitch on a recent deal you followed.",
+  "a": "(Template: parties, price, rationale, valuation, financing, risks, your view.)",
+  "rubric": [
+   "Under 60 seconds",
+   "All template parts",
+   "Verified numbers"
+  ],
+  "verified": false
+ },
+ {
+  "id": "mkt-027",
+  "sub": "market-awareness",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "Give me your 90-second market update as if you were starting a morning meeting.",
+  "a": "Equities, rates, credit, commodities, dollar, main driver, and what matters for deals today.",
+  "rubric": [
+   "Levels",
+   "Drivers",
+   "Deal implications"
+  ],
+  "verified": false
+ }
+]

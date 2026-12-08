@@ -1,0 +1,16 @@
+{
+ "profile": {
+  "name": "Alex"
+ },
+ "weather": {
+  "city": "Springfield",
+  "lat": 39.78,
+  "lon": -89.65,
+  "unit": "fahrenheit"
+ },
+ "ib_prep": {
+  "ready_by": ""
+ },
+ "repo_url": "https://github.com/thiergavin-spec/command-center",
+ "demo_mode": true
+}

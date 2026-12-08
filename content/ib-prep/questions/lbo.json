@@ -1,0 +1,410 @@
+[
+ {
+  "id": "lbo-001",
+  "sub": "sources-uses",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Walk me through a sources and uses table in an LBO.",
+  "a": "Uses are the purchase price (equity or EV), refinancing of existing debt, fees and minimum cash. Sources are debt tranches, sponsor equity and rollover or management equity. Sponsor equity is the plug that makes sources equal uses.",
+  "rubric": [
+   "Uses listed",
+   "Sources listed",
+   "Equity is the plug"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lbo-002",
+  "sub": "sources-uses",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Why do sponsors use leverage in an LBO?",
+  "a": "Debt is cheaper than equity and tax-deductible, so using less equity amplifies returns on the equity invested, as long as the business can service the debt.",
+  "rubric": [
+   "Amplifies returns",
+   "Cheaper and deductible"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lbo-003",
+  "sub": "sources-uses",
+  "diff": "standard",
+  "type": "concept",
+  "q": "Why is sponsor equity treated as the plug?",
+  "a": "Lenders set debt capacity by leverage and coverage constraints, so the sponsor funds whatever remains of the total uses.",
+  "rubric": [
+   "Debt capacity limited"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lbo-004",
+  "sub": "sources-uses",
+  "diff": "hard",
+  "type": "concept",
+  "q": "EV $1,000mm at 10x EBITDA of $100mm, fees 3% of EV, debt 5x EBITDA. How much sponsor equity?",
+  "a": "Uses = 1,000 + 30 = $1,030mm; debt = $500mm; sponsor equity = $530mm.",
+  "rubric": [
+   "Fees in uses",
+   "Debt 5x",
+   "$530mm"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lbo-005",
+  "sub": "sources-uses",
+  "diff": "hard",
+  "type": "concept",
+  "q": "How do management rollover and an option pool affect sources and uses and returns?",
+  "a": "Rollover equity is a non-cash source that reduces the sponsor's cash needed; the option pool dilutes the sponsor's ownership at exit, lowering sponsor returns.",
+  "rubric": [
+   "Rollover as a source",
+   "Option dilution"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lbo-006",
+  "sub": "debt-schedule",
+  "diff": "basic",
+  "type": "concept",
+  "q": "What is a cash sweep?",
+  "a": "A feature (or modeling assumption) where excess free cash flow after mandatory repayments is used to prepay debt, usually the most senior prepayable tranche first.",
+  "rubric": [
+   "Excess cash repays debt",
+   "Senior first"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lbo-007",
+  "sub": "debt-schedule",
+  "diff": "basic",
+  "type": "concept",
+  "q": "In what order is debt repaid and why?",
+  "a": "By seniority: revolver, then term loans, then senior notes, then subordinated or mezzanine, because senior lenders have first claim and the lowest cost.",
+  "rubric": [
+   "Seniority order"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lbo-008",
+  "sub": "debt-schedule",
+  "diff": "standard",
+  "type": "concept",
+  "q": "Interest on beginning balance or average balance? What is the circularity?",
+  "a": "Beginning balance is simpler. Average balance is more accurate but circular: interest depends on ending debt, which depends on cash flow after interest. Excel needs iterative calculation or a circuit breaker.",
+  "rubric": [
+   "Both methods",
+   "Circularity explained"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lbo-009",
+  "sub": "debt-schedule",
+  "diff": "hard",
+  "type": "concept",
+  "q": "What is PIK interest and how does it affect the model?",
+  "a": "Payment-in-kind interest accrues to the principal instead of being paid in cash, so cash flow is preserved but the debt balance grows and interest compounds; it is common in subordinated or mezzanine debt.",
+  "rubric": [
+   "Accrues to principal",
+   "Cash preserved, debt grows"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lbo-010",
+  "sub": "debt-schedule",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Free cash flow after interest is negative in year 2. What happens in the model?",
+  "a": "The revolver is drawn to fund the shortfall and no cash sweep occurs; leverage rises and covenants may be tested. It signals the structure may be too aggressive.",
+  "rubric": [
+   "Revolver draw",
+   "Covenant risk"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lbo-011",
+  "sub": "returns",
+  "diff": "basic",
+  "type": "concept",
+  "q": "How do you calculate IRR and MOIC in an LBO?",
+  "a": "MOIC = exit equity / entry equity. With no interim cash flows, IRR = MOIC^(1/years) - 1; otherwise use the internal rate of return of all flows.",
+  "rubric": [
+   "MOIC formula",
+   "IRR formula"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lbo-012",
+  "sub": "returns",
+  "diff": "basic",
+  "type": "concept",
+  "q": "What returns do sponsors typically target?",
+  "a": "Roughly 20-25% IRR and about 2-3x MOIC, depending on the fund and holding period.",
+  "rubric": [
+   "20-25% and 2-3x"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lbo-013",
+  "sub": "returns",
+  "diff": "standard",
+  "type": "concept",
+  "q": "A sponsor earns 2.5x over 5 years. What is the IRR?",
+  "a": "2.5^(1/5) - 1 is about 20%.",
+  "rubric": [
+   "About 20%"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lbo-014",
+  "sub": "returns",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Entry at 10x and exit at 8x with EBITDA growing from $100mm to $150mm and debt falling from $500mm to $300mm. What are MOIC and IRR?",
+  "a": "Entry equity $500mm. Exit EV 8 x 150 = $1,200mm; equity 1,200 - 300 = $900mm. MOIC 1.8x; IRR about 12.5%.",
+  "rubric": [
+   "Exit EV $1,200mm",
+   "MOIC 1.8x",
+   "IRR about 12.5%"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lbo-015",
+  "sub": "returns",
+  "diff": "hard",
+  "type": "concept",
+  "q": "How does a dividend recap affect IRR and MOIC?",
+  "a": "It returns cash to the sponsor early, raising IRR (earlier cash) while MOIC may change little or rise slightly; it increases leverage and risk.",
+  "rubric": [
+   "IRR up",
+   "Risk up"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lbo-016",
+  "sub": "paper-lbo",
+  "diff": "basic",
+  "type": "concept",
+  "q": "What is a paper LBO test and what is being tested?",
+  "a": "A mental-math LBO without a calculator, testing structure, math comfort and ability to communicate assumptions and sanity-check returns.",
+  "rubric": [
+   "No calculator",
+   "Structure and communication"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lbo-017",
+  "sub": "paper-lbo",
+  "diff": "standard",
+  "type": "concept",
+  "q": "Outline the steps of a paper LBO.",
+  "a": "Entry EV = EBITDA x multiple; debt = leverage x EBITDA; equity = EV - debt; project EBITDA; estimate cash flow and debt paydown; exit EV = exit EBITDA x multiple; exit equity = exit EV - net debt; MOIC and IRR.",
+  "rubric": [
+   "Entry",
+   "Operations",
+   "Exit",
+   "Returns"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lbo-018",
+  "sub": "paper-lbo",
+  "diff": "standard",
+  "type": "concept",
+  "q": "How do you quickly convert MOIC to an approximate IRR?",
+  "a": "Use benchmarks: 2x in 3 years is about 26%, in 5 years about 15%; 2.5x in 5 years about 20%; 3x in 5 years about 25%.",
+  "rubric": [
+   "Benchmarks"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lbo-019",
+  "sub": "paper-lbo",
+  "diff": "hard",
+  "type": "concept",
+  "q": "EBITDA $100mm, buy at 10x, 5x debt, 5% growth, 40% of EBITDA repays debt, exit at 10x in year 5. Estimate MOIC and IRR.",
+  "a": "Entry equity $500mm. Year-5 EBITDA is about $128mm, exit EV about $1,276mm. Debt repaid about 40% x $580mm cumulative EBITDA = $232mm, so exit debt about $268mm. Exit equity about $1,008mm; MOIC about 2.0x; IRR about 15%.",
+  "rubric": [
+   "Year-5 EBITDA",
+   "Debt paydown",
+   "MOIC about 2.0x",
+   "IRR about 15%"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lbo-020",
+  "sub": "paper-lbo",
+  "diff": "hard",
+  "type": "concept",
+  "q": "In a paper LBO, what do you do if the interviewer changes the exit multiple by one turn?",
+  "a": "Recompute exit EV with the new multiple, keep net debt unchanged, and update equity value, MOIC and IRR. One turn on $128mm EBITDA is $128mm of value, about 0.25x MOIC on $500mm equity.",
+  "rubric": [
+   "Exit EV change",
+   "Net debt unchanged",
+   "Impact quantified"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lbo-021",
+  "sub": "value-creation",
+  "diff": "basic",
+  "type": "concept",
+  "q": "What are the three sources of returns in an LBO?",
+  "a": "EBITDA growth (revenue and margin), multiple expansion and debt paydown (deleveraging).",
+  "rubric": [
+   "Three levers"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lbo-022",
+  "sub": "value-creation",
+  "diff": "basic",
+  "type": "concept",
+  "q": "What makes a good LBO candidate?",
+  "a": "Stable, predictable cash flows, low capex needs, strong management, defensible market position, undervaluation, and a clear exit path.",
+  "rubric": [
+   "Stable cash",
+   "Low capex",
+   "Exit path"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lbo-023",
+  "sub": "value-creation",
+  "diff": "standard",
+  "type": "concept",
+  "q": "Which lever is the least reliable to underwrite and why?",
+  "a": "Multiple expansion, because it depends on market conditions beyond the sponsor's control; sponsors usually assume exit multiple equals entry multiple.",
+  "rubric": [
+   "Market dependent",
+   "Assume flat"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lbo-024",
+  "sub": "value-creation",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Entry $100mm EBITDA at 10x, debt $500mm. Exit $150mm EBITDA at 12x, debt $300mm. Attribute the $1,000mm equity gain.",
+  "a": "EBITDA growth 50 x 10 = $500mm; multiple expansion 2 x 150 = $300mm; debt paydown $200mm. Total $1,000mm.",
+  "rubric": [
+   "Growth $500mm",
+   "Multiple $300mm",
+   "Debt $200mm"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lbo-025",
+  "sub": "value-creation",
+  "diff": "hard",
+  "type": "concept",
+  "q": "How do operational improvements show up in LBO returns?",
+  "a": "Higher revenue and margins lift EBITDA, which raises exit EV and cash flow for debt paydown; cost cuts and pricing power are common levers.",
+  "rubric": [
+   "EBITDA effect",
+   "More cash for paydown"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lbo-026",
+  "sub": "paper-lbo",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "Run a paper LBO out loud: EBITDA $100mm, buy at 10x, 5x debt, 5% growth, 40% of EBITDA repays debt, exit at 10x in year 5.",
+  "a": "Entry EV $1,000mm, debt $500mm, equity $500mm. Year-5 EBITDA about $128mm, exit EV about $1,276mm. Debt paid about $232mm, exit debt about $268mm. Exit equity about $1,008mm; MOIC about 2.0x; IRR about 15%.",
+  "rubric": [
+   "Entry",
+   "Operations",
+   "Exit",
+   "Returns"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lbo-027",
+  "sub": "returns",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "Explain how you would decide whether an LBO delivers a 20% IRR and what you would change to get there.",
+  "a": "Compute MOIC (needs about 2.5x over 5 years). Levers: lower entry price, more debt (within limits), faster EBITDA growth, a higher exit multiple or cash flow for paydown; sensitivity analysis shows which are realistic.",
+  "rubric": [
+   "Target MOIC",
+   "Levers",
+   "Sensitivity"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lbo-w-sources-uses",
+  "sub": "sources-uses",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "Walk me through sources uses out loud, as you would to a senior banker: the core idea, one worked example, and the mistakes to avoid. Keep it under two minutes.",
+  "a": "Sources and uses is the funding table of an LBO. Uses are what you spend (purchase price, refinancing existing debt, fees, minimum cash). Sources are how you pay (debt tranches, sponsor equity, rollover). Sponsor equity is the plug so sources equal uses. Decide how much you can borrow (a multiple of EBITDA), add up everything you must pay, and the sponsor funds the difference. Example: Purchase EV $1,000mm (10x EBITDA of $100mm), fees 3% of EV, debt 5x EBITDA. Sponsor equity is $530mm, about 51% of total capitalization. Common mistakes: Forgetting fees or refinancing existing debt in uses.; Using too much debt without checking interest coverage.; Not balancing sources and uses.",
+  "rubric": [
+   "States the core idea clearly and correctly",
+   "Works through an example with specific numbers or details",
+   "Names at least two common mistakes",
+   "Structured and under two minutes"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lbo-w-debt-schedule",
+  "sub": "debt-schedule",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "Walk me through debt schedule out loud, as you would to a senior banker: the core idea, one worked example, and the mistakes to avoid. Keep it under two minutes.",
+  "a": "The debt schedule tracks each tranche's balance, mandatory amortization, optional prepayment (cash sweep) and interest. Tranches are repaid in order of seniority, and interest is calculated on the beginning or average balance. Each year, cash flow after interest and mandatory repayments pays down debt. Less debt at exit means more equity value for the sponsor. Example: Beginning debt $500mm at 8%, free cash flow before interest $60mm after tax on EBIT. Debt falls to $470mm. Using the average balance would give a smaller interest charge and a circular reference. Common mistakes: Repaying junior debt before senior debt.; Not accounting for mandatory amortization.; Ignoring the circularity from average-balance interest.",
+  "rubric": [
+   "States the core idea clearly and correctly",
+   "Works through an example with specific numbers or details",
+   "Names at least two common mistakes",
+   "Structured and under two minutes"
+  ],
+  "verified": false
+ },
+ {
+  "id": "lbo-w-value-creation",
+  "sub": "value-creation",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "Walk me through value creation out loud, as you would to a senior banker: the core idea, one worked example, and the mistakes to avoid. Keep it under two minutes.",
+  "a": "LBO returns come from three levers: EBITDA growth (revenue growth and margin), multiple expansion, and debt paydown (deleveraging). Good LBO candidates have stable cash flows, low capex, strong management, defensible positions and a clear exit. Of the three levers, EBITDA growth and debt paydown are most controllable; multiple expansion depends on the market and is the least reliable to underwrite. Example: Entry: EBITDA $100mm at 10x (EV $1,000mm), debt $500mm. Exit: EBITDA $150mm at 12x (EV $1,800mm), debt $300mm. Roughly half of the gain is EBITDA growth, 30% multiple expansion and 20% deleveraging. Common mistakes: Relying on multiple expansion to hit returns.; Ignoring cyclicality when using high leverage.; Forgetting that high capex reduces debt paydown.",
+  "rubric": [
+   "States the core idea clearly and correctly",
+   "Works through an example with specific numbers or details",
+   "Names at least two common mistakes",
+   "Structured and under two minutes"
+  ],
+  "verified": false
+ }
+]

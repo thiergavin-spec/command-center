@@ -1,0 +1,188 @@
+{
+ "bank-tiers": {
+  "core": "Investment banks fall into rough tiers. Bulge brackets are global, full-service banks with large balance sheets (for example Goldman Sachs, Morgan Stanley, J.P. Morgan, Bank of America and Citi). Elite boutiques are advisory-only firms (for example Evercore, Lazard, Moelis, PJT, Centerview). Middle-market banks focus on mid-size deals (for example Houlihan Lokey, Jefferies and Baird), and smaller or industry boutiques fill niches.",
+  "model": "Tiers differ on deal size, services (advice only vs. financing and trading), compensation, culture and exits. Boutiques rely on reputation and relationships; bulge brackets win mandates partly with financing capacity.",
+  "example": {
+   "setup": "A client wants M&A advice and committed financing for a $10bn acquisition.",
+   "steps": [
+    "A bulge bracket can advise and commit balance-sheet financing, bundling both.",
+    "An elite boutique can give independent advice but typically does not provide financing.",
+    "The client may hire a boutique for advice and a bulge bracket for financing."
+   ],
+   "answer": "The mandate often depends on whether advice, financing, or both are needed."
+  },
+  "questions": [
+   "What is the difference between a bulge bracket and an elite boutique?",
+   "What do middle-market banks do?",
+   "Where do you want to work and why?"
+  ],
+  "mistakes": [
+   "Treating tiers as a strict ranking rather than different business models.",
+   "Naming firms you cannot describe.",
+   "Assuming all banks do all products."
+  ],
+  "reading": [
+   {
+    "title": "Mergers & Inquisitions: IB recruitment guide",
+    "url": "https://mergersandinquisitions.com/investment-banking/recruitment/"
+   },
+   {
+    "title": "Mergers & Inquisitions: IB interview questions and answers",
+    "url": "https://mergersandinquisitions.com/investment-banking-interview-questions-and-answers/"
+   }
+  ],
+  "check": [
+   {
+    "q": "Elite boutiques mainly provide:",
+    "options": [
+     "Advisory services",
+     "Retail banking",
+     "Commercial lending"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Bulge brackets are known for:",
+    "options": [
+     "Global scale and balance sheets",
+     "Only small deals",
+     "Only restructuring"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Middle-market banks focus on:",
+    "options": [
+     "Mid-size deals",
+     "Mega mergers only",
+     "Retail"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "groups": {
+  "core": "Banks split into coverage groups (organized by industry or client type, such as TMT, healthcare, financial institutions, consumer and retail, industrials, energy and power, real estate, and financial sponsors) and product groups (M&A, equity capital markets, debt capital markets and leveraged finance, restructuring, and others).",
+  "model": "Coverage bankers own the client relationship and sector expertise; product bankers bring execution expertise in a specific transaction type. A typical deal teams a coverage banker with a product specialist.",
+  "example": {
+   "setup": "A software company wants to sell itself.",
+   "steps": [
+    "The TMT coverage team owns the relationship and sector knowledge.",
+    "The M&A product group brings the sell-side process and valuation expertise.",
+    "Leveraged finance joins if sponsors need financing."
+   ],
+   "answer": "Coverage plus product work together on each deal."
+  },
+  "questions": [
+   "What is the difference between coverage and product groups?",
+   "Which group interests you and why?",
+   "What does ECM do compared with M&A?"
+  ],
+  "mistakes": [
+   "Not being able to explain what a group actually does day to day.",
+   "Picking a group only because it is prestigious.",
+   "Confusing DCM and leveraged finance."
+  ],
+  "reading": [
+   {
+    "title": "Mergers & Inquisitions: IB recruitment guide",
+    "url": "https://mergersandinquisitions.com/investment-banking/recruitment/"
+   },
+   {
+    "title": "Mergers & Inquisitions: IB interview questions and answers",
+    "url": "https://mergersandinquisitions.com/investment-banking-interview-questions-and-answers/"
+   }
+  ],
+  "check": [
+   {
+    "q": "Coverage groups are organized by:",
+    "options": [
+     "Industry or client type",
+     "Product only",
+     "City"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "ECM handles:",
+    "options": [
+     "Equity offerings such as IPOs",
+     "Mergers only",
+     "Loans only"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A deal typically involves:",
+    "options": [
+     "Coverage and product bankers",
+     "Only product",
+     "Only coverage"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "timeline": {
+  "core": "Recruiting for the junior-year summer analyst internship, the main path to a full-time analyst offer, has moved earlier over time, with application windows that often open in the summer or fall before and insight programs for freshmen and sophomores. Dates change each year, so you must verify them on each firm's careers page.",
+  "model": "Think in phases: build knowledge and relationships in freshman and sophomore years, apply to early and diversity programs when open, prepare technicals and fit before the main application window, interview, and convert an internship into a full-time offer.",
+  "example": {
+   "setup": "A freshman wants to prepare for internship recruiting.",
+   "steps": [
+    "Freshman year: coursework, clubs, networking, and a finance society role.",
+    "Sophomore year: apply to early programs, track application windows on firm sites, prepare technicals.",
+    "Junior summer: internship that leads to a full-time offer."
+   ],
+   "answer": "Start networking and preparation early, and verify every date on the firm's site."
+  },
+  "questions": [
+   "Walk me through the recruiting timeline.",
+   "What should a freshman do now?",
+   "How early do firms recruit for summer analysts?"
+  ],
+  "mistakes": [
+   "Relying on last year's dates.",
+   "Starting technical preparation only when applications open.",
+   "Not tracking deadlines."
+  ],
+  "reading": [
+   {
+    "title": "Mergers & Inquisitions: IB recruitment guide",
+    "url": "https://mergersandinquisitions.com/investment-banking/recruitment/"
+   },
+   {
+    "title": "Mergers & Inquisitions: IB interview questions and answers",
+    "url": "https://mergersandinquisitions.com/investment-banking-interview-questions-and-answers/"
+   }
+  ],
+  "check": [
+   {
+    "q": "Recruiting dates:",
+    "options": [
+     "Change each year and must be verified",
+     "Never change",
+     "Are fixed by law"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The summer analyst internship usually leads to:",
+    "options": [
+     "A full-time offer",
+     "Nothing",
+     "A loan"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Freshmen should:",
+    "options": [
+     "Build knowledge and network early",
+     "Wait",
+     "Skip"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

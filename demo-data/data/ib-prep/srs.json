@@ -1,0 +1,130 @@
+{
+ "cards": {
+  "acc-001": {
+   "ef": 2.5,
+   "reps": 2,
+   "interval": 6,
+   "due": "@+2d",
+   "last": "@-2d"
+  },
+  "acc-003": {
+   "ef": 2.5,
+   "reps": 2,
+   "interval": 6,
+   "due": "@+5d",
+   "last": "@-4d"
+  },
+  "acc-004": {
+   "ef": 2.5,
+   "reps": 2,
+   "interval": 6,
+   "due": "@+6d",
+   "last": "@-2d"
+  },
+  "acc-005": {
+   "ef": 2.5,
+   "reps": 2,
+   "interval": 6,
+   "due": "@-2d",
+   "last": "@-1d"
+  },
+  "acc-041": {
+   "ef": 2.5,
+   "reps": 2,
+   "interval": 6,
+   "due": "@+1d",
+   "last": "@-3d"
+  },
+  "acc-042": {
+   "ef": 2.5,
+   "reps": 2,
+   "interval": 6,
+   "due": "@+0d",
+   "last": "@-1d"
+  },
+  "acc-002": {
+   "ef": 2.5,
+   "reps": 2,
+   "interval": 6,
+   "due": "@-1d",
+   "last": "@-7d"
+  },
+  "acc-006": {
+   "ef": 2.5,
+   "reps": 2,
+   "interval": 6,
+   "due": "@+2d",
+   "last": "@-5d"
+  },
+  "acc-007": {
+   "ef": 2.5,
+   "reps": 2,
+   "interval": 6,
+   "due": "@+5d",
+   "last": "@-5d"
+  },
+  "acc-009": {
+   "ef": 2.5,
+   "reps": 2,
+   "interval": 6,
+   "due": "@+6d",
+   "last": "@-4d"
+  },
+  "acc-010": {
+   "ef": 2.5,
+   "reps": 2,
+   "interval": 6,
+   "due": "@-1d",
+   "last": "@-7d"
+  },
+  "acc-043": {
+   "ef": 2.5,
+   "reps": 2,
+   "interval": 6,
+   "due": "@-1d",
+   "last": "@-2d"
+  },
+  "acc-012": {
+   "ef": 2.5,
+   "reps": 2,
+   "interval": 6,
+   "due": "@+2d",
+   "last": "@-1d"
+  },
+  "acc-013": {
+   "ef": 2.5,
+   "reps": 2,
+   "interval": 6,
+   "due": "@+5d",
+   "last": "@-8d"
+  },
+  "acc-015": {
+   "ef": 2.5,
+   "reps": 2,
+   "interval": 6,
+   "due": "@-2d",
+   "last": "@-2d"
+  },
+  "acc-011": {
+   "ef": 2.5,
+   "reps": 2,
+   "interval": 6,
+   "due": "@+0d",
+   "last": "@-4d"
+  },
+  "acc-017": {
+   "ef": 2.5,
+   "reps": 2,
+   "interval": 6,
+   "due": "@-2d",
+   "last": "@-2d"
+  },
+  "ev-001": {
+   "ef": 2.5,
+   "reps": 2,
+   "interval": 6,
+   "due": "@+2d",
+   "last": "@-7d"
+  }
+ }
+}

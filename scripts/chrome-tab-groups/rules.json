@@ -1,0 +1,31 @@
+[
+  {
+    "name": "Docs",
+    "color": "blue",
+    "match": [
+      "docs.google.com",
+      "drive.google.com"
+    ]
+  },
+  {
+    "name": "Code",
+    "color": "green",
+    "match": [
+      "github.com"
+    ]
+  },
+  {
+    "name": "Network",
+    "color": "purple",
+    "match": [
+      "linkedin.com"
+    ]
+  },
+  {
+    "name": "Mail",
+    "color": "red",
+    "match": [
+      "mail.google.com"
+    ]
+  }
+]

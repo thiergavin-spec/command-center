@@ -1,0 +1,17 @@
+{
+ "followups": [
+  {
+   "who": "Priya Raman",
+   "note": "Send a thank-you note after last week's call",
+   "due": "@+0d",
+   "added": "@-1d"
+  },
+  {
+   "who": "Marcus Webb",
+   "note": "Follow up on the intro email",
+   "due": "@+2d",
+   "added": "@-1d"
+  }
+ ],
+ "notes": {}
+}

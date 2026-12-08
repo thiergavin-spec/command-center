@@ -1,0 +1,375 @@
+[
+ {
+  "id": "ind-001",
+  "sub": "bank-tiers",
+  "diff": "basic",
+  "type": "concept",
+  "q": "What is the difference between a bulge bracket bank and an elite boutique?",
+  "a": "Bulge brackets are large global banks that provide advisory, financing, trading and research and use their balance sheets. Elite boutiques are advisory-focused firms that win business on expertise and independence and do not offer lending or trading.",
+  "rubric": [
+   "Services differ",
+   "Balance sheet vs. independence"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ind-002",
+  "sub": "bank-tiers",
+  "diff": "basic",
+  "type": "concept",
+  "q": "What do middle-market banks do?",
+  "a": "They advise mid-size companies on M&A, financings and restructurings, often with sector specialization and closer senior involvement.",
+  "rubric": [
+   "Mid-size deals",
+   "Closer involvement"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ind-003",
+  "sub": "bank-tiers",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Name several bulge bracket and elite boutique banks.",
+  "a": "Bulge brackets include Goldman Sachs, Morgan Stanley, J.P. Morgan, Bank of America and Citi; elite boutiques include Evercore, Lazard, Moelis, PJT Partners and Centerview. (Verify current lists; they change.)",
+  "rubric": [
+   "Several of each",
+   "Correct classification"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ind-004",
+  "sub": "bank-tiers",
+  "diff": "standard",
+  "type": "concept",
+  "q": "Why might a client hire a boutique rather than a bulge bracket?",
+  "a": "For independent advice without lending conflicts, senior attention and specialist expertise; bulge brackets may be chosen when financing, global reach or a broad product suite matter.",
+  "rubric": [
+   "Independence",
+   "Attention",
+   "When bulge wins"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ind-005",
+  "sub": "bank-tiers",
+  "diff": "standard",
+  "type": "concept",
+  "q": "How do compensation and culture differ across tiers?",
+  "a": "Bulge brackets are large, structured and offer broad exposure; boutiques tend to have smaller teams, more responsibility and often higher bonus pay tied to advisory fees. Exact details vary.",
+  "rubric": [
+   "Structure",
+   "Responsibility"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ind-006",
+  "sub": "bank-tiers",
+  "diff": "standard",
+  "type": "concept",
+  "q": "What is the 'middle market' and who are its clients?",
+  "a": "Companies with revenue or deal sizes between small businesses and large caps, often private companies and sponsor-backed firms; deal sizes are generally in the tens to hundreds of millions.",
+  "rubric": [
+   "Definition",
+   "Clients"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ind-007",
+  "sub": "bank-tiers",
+  "diff": "hard",
+  "type": "concept",
+  "q": "How do you decide between a bulge bracket and a boutique for your first job?",
+  "a": "Weigh learning, deal exposure, team size, culture, exit opportunities, and the specific group, not just the name; speak to analysts at each.",
+  "rubric": [
+   "Multiple criteria",
+   "Group matters"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ind-008",
+  "sub": "bank-tiers",
+  "diff": "hard",
+  "type": "concept",
+  "q": "What are the advantages of a bulge bracket for a first-year analyst?",
+  "a": "Training programs, brand, breadth of products, large network, access to deals across products and strong exit optionality; the trade-off is potentially less direct responsibility.",
+  "rubric": [
+   "Training and brand",
+   "Trade-off"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ind-009",
+  "sub": "bank-tiers",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Why has the line between bulge brackets and boutiques blurred in recent years?",
+  "a": "Boutiques have grown and won large mandates; bulge brackets compete on advisory too; regulation limits some bank activities; talent moves between them.",
+  "rubric": [
+   "Boutique growth",
+   "Competition"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ind-010",
+  "sub": "groups",
+  "diff": "basic",
+  "type": "concept",
+  "q": "What is the difference between coverage and product groups?",
+  "a": "Coverage groups are organized by industry or client type and own relationships; product groups specialize in a transaction type (M&A, ECM, DCM, leveraged finance, restructuring) and execute.",
+  "rubric": [
+   "Definitions",
+   "Teaming"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ind-011",
+  "sub": "groups",
+  "diff": "basic",
+  "type": "concept",
+  "q": "What does ECM do?",
+  "a": "Equity capital markets helps companies raise equity: IPOs, follow-ons, convertibles and block trades, working with syndicate and sales.",
+  "rubric": [
+   "Equity offerings"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ind-012",
+  "sub": "groups",
+  "diff": "standard",
+  "type": "concept",
+  "q": "What does DCM or leveraged finance do?",
+  "a": "DCM advises on and executes debt financings (investment-grade bonds, loans); leveraged finance focuses on sub-investment-grade debt, often for LBOs.",
+  "rubric": [
+   "Debt issuance",
+   "LBO financing"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ind-013",
+  "sub": "groups",
+  "diff": "standard",
+  "type": "concept",
+  "q": "What does a restructuring group do?",
+  "a": "Advises distressed companies or creditors on out-of-court solutions, Chapter 11 and capital structure changes; the work is counter-cyclical.",
+  "rubric": [
+   "Distress",
+   "Counter-cyclical"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ind-014",
+  "sub": "groups",
+  "diff": "standard",
+  "type": "concept",
+  "q": "Which sectors do banks typically cover and what makes each distinct?",
+  "a": "TMT (high growth and tech), healthcare (regulation and R&D), FIG (balance-sheet-based valuation), consumer and retail, industrials, energy and power, real estate and sponsors coverage; each has its own valuation conventions.",
+  "rubric": [
+   "Several sectors",
+   "Distinctions"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ind-015",
+  "sub": "groups",
+  "diff": "hard",
+  "type": "concept",
+  "q": "How would a coverage banker and an M&A product banker work on a sell-side deal?",
+  "a": "The coverage banker owns the client relationship and sector view; the M&A team runs the process, valuation and negotiation; others (leveraged finance, ECM) join as needed.",
+  "rubric": [
+   "Roles split",
+   "Teaming"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ind-016",
+  "sub": "groups",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Why might a sponsor coverage group be valuable to a bank?",
+  "a": "Sponsors do many deals and repeat business; the group connects financing, M&A and capital markets across portfolio companies.",
+  "rubric": [
+   "Repeat business",
+   "Cross-product"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ind-017",
+  "sub": "groups",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Which group would you want to join and why, and what would you do to learn more?",
+  "a": "A genuine, researched choice with reasons, conversations and deals you followed, plus willingness to be flexible.",
+  "rubric": [
+   "Specific reasons",
+   "Learning plan"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ind-018",
+  "sub": "timeline",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Walk me through the investment banking recruiting timeline.",
+  "a": "Explain the phases: early programs and networking in freshman and sophomore years, main summer analyst applications and interviews (which now open earlier than in the past), the internship, and the full-time offer; note that dates change and must be verified.",
+  "rubric": [
+   "Phases",
+   "Verify dates"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ind-019",
+  "sub": "timeline",
+  "diff": "basic",
+  "type": "concept",
+  "q": "What should a freshman do now to prepare for recruiting?",
+  "a": "Build knowledge through coursework and a finance club, network with alumni and upperclassmen, start learning technicals, apply to freshman programs when open, and keep a tracker of firm deadlines.",
+  "rubric": [
+   "Knowledge",
+   "Networking",
+   "Tracking"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ind-020",
+  "sub": "timeline",
+  "diff": "standard",
+  "type": "concept",
+  "q": "How early do firms recruit for summer analyst programs?",
+  "a": "Often earlier than students expect, with some programs for freshmen and sophomores and main applications for the following summer opening up to a year ahead; exact timing varies by firm and year.",
+  "rubric": [
+   "Early timing",
+   "Varies"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ind-021",
+  "sub": "timeline",
+  "diff": "standard",
+  "type": "concept",
+  "q": "How does the summer analyst internship lead to a full-time offer?",
+  "a": "Banks typically convert strong interns into full-time analysts based on performance during the internship and group needs, though not all interns receive offers.",
+  "rubric": [
+   "Conversion",
+   "Not guaranteed"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ind-022",
+  "sub": "timeline",
+  "diff": "standard",
+  "type": "concept",
+  "q": "What is a superday?",
+  "a": "A final-round interview day where candidates meet several bankers in back-to-back interviews, often combining technical and fit questions.",
+  "rubric": [
+   "Final round",
+   "Multiple interviews"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ind-023",
+  "sub": "timeline",
+  "diff": "hard",
+  "type": "concept",
+  "q": "How should you manage a networking schedule through the recruiting process?",
+  "a": "Start early, contact alumni and bankers with concise, tailored emails, follow up, log contacts and next steps, send thank-yous, and tie networking to specific firms and groups.",
+  "rubric": [
+   "Early and tailored",
+   "Tracking"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ind-024",
+  "sub": "timeline",
+  "diff": "hard",
+  "type": "concept",
+  "q": "What happens if you do not get an internship offer?",
+  "a": "Use off-cycle or smaller-firm opportunities, other finance roles, or the next cycle; keep networking and improve the weak areas found in interviews.",
+  "rubric": [
+   "Alternatives",
+   "Learning"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ind-025",
+  "sub": "timeline",
+  "diff": "hard",
+  "type": "concept",
+  "q": "How would you build a recruiting plan from now until your target date?",
+  "a": "Break it into phases with milestones: technical learning, mock interviews, application deadlines, networking targets and review points, and track progress weekly.",
+  "rubric": [
+   "Phases",
+   "Milestones",
+   "Weekly tracking"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ind-026",
+  "sub": "timeline",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "Walk me through your own recruiting plan for the next 12 months in two minutes.",
+  "a": "(Your own plan with milestones and verified dates.)",
+  "rubric": [
+   "Specific milestones",
+   "Verified dates",
+   "Realistic"
+  ],
+  "verified": false
+ },
+ {
+  "id": "ind-027",
+  "sub": "bank-tiers",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "Explain the investment banking landscape to someone who knows nothing about it.",
+  "a": "Tiers, services, and groups in simple terms.",
+  "rubric": [
+   "Tiers",
+   "Services",
+   "Clarity"
+  ],
+  "verified": false
+ },
+ {
+  "id": "industry-w-groups",
+  "sub": "groups",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "Walk me through groups out loud, as you would to a senior banker: the core idea, one worked example, and the mistakes to avoid. Keep it under two minutes.",
+  "a": "Banks split into coverage groups (organized by industry or client type, such as TMT, healthcare, financial institutions, consumer and retail, industrials, energy and power, real estate, and financial sponsors) and product groups (M&A, equity capital markets, debt capital markets and leveraged finance, restructuring, and others). Coverage bankers own the client relationship and sector expertise; product bankers bring execution expertise in a specific transaction type. A typical deal teams a coverage banker with a product specialist. Example: A software company wants to sell itself. Coverage plus product work together on each deal. Common mistakes: Not being able to explain what a group actually does day to day.; Picking a group only because it is prestigious.; Confusing DCM and leveraged finance.",
+  "rubric": [
+   "States the core idea clearly and correctly",
+   "Works through an example with specific numbers or details",
+   "Names at least two common mistakes",
+   "Structured and under two minutes"
+  ],
+  "verified": false
+ }
+]

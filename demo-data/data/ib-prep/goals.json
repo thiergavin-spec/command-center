@@ -1,0 +1,17 @@
+{
+ "readyBy": "@+60d",
+ "weekly": [
+  {
+   "id": "g1",
+   "sub": "returns",
+   "level": 3,
+   "created": "@-3d"
+  },
+  {
+   "id": "g2",
+   "sub": "wacc",
+   "level": 2,
+   "created": "@-3d"
+  }
+ ]
+}

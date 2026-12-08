@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Command Center</title>
+<meta name="theme-color" content="#0A0A0C">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preload" href="fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/tabs.css">
+<link rel="stylesheet" href="css/ib.css">
+</head>
+<body data-tab="today">
+<div class="aurora" id="aurora" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="app">
+  <aside id="sidebar" aria-label="Primary">
+    <div class="brand"><div class="logo"></div><div><b>Command Center</b></div></div>
+    <nav aria-label="Tabs"></nav>
+    <div class="sp"></div>
+    <div class="side-foot" id="sync" role="button" tabindex="0" title="Click to refresh"><span class="dot"></span><span class="txt">Loading…</span></div>
+    <div class="side-foot" id="collapse" role="button" tabindex="0" title="Collapse sidebar (⌘\)" style="border-top:0;padding-top:4px"><span class="ic" id="collapse-ic"></span><span class="txt">Collapse <span class="faint">⌘\</span></span></div>
+  </aside>
+  <main id="main" aria-live="polite"></main>
+</div>
+<div id="cmdk" role="dialog" aria-label="Command bar"><div class="cbox"><input id="cinput" type="text" placeholder="Search tabs and actions…" autocomplete="off" aria-label="Command"><div class="clist" id="clist"></div></div></div>
+<div id="toasts" role="status"></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

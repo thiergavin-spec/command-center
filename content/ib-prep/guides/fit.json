@@ -1,0 +1,260 @@
+{
+ "story": {
+  "core": "Your story is a 60-90 second, chronological, linked answer to 'Walk me through your resume': where you started, the decisions that led you to finance, the experiences that built relevant skills, and why banking now. It is your most-asked and most-controllable answer.",
+  "model": "Think of three beats: past (what shaped you), present (what you are doing and have achieved), future (why this role). Each beat should lead naturally to the next with a reason, not just a list of jobs.",
+  "example": {
+   "setup": "Outline for a first- or second-year student.",
+   "steps": [
+    "Open with a one-line hook: who you are and what you study.",
+    "Choose 2-3 experiences (coursework, startup, clubs, work) and name the skill each built.",
+    "Explain the through-line that points to finance.",
+    "Close with why this firm and role."
+   ],
+   "answer": "Fill each beat with your real experiences; never claim anything you cannot defend in detail."
+  },
+  "questions": [
+   "Walk me through your resume.",
+   "Tell me about yourself.",
+   "What is your biggest strength? Weakness?"
+  ],
+  "mistakes": [
+   "Reciting the resume without a through-line.",
+   "Running longer than 90 seconds.",
+   "Choosing a weakness that is really a strength."
+  ],
+  "reading": [
+   {
+    "title": "Mergers & Inquisitions: Walk me through your resume",
+    "url": "https://mergersandinquisitions.com/walk-me-through-your-resume/"
+   },
+   {
+    "title": "Mergers & Inquisitions: IB interview questions and answers",
+    "url": "https://mergersandinquisitions.com/investment-banking-interview-questions-and-answers/"
+   },
+   {
+    "title": "Mergers & Inquisitions: IB recruitment guide",
+    "url": "https://mergersandinquisitions.com/investment-banking/recruitment/"
+   }
+  ],
+  "check": [
+   {
+    "q": "A good resume walk-through is:",
+    "options": [
+     "Linked and about 60-90 seconds",
+     "A five-minute list",
+     "Only education"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The structure is:",
+    "options": [
+     "Past, present, future",
+     "Only future",
+     "Random"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A good weakness answer shows:",
+    "options": [
+     "Self-awareness and a fix",
+     "Perfection",
+     "Blaming others"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "why-banking": {
+  "core": "'Why investment banking?' tests motivation and realism. A good answer has three parts: what draws you (the work, the learning curve, the people, exposure to deals), what you have done to test that interest, and what you want long term, with a plausible link to the job.",
+  "model": "Be specific and evidence-based: connect your interest to real experience (a deal you followed, a conversation, coursework, running a startup) rather than generic claims like 'I like finance'.",
+  "example": {
+   "setup": "Build a three-part answer.",
+   "steps": [
+    "Reason 1: the skills and learning (valuation, modeling, communication) with an example of how you tested your interest.",
+    "Reason 2: working on deals that shape companies; reference something you followed.",
+    "Reason 3: long-term path that benefits from banking (building, investing, advising) and why you want that training."
+   ],
+   "answer": "A concrete, believable motivation beats polished generalities."
+  },
+  "questions": [
+   "Why investment banking?",
+   "Why not consulting or private equity directly?",
+   "What do you know about the hours and the lifestyle?"
+  ],
+  "mistakes": [
+   "Giving only money or prestige as reasons.",
+   "Not mentioning any real exposure to banking.",
+   "Dismissing the downsides."
+  ],
+  "reading": [
+   {
+    "title": "Mergers & Inquisitions: Why investment banking?",
+    "url": "https://mergersandinquisitions.com/why-investment-banking/"
+   },
+   {
+    "title": "Mergers & Inquisitions: IB interview questions and answers",
+    "url": "https://mergersandinquisitions.com/investment-banking-interview-questions-and-answers/"
+   },
+   {
+    "title": "Mergers & Inquisitions: IB recruitment guide",
+    "url": "https://mergersandinquisitions.com/investment-banking/recruitment/"
+   }
+  ],
+  "check": [
+   {
+    "q": "A strong 'why banking' answer includes:",
+    "options": [
+     "Evidence of testing your interest",
+     "Only salary",
+     "Only prestige"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When asked about downsides you should:",
+    "options": [
+     "Acknowledge them honestly",
+     "Deny them",
+     "Change the subject"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Long-term goals should:",
+    "options": [
+     "Be plausible with the role",
+     "Be vague",
+     "Be unrelated"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "why-firm": {
+  "core": "'Why this firm?' tests research and genuine interest. You need specific, verifiable reasons: its strengths in sectors or products, culture shown by people you spoke with, and a recent deal or initiative that connects to your interests.",
+  "model": "Treat it like an investment thesis: three specific reasons backed by evidence from conversations, deals and the firm's positioning. Different firms need different answers.",
+  "example": {
+   "setup": "Prepare a three-reason answer for one firm.",
+   "steps": [
+    "Reason 1: a group, sector or product strength with a real deal you can cite from a press release.",
+    "Reason 2: culture, based on specific people and what they said (with names only if comfortable).",
+    "Reason 3: how the firm's size and structure fits what you want to learn."
+   ],
+   "answer": "Specifics and names signal real interest; generic praise does not."
+  },
+  "questions": [
+   "Why our firm?",
+   "Why this group?",
+   "What recent deal of ours interests you?"
+  ],
+  "mistakes": [
+   "Using a generic answer that could apply to any bank.",
+   "Praising prestige alone.",
+   "Not knowing the firm's recent work."
+  ],
+  "reading": [
+   {
+    "title": "Mergers & Inquisitions: IB interview questions and answers",
+    "url": "https://mergersandinquisitions.com/investment-banking-interview-questions-and-answers/"
+   },
+   {
+    "title": "Mergers & Inquisitions: IB recruitment guide",
+    "url": "https://mergersandinquisitions.com/investment-banking/recruitment/"
+   }
+  ],
+  "check": [
+   {
+    "q": "A strong 'why this firm' answer is:",
+    "options": [
+     "Specific and evidence-based",
+     "Generic",
+     "About rankings only"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You should cite:",
+    "options": [
+     "Real deals or people",
+     "Rumors",
+     "Nothing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Answers should differ:",
+    "options": [
+     "By firm",
+     "Never",
+     "By year"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "teamwork-leadership": {
+  "core": "Behavioral questions test judgment, resilience and how you work with people. Use the STAR structure: Situation, Task, Action, Result (with what you learned). Pick stories with real stakes where you personally drove the outcome.",
+  "model": "Keep each story to about 90 seconds, spend most of the time on your actions, quantify the result when possible, and be honest about what you would do differently.",
+  "example": {
+   "setup": "Structure for a leadership story.",
+   "steps": [
+    "Situation: one sentence of context.",
+    "Task: your responsibility.",
+    "Action: 2-3 specific things you did (not 'we').",
+    "Result: outcome with a number, plus what you learned."
+   ],
+   "answer": "Prepare 4-5 stories that can be adapted to different questions."
+  },
+  "questions": [
+   "Tell me about a time you led a team.",
+   "Tell me about a time you failed.",
+   "Tell me about a conflict and how you handled it."
+  ],
+  "mistakes": [
+   "Saying 'we' for every action.",
+   "Choosing stories with no stakes.",
+   "Ending without a lesson."
+  ],
+  "reading": [
+   {
+    "title": "Mergers & Inquisitions: IB interview questions and answers",
+    "url": "https://mergersandinquisitions.com/investment-banking-interview-questions-and-answers/"
+   },
+   {
+    "title": "Mergers & Inquisitions: IB recruitment guide",
+    "url": "https://mergersandinquisitions.com/investment-banking/recruitment/"
+   }
+  ],
+  "check": [
+   {
+    "q": "STAR stands for:",
+    "options": [
+     "Situation, Task, Action, Result",
+     "Skill, Team, Aim, Reason",
+     "Story, Time, Answer, Reflection"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Most of your time should be on:",
+    "options": [
+     "Your actions",
+     "Background",
+     "The ending"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A good story ends with:",
+    "options": [
+     "Result and lesson",
+     "No result",
+     "Blame"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "shortcuts": {
+  "core": "Speed in Excel is keyboard fluency. Bankers navigate, select, format and audit without the mouse. The core set (Windows; on Mac use Cmd for Ctrl, Ctrl+U for F2 and Cmd+T for F4) covers movement, selection, editing, formatting and auditing.",
+  "model": "Learn shortcuts in clusters: move (Ctrl+Arrow), select (add Shift), edit (F2, F4), format (Ctrl+1 and number formats), audit (Ctrl+[ precedents, Ctrl+] dependents, Ctrl+` show formulas). Practice until they are automatic.",
+  "example": {
+   "setup": "You need to jump to the end of a data column, select it, and copy it as values to another sheet.",
+   "steps": [
+    "Ctrl+Down Arrow jumps to the last cell of the contiguous data block.",
+    "Ctrl+Shift+Down Arrow selects down to the end of the block (from the top cell).",
+    "Ctrl+C to copy, switch sheet (Ctrl+PageDown), Ctrl+Alt+V to open Paste Special, then V for values."
+   ],
+   "answer": "Each step is a few keystrokes with no mouse."
+  },
+  "questions": [
+   "What shortcut toggles absolute and relative references?",
+   "How do you trace the precedents of a cell from the keyboard?",
+   "How do you paste values only?"
+  ],
+  "mistakes": [
+   "Using the mouse for tasks with a shortcut.",
+   "Pasting formulas when you meant values.",
+   "Forgetting to anchor references (F4) before filling a formula."
+  ],
+  "reading": [
+   {
+    "title": "Macabacus: Excel shortcuts for modeling",
+    "url": "https://macabacus.com/features/shortcuts"
+   },
+   {
+    "title": "Breaking Into Wall Street: Excel tutorials",
+    "url": "https://breakingintowallstreet.com/kb/excel/"
+   },
+   {
+    "title": "Mergers & Inquisitions: IB interview questions and answers",
+    "url": "https://mergersandinquisitions.com/investment-banking-interview-questions-and-answers/"
+   }
+  ],
+  "check": [
+   {
+    "q": "F4 while editing a reference:",
+    "options": [
+     "Toggles absolute/relative",
+     "Saves",
+     "Inserts a row"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Ctrl+[ does:",
+    "options": [
+     "Selects precedents",
+     "Deletes",
+     "Copies"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Ctrl+Shift+Arrow:",
+    "options": [
+     "Selects to the end of the data block",
+     "Moves only",
+     "Deletes data"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "three-statement-model": {
+  "core": "A three-statement model links the income statement, balance sheet and cash flow statement through projected assumptions. It starts with historicals, projects revenue and costs, forecasts the balance sheet from drivers, and derives the cash flow statement; ending cash feeds the balance sheet, which must balance.",
+  "model": "Build in order: historicals, assumptions (growth, margins, working capital days, capex, D&A), income statement, balance sheet items, cash flow statement, debt and interest, and a balance check. Keep inputs separate from formulas and color-code.",
+  "example": {
+   "setup": "Forecast accounts receivable using days sales outstanding (DSO) of 45 on revenue of $1,000mm.",
+   "steps": [
+    "AR = DSO / 365 x revenue = 45 / 365 x 1,000 = $123mm.",
+    "If last year's AR was $110mm, the increase of $13mm is a use of cash on the cash flow statement.",
+    "Link: balance sheet AR feeds the cash flow statement through the change."
+   ],
+   "answer": "AR rises to $123mm; operating cash flow falls $13mm."
+  },
+  "questions": [
+   "Walk me through building a three-statement model.",
+   "How do you forecast working capital?",
+   "The balance sheet does not balance. How do you debug it?"
+  ],
+  "mistakes": [
+   "Hard-coding numbers inside formulas.",
+   "Forgetting to link retained earnings or ending cash.",
+   "Creating circular references without a circuit breaker."
+  ],
+  "reading": [
+   {
+    "title": "Breaking Into Wall Street: Excel tutorials",
+    "url": "https://breakingintowallstreet.com/kb/excel/"
+   },
+   {
+    "title": "Mergers & Inquisitions: IB interview questions and answers",
+    "url": "https://mergersandinquisitions.com/investment-banking-interview-questions-and-answers/"
+   },
+   {
+    "title": "Breaking Into Wall Street: Accounting tutorials",
+    "url": "https://breakingintowallstreet.com/kb/accounting/"
+   }
+  ],
+  "check": [
+   {
+    "q": "Working capital is usually forecast with:",
+    "options": [
+     "Days (DSO, DIO, DPO)",
+     "Beta",
+     "WACC"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The cash flow statement's ending cash feeds:",
+    "options": [
+     "Balance sheet cash",
+     "Revenue",
+     "Taxes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A circuit breaker is used for:",
+    "options": [
+     "Circular references",
+     "Colors",
+     "Printing"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

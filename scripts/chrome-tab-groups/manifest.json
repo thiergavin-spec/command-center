@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Grouper",
+  "version": "1.0",
+  "description": "One click: pulls all tabs into this window and groups them using rules.json.",
+  "permissions": ["tabs", "tabGroups"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Group tabs" }
+}

@@ -1,0 +1,518 @@
+{
+ "three-statements": {
+  "core": "The income statement shows profit over a period. The balance sheet is a snapshot of what the company owns (assets) and how that is funded (liabilities plus equity) on one date. The cash flow statement explains how net income turned into the change in cash.",
+  "model": "Picture the company as a bucket of cash. The income statement says how much was earned on an accrual basis, the cash flow statement converts that into real cash movement, and the balance sheet shows where everything sits at the end. Assets always equal liabilities plus equity.",
+  "example": {
+   "setup": "Revenue is $100, cash expenses are $60, and the tax rate is 25%. Walk the three statements.",
+   "steps": [
+    "Income statement: $100 revenue - $60 expenses = $40 pre-tax income; tax $10; net income $30.",
+    "Cash flow statement: start with net income $30; no non-cash items, so cash from operations is $30 and cash rises by $30.",
+    "Balance sheet: cash (asset) +$30; retained earnings (equity) +$30."
+   ],
+   "answer": "Both sides of the balance sheet rise by $30, so it still balances."
+  },
+  "questions": [
+   "Walk me through the three financial statements.",
+   "Why do we need a cash flow statement if we already have net income?",
+   "If you could only look at one statement, which would it be?"
+  ],
+  "mistakes": [
+   "Treating net income as if it were cash.",
+   "Forgetting the balance sheet is a point in time while the other two cover a period.",
+   "Putting dividends on the income statement (they are a financing cash flow and reduce retained earnings)."
+  ],
+  "reading": [
+   {
+    "title": "Breaking Into Wall Street: Accounting tutorials",
+    "url": "https://breakingintowallstreet.com/kb/accounting/"
+   },
+   {
+    "title": "Mergers & Inquisitions: IB interview questions and answers",
+    "url": "https://mergersandinquisitions.com/investment-banking-interview-questions-and-answers/"
+   },
+   {
+    "title": "Rosenbaum & Pearl, Investment Banking: Valuation, LBOs, and M&A, Chapter 1 and the accounting primer",
+    "url": ""
+   }
+  ],
+  "check": [
+   {
+    "q": "Which statement is a snapshot at a single date?",
+    "options": [
+     "Income statement",
+     "Balance sheet",
+     "Cash flow statement"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Net income feeds which balance sheet line?",
+    "options": [
+     "Cash only",
+     "Retained earnings",
+     "Accounts payable"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "The cash flow statement starts from:",
+    "options": [
+     "Revenue",
+     "Net income",
+     "Ending cash"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "statement-links": {
+  "core": "The three statements are one connected system. Net income flows to retained earnings and starts the cash flow statement; the cash flow statement's ending cash becomes the balance sheet's cash; balance sheet changes in non-cash items drive the cash flow statement.",
+  "model": "Follow the money one step at a time. Every transaction touches at least two accounts. If you can trace it through all three statements and the balance sheet still balances, you understand it.",
+  "example": {
+   "setup": "A company buys $100 of equipment with $100 of new debt. Trace it.",
+   "steps": [
+    "Income statement: nothing yet (depreciation starts later).",
+    "Cash flow statement: capex -$100 in investing; debt issuance +$100 in financing; net cash change $0.",
+    "Balance sheet: PP&E +$100 (asset); debt +$100 (liability). Balanced."
+   ],
+   "answer": "No income statement impact in the period of purchase, and cash is unchanged."
+  },
+  "questions": [
+   "How do the three statements link?",
+   "Where does net income show up on the cash flow statement and the balance sheet?",
+   "How can cash increase when net income is negative?"
+  ],
+  "mistakes": [
+   "Forgetting that an asset increase uses cash and a liability increase provides cash on the cash flow statement.",
+   "Double counting depreciation as both a cash outflow and an expense.",
+   "Not checking that the balance sheet balances after a walk-through."
+  ],
+  "reading": [
+   {
+    "title": "Breaking Into Wall Street: Accounting tutorials",
+    "url": "https://breakingintowallstreet.com/kb/accounting/"
+   },
+   {
+    "title": "Mergers & Inquisitions: IB interview questions and answers",
+    "url": "https://mergersandinquisitions.com/investment-banking-interview-questions-and-answers/"
+   },
+   {
+    "title": "Rosenbaum & Pearl, Investment Banking: Valuation, LBOs, and M&A, Chapter 1",
+    "url": ""
+   }
+  ],
+  "check": [
+   {
+    "q": "Ending cash on the cash flow statement ties to:",
+    "options": [
+     "Retained earnings",
+     "Balance sheet cash",
+     "Revenue"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Dividends reduce:",
+    "options": [
+     "Revenue",
+     "Retained earnings",
+     "Accounts receivable"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Issuing debt appears in which section of the cash flow statement?",
+    "options": [
+     "Operations",
+     "Investing",
+     "Financing"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "flow-throughs": {
+  "core": "A flow-through question changes one item and asks how all three statements react. The standard answer shows the income statement effect first (with taxes), then the cash flow statement, then the balance sheet, and finishes by confirming it balances.",
+  "model": "Always run the same four steps: 1) pre-tax effect on the income statement, 2) tax effect and net income, 3) cash flow statement (add back non-cash items, adjust balance sheet items), 4) balance sheet changes and balance check.",
+  "example": {
+   "setup": "Depreciation rises by $10. The tax rate is 25%.",
+   "steps": [
+    "Income statement: pre-tax income -$10; tax -$2.50; net income -$7.50.",
+    "Cash flow statement: net income -$7.50; add back depreciation +$10; cash +$2.50.",
+    "Balance sheet: PP&E -$10; cash +$2.50 (assets -$7.50); retained earnings -$7.50."
+   ],
+   "answer": "Cash goes UP by $2.50 because the non-cash expense lowers taxes. Assets fall $7.50 and equity falls $7.50."
+  },
+  "questions": [
+   "Walk me through what happens when depreciation goes up by $10.",
+   "A company writes down $10 of inventory. What happens?",
+   "A company repurchases $50 of stock with cash."
+  ],
+  "mistakes": [
+   "Forgetting taxes, which is why cash rises when depreciation rises.",
+   "Adding back the wrong amount (add back the full non-cash charge, not the after-tax amount).",
+   "Stating the effect but never confirming the balance sheet balances."
+  ],
+  "reading": [
+   {
+    "title": "Mergers & Inquisitions: IB interview questions and answers",
+    "url": "https://mergersandinquisitions.com/investment-banking-interview-questions-and-answers/"
+   },
+   {
+    "title": "Breaking Into Wall Street: Accounting tutorials",
+    "url": "https://breakingintowallstreet.com/kb/accounting/"
+   },
+   {
+    "title": "Rosenbaum & Pearl, Investment Banking: Valuation, LBOs, and M&A, Chapter 1",
+    "url": ""
+   }
+  ],
+  "check": [
+   {
+    "q": "Depreciation +$10 at a 25% tax rate changes cash by:",
+    "options": [
+     "-$10",
+     "+$2.50",
+     "-$7.50"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "A non-cash expense on the cash flow statement is:",
+    "options": [
+     "Ignored",
+     "Added back",
+     "Subtracted again"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Share repurchases appear in:",
+    "options": [
+     "Operations",
+     "Investing",
+     "Financing"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "working-capital": {
+  "core": "Net working capital is operating current assets minus operating current liabilities (receivables, inventory and prepaids less payables, accruals and deferred revenue). Changes in it are real cash flows that sit between net income and cash from operations.",
+  "model": "Growth ties up cash. If customers pay slowly (receivables up) or you stock up (inventory up), cash is used. If you pay suppliers slowly (payables up) or collect before delivering (deferred revenue up), cash is provided.",
+  "example": {
+   "setup": "Receivables rise $20, inventory rises $10, payables rise $15. Impact on cash from operations?",
+   "steps": [
+    "Asset increases use cash: -$20 and -$10.",
+    "Liability increase provides cash: +$15.",
+    "Net: -20 - 10 + 15 = -$15."
+   ],
+   "answer": "Cash flow from operations is $15 lower than net income suggests."
+  },
+  "questions": [
+   "What is working capital and what does it include?",
+   "Why is an increase in deferred revenue a source of cash?",
+   "Is negative working capital bad?"
+  ],
+  "mistakes": [
+   "Including cash and debt in working capital.",
+   "Getting the sign backwards: asset up means cash down.",
+   "Calling negative working capital automatically bad (subscription and retail models often run negative)."
+  ],
+  "reading": [
+   {
+    "title": "Breaking Into Wall Street: Accounting tutorials",
+    "url": "https://breakingintowallstreet.com/kb/accounting/"
+   },
+   {
+    "title": "Mergers & Inquisitions: IB interview questions and answers",
+    "url": "https://mergersandinquisitions.com/investment-banking-interview-questions-and-answers/"
+   }
+  ],
+  "check": [
+   {
+    "q": "An increase in accounts payable is a:",
+    "options": [
+     "Use of cash",
+     "Source of cash",
+     "No effect"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which is NOT part of operating working capital?",
+    "options": [
+     "Inventory",
+     "Cash and debt",
+     "Accounts receivable"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Inventory rising by $5 changes operating cash flow by:",
+    "options": [
+     "+$5",
+     "-$5",
+     "0"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "da-capex": {
+  "core": "Capex is cash spent on long-lived assets and is capitalized on the balance sheet, then depreciated over its useful life. Depreciation and amortization are non-cash expenses that lower taxable income but not cash.",
+  "model": "Capex is a cash outflow now; depreciation is the accounting expense later. The only cash effect of depreciation is the tax shield it creates.",
+  "example": {
+   "setup": "A firm buys $100 of equipment depreciated straight-line over 5 years; tax rate 25%. Year-1 cash impact?",
+   "steps": [
+    "Cash out: -$100.",
+    "Year-1 depreciation is $20; the tax shield is $20 x 25% = $5.",
+    "Net year-1 cash effect: -100 + 5 = -$95."
+   ],
+   "answer": "Cash falls $95 in year one; net income falls $15."
+  },
+  "questions": [
+   "Why do we add back D&A on the cash flow statement?",
+   "What is the difference between capex and an operating expense?",
+   "How does capitalizing a cost change EBITDA?"
+  ],
+  "mistakes": [
+   "Saying depreciation is a cash cost.",
+   "Forgetting that capitalizing a cost raises EBITDA without changing cash.",
+   "Mixing up amortization of intangibles with amortization of debt issuance costs."
+  ],
+  "reading": [
+   {
+    "title": "Breaking Into Wall Street: Accounting tutorials",
+    "url": "https://breakingintowallstreet.com/kb/accounting/"
+   },
+   {
+    "title": "Mergers & Inquisitions: IB interview questions and answers",
+    "url": "https://mergersandinquisitions.com/investment-banking-interview-questions-and-answers/"
+   },
+   {
+    "title": "Macabacus: Deferred taxes",
+    "url": "https://macabacus.com/operating-model/deferred-taxes"
+   }
+  ],
+  "check": [
+   {
+    "q": "Depreciation affects cash through:",
+    "options": [
+     "Direct outflow",
+     "Tax shield",
+     "Working capital"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Capitalizing a cost vs. expensing it makes EBITDA:",
+    "options": [
+     "Higher",
+     "Lower",
+     "Unchanged"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Capex shows up in:",
+    "options": [
+     "Operations",
+     "Investing",
+     "Financing"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "deferred-taxes": {
+  "core": "Deferred taxes arise when book (GAAP) taxable income differs from tax-return income for timing reasons. A deferred tax liability (DTL) means you paid less cash tax than book tax so far and will owe it later; a deferred tax asset (DTA) means the opposite.",
+  "model": "Book taxes are what the income statement reports; cash taxes are what you actually pay. The difference sits on the balance sheet as a DTL or DTA and shows up as a non-cash adjustment in operating cash flow.",
+  "example": {
+   "setup": "Book depreciation is $10; tax depreciation is $15; tax rate 30%. What happens?",
+   "steps": [
+    "Tax depreciation exceeds book by $5, so taxable income is $5 lower.",
+    "Cash taxes are $5 x 30% = $1.50 lower than book taxes.",
+    "DTL increases by $1.50; operating cash flow includes +$1.50 for deferred taxes."
+   ],
+   "answer": "DTL +$1.50 and cash is $1.50 higher than book taxes imply."
+  },
+  "questions": [
+   "What is a deferred tax liability and how does it arise?",
+   "When do you get a deferred tax asset?",
+   "Why do write-ups in an acquisition create a DTL?"
+  ],
+  "mistakes": [
+   "Treating a DTL as a normal debt-like item without thinking about whether it reverses.",
+   "Forgetting the sign in the cash flow statement (a rising DTL is a source of cash).",
+   "Mixing up book and tax depreciation."
+  ],
+  "reading": [
+   {
+    "title": "Macabacus: Deferred taxes",
+    "url": "https://macabacus.com/operating-model/deferred-taxes"
+   },
+   {
+    "title": "Breaking Into Wall Street: Accounting tutorials",
+    "url": "https://breakingintowallstreet.com/kb/accounting/"
+   },
+   {
+    "title": "Mergers & Inquisitions: IB interview questions and answers",
+    "url": "https://mergersandinquisitions.com/investment-banking-interview-questions-and-answers/"
+   }
+  ],
+  "check": [
+   {
+    "q": "A DTL means:",
+    "options": [
+     "You overpaid cash tax",
+     "You paid less cash tax than book tax so far",
+     "Taxes are zero"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "A rising DTL on the cash flow statement is:",
+    "options": [
+     "A use of cash",
+     "A source of cash",
+     "Ignored"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "A DTA often comes from:",
+    "options": [
+     "Accelerated tax depreciation",
+     "NOLs or expenses booked earlier than deductible",
+     "Dividends"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "sbc": {
+  "core": "Stock-based compensation (SBC) pays employees in equity instead of cash. It is an expense on the income statement, a non-cash add-back on the cash flow statement, and increases additional paid-in capital (equity).",
+  "model": "SBC is real compensation paid with the company's shares, so it dilutes owners. It does not use cash, but ignoring it overstates cash profitability.",
+  "example": {
+   "setup": "A company records $100 of SBC; tax rate 25%, assume deductible. Impact?",
+   "steps": [
+    "Income statement: pre-tax income -$100; tax -$25; net income -$75.",
+    "Cash flow statement: net income -$75; add back SBC +$100; cash +$25.",
+    "Balance sheet: cash +$25; APIC +$100; retained earnings -$75."
+   ],
+   "answer": "Cash rises $25 (the tax effect) and equity rises $25 (+100 APIC, -75 retained earnings)."
+  },
+  "questions": [
+   "How does SBC flow through the three statements?",
+   "Should SBC be added back when valuing a company?",
+   "How do you handle SBC in EBITDA?"
+  ],
+  "mistakes": [
+   "Calling SBC free because it is non-cash.",
+   "Adding it back in UFCF and also ignoring the dilution.",
+   "Forgetting the APIC increase on the balance sheet."
+  ],
+  "reading": [
+   {
+    "title": "Mergers & Inquisitions: IB interview questions and answers",
+    "url": "https://mergersandinquisitions.com/investment-banking-interview-questions-and-answers/"
+   },
+   {
+    "title": "Breaking Into Wall Street: Accounting tutorials",
+    "url": "https://breakingintowallstreet.com/kb/accounting/"
+   }
+  ],
+  "check": [
+   {
+    "q": "SBC on the cash flow statement is:",
+    "options": [
+     "Added back",
+     "Subtracted",
+     "Ignored"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "SBC increases:",
+    "options": [
+     "Debt",
+     "Additional paid-in capital",
+     "Accounts payable"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "SBC reduces net income by:",
+    "options": [
+     "Zero",
+     "The after-tax amount",
+     "Double"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "leases": {
+  "core": "Under ASC 842 (US GAAP) and IFRS 16, most leases appear on the balance sheet as a right-of-use (ROU) asset and a lease liability. Under US GAAP, operating leases keep a single straight-line lease expense in operating costs; finance leases split into depreciation and interest. IFRS 16 treats nearly all leases like finance leases.",
+  "model": "A lease is a financing of an asset. The key interview point is consistency: if lease liabilities are treated as debt in EV, then lease expense must be taken out of EBITDA (and vice versa).",
+  "example": {
+   "setup": "Under US GAAP, an operating lease has $10 annual rent. Where does it show up?",
+   "steps": [
+    "Income statement: $10 lease expense in operating costs (inside EBITDA).",
+    "Balance sheet: ROU asset and lease liability recorded at the present value of payments.",
+    "Cash flow statement: lease payment is in operating activities."
+   ],
+   "answer": "Because rent sits inside EBITDA, the operating lease liability is usually left out of EV."
+  },
+  "questions": [
+   "How did ASC 842 change lease accounting?",
+   "How do operating leases affect EV and EBITDA?",
+   "What is the difference between a finance and an operating lease?"
+  ],
+  "mistakes": [
+   "Including lease liabilities in EV while leaving rent in EBITDA (double counting).",
+   "Comparing a US GAAP and an IFRS company without adjusting.",
+   "Thinking the new standard changed cash flows (it changed presentation)."
+  ],
+  "reading": [
+   {
+    "title": "Mergers & Inquisitions: Lease accounting",
+    "url": "https://mergersandinquisitions.com/lease-accounting/"
+   },
+   {
+    "title": "Breaking Into Wall Street: Accounting tutorials",
+    "url": "https://breakingintowallstreet.com/kb/accounting/"
+   }
+  ],
+  "check": [
+   {
+    "q": "ASC 842 puts most leases on the:",
+    "options": [
+     "Income statement only",
+     "Balance sheet",
+     "Nothing changed"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Under US GAAP, operating lease expense is in:",
+    "options": [
+     "EBITDA",
+     "Below EBITDA",
+     "Financing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "IFRS 16 treats most leases like:",
+    "options": [
+     "Operating leases",
+     "Finance leases",
+     "Equity"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

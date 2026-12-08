@@ -1,0 +1,332 @@
+{
+ "ufcf": {
+  "core": "Unlevered free cash flow is the cash a business generates for all capital providers before any financing. UFCF = EBIT x (1 - tax rate) + D&A - capex - increase in net working capital (with adjustments such as SBC treated consistently).",
+  "model": "Strip out financing so you value the operations, not the capital structure. Start from operating profit after tax, add back non-cash charges, then subtract the cash the business must reinvest.",
+  "example": {
+   "setup": "EBIT $400mm, tax 20%, D&A $40mm, capex $80mm, increase in NWC $15mm.",
+   "steps": [
+    "NOPAT = 400 x (1 - 0.20) = $320mm.",
+    "Add D&A: 320 + 40 = 360.",
+    "Subtract capex and NWC: 360 - 80 - 15 = $265mm."
+   ],
+   "answer": "UFCF is $265mm."
+  },
+  "questions": [
+   "Walk me through unlevered free cash flow.",
+   "Why use unlevered instead of levered cash flow?",
+   "How does a change in depreciation affect UFCF?"
+  ],
+  "mistakes": [
+   "Starting from net income without adding back after-tax interest.",
+   "Forgetting the change in working capital.",
+   "Treating SBC inconsistently."
+  ],
+  "reading": [
+   {
+    "title": "Mergers & Inquisitions: DCF model guide",
+    "url": "https://mergersandinquisitions.com/dcf-model/"
+   },
+   {
+    "title": "Macabacus: DCF analysis",
+    "url": "https://macabacus.com/valuation/dcf-overview"
+   },
+   {
+    "title": "Rosenbaum & Pearl, Investment Banking: Valuation, LBOs, and M&A, Chapter 3 (DCF)",
+    "url": ""
+   }
+  ],
+  "check": [
+   {
+    "q": "UFCF excludes:",
+    "options": [
+     "Capex",
+     "Interest payments",
+     "Taxes on EBIT"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "An increase in NWC:",
+    "options": [
+     "Raises UFCF",
+     "Lowers UFCF",
+     "Does nothing"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Depreciation affects UFCF through:",
+    "options": [
+     "Tax shield",
+     "Dividends",
+     "Interest"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "wacc": {
+  "core": "WACC is the blended required return of a company's capital providers and is the discount rate for UFCF. WACC = E/V x cost of equity + D/V x cost of debt x (1 - tax rate). Cost of equity comes from CAPM: risk-free rate + beta x equity risk premium.",
+  "model": "Investors want a return in proportion to risk. Debt is cheaper (senior, tax-deductible); equity demands more. WACC weighs them by market-value capital structure.",
+  "example": {
+   "setup": "Equity $1,200mm, debt $300mm, risk-free 4%, beta 1.4, ERP 6%, pre-tax cost of debt 5%, tax 20%.",
+   "steps": [
+    "Cost of equity = 4% + 1.4 x 6% = 12.4%.",
+    "After-tax Kd = 5% x 0.8 = 4%.",
+    "Weights: 80% equity, 20% debt.",
+    "WACC = 0.8 x 12.4% + 0.2 x 4% = 10.72%."
+   ],
+   "answer": "WACC is about 10.7%."
+  },
+  "questions": [
+   "Walk me through WACC.",
+   "How do you calculate the cost of equity?",
+   "How do you unlever and relever beta?"
+  ],
+  "mistakes": [
+   "Using book values for weights.",
+   "Forgetting to tax-affect the cost of debt.",
+   "Using the company's own beta without checking that peers' betas are unlevered and relevered at the target capital structure."
+  ],
+  "reading": [
+   {
+    "title": "Mergers & Inquisitions: WACC formula",
+    "url": "https://mergersandinquisitions.com/wacc-formula/"
+   },
+   {
+    "title": "Wall Street Prep: WACC guide",
+    "url": "https://www.wallstreetprep.com/knowledge/wacc/"
+   },
+   {
+    "title": "Macabacus: WACC",
+    "url": "https://macabacus.com/valuation/dcf-wacc"
+   }
+  ],
+  "check": [
+   {
+    "q": "Cost of debt in WACC is:",
+    "options": [
+     "Pre-tax",
+     "After-tax",
+     "Zero"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "CAPM cost of equity =",
+    "options": [
+     "rf + beta x ERP",
+     "rf x beta",
+     "ERP - rf"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "WACC weights should use:",
+    "options": [
+     "Book values",
+     "Market values",
+     "Authorized shares"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "terminal-value": {
+  "core": "Terminal value captures the value of cash flows beyond the explicit forecast. The two methods: perpetuity growth (Gordon growth) TV = FCF(n) x (1 + g) / (WACC - g), and exit multiple TV = final-year EBITDA x multiple.",
+  "model": "At some point you stop forecasting and say the business keeps growing slowly forever (Gordon) or is sold at a typical multiple (exit multiple). Cross-check one against the other.",
+  "example": {
+   "setup": "Final-year FCF $200mm, WACC 9%, g 2%.",
+   "steps": [
+    "TV = 200 x 1.02 / (0.09 - 0.02) = $2,914mm.",
+    "If the explicit period is 10 years, discount: 2,914 / 1.09^10 = $1,231mm."
+   ],
+   "answer": "TV is $2,914mm at year 10, about $1,231mm in present value."
+  },
+  "questions": [
+   "What are the two ways to compute terminal value?",
+   "Which do you prefer and why?",
+   "How do you cross-check the terminal value?"
+  ],
+  "mistakes": [
+   "Terminal growth above long-run GDP growth.",
+   "Forgetting to discount terminal value back to today.",
+   "Mixing mid-year conventions between the two methods."
+  ],
+  "reading": [
+   {
+    "title": "Macabacus: Terminal value",
+    "url": "https://macabacus.com/valuation/dcf-terminal-value"
+   },
+   {
+    "title": "Wall Street Prep: Terminal value",
+    "url": "https://www.wallstreetprep.com/knowledge/terminal-value/"
+   },
+   {
+    "title": "Mergers & Inquisitions: DCF model guide",
+    "url": "https://mergersandinquisitions.com/dcf-model/"
+   }
+  ],
+  "check": [
+   {
+    "q": "Gordon growth TV uses:",
+    "options": [
+     "FCF x (1+g) / (WACC - g)",
+     "EBITDA x multiple",
+     "Net income / WACC"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A reasonable terminal growth rate is usually:",
+    "options": [
+     "Below long-run GDP growth",
+     "10%",
+     "Above WACC"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "TV is typically what share of EV?",
+    "options": [
+     "Small",
+     "Large (often 60-80%)",
+     "Zero"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "sensitivity": {
+  "core": "Sensitivity analysis shows how value changes with key assumptions, typically WACC against terminal growth or exit multiple. It turns a point estimate into a range that can be defended.",
+  "model": "A DCF is a statement about assumptions. Showing the range makes clear which assumptions drive value and how much margin for error the valuation has.",
+  "example": {
+   "setup": "Final-year FCF $100mm, g 2%. Compare WACC 9% and 10%.",
+   "steps": [
+    "WACC 9%: TV = 100 x 1.02 / 0.07 = $1,457mm.",
+    "WACC 10%: TV = 100 x 1.02 / 0.08 = $1,275mm.",
+    "A 1-point rise in WACC cuts TV about 12.5%."
+   ],
+   "answer": "TV falls about 12.5% when WACC rises 1 point."
+  },
+  "questions": [
+   "What would you sensitize in a DCF?",
+   "What happens to value if WACC rises by 1%?",
+   "How would you show DCF output to a client?"
+  ],
+  "mistakes": [
+   "Presenting one number as if it were precise.",
+   "Using unrealistically wide or narrow ranges.",
+   "Hard-coding sensitivity tables instead of using data tables."
+  ],
+  "reading": [
+   {
+    "title": "Mergers & Inquisitions: DCF model guide",
+    "url": "https://mergersandinquisitions.com/dcf-model/"
+   },
+   {
+    "title": "Macabacus: DCF analysis",
+    "url": "https://macabacus.com/valuation/dcf-overview"
+   },
+   {
+    "title": "Breaking Into Wall Street: Excel tutorials",
+    "url": "https://breakingintowallstreet.com/kb/excel/"
+   }
+  ],
+  "check": [
+   {
+    "q": "Higher WACC means:",
+    "options": [
+     "Higher value",
+     "Lower value",
+     "No change"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "The standard DCF sensitivity table is:",
+    "options": [
+     "WACC vs. terminal growth/multiple",
+     "Revenue vs. cash",
+     "Beta vs. price"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A football field shows:",
+    "options": [
+     "A range of values by method",
+     "A single price",
+     "Only DCF"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "dcf-pitfalls": {
+  "core": "A DCF is only as good as its inputs. Common problems: terminal value dominating the result, aggressive growth assumptions, inconsistent discounting conventions, wrong WACC weights, double counting, and failing to bridge from EV to equity value correctly.",
+  "model": "Check the DCF the way a skeptic would: how much of the value is in the terminal year, how realistic are growth and margins, and does the implied exit multiple or growth rate make sense?",
+  "example": {
+   "setup": "A DCF gives EV $2,000mm. Net debt is $400mm, 100mm diluted shares.",
+   "steps": [
+    "Equity value = 2,000 - 400 = $1,600mm.",
+    "Implied price = 1,600 / 100 = $16.",
+    "Check the diluted count at $16 using the treasury stock method."
+   ],
+   "answer": "Implied share price is about $16 (iterate the diluted share count)."
+  },
+  "questions": [
+   "What are the main weaknesses of a DCF?",
+   "What is the mid-year convention and when does it change the math?",
+   "How do you get from the DCF's EV to a share price?"
+  ],
+  "mistakes": [
+   "Discounting a Gordon terminal value at N when using mid-year cash flows.",
+   "Using the wrong tax rate or double counting capex.",
+   "Forgetting preferred stock and noncontrolling interest in the bridge."
+  ],
+  "reading": [
+   {
+    "title": "Mergers & Inquisitions: DCF model guide",
+    "url": "https://mergersandinquisitions.com/dcf-model/"
+   },
+   {
+    "title": "Macabacus: DCF analysis",
+    "url": "https://macabacus.com/valuation/dcf-overview"
+   },
+   {
+    "title": "Wall Street Prep: Terminal value",
+    "url": "https://www.wallstreetprep.com/knowledge/terminal-value/"
+   }
+  ],
+  "check": [
+   {
+    "q": "Mid-year convention assumes cash flows arrive:",
+    "options": [
+     "At year end",
+     "Mid-year",
+     "At the start"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "The bridge from EV to equity value subtracts:",
+    "options": [
+     "Net debt and other claims",
+     "Revenue",
+     "Capex"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A key DCF weakness is:",
+    "options": [
+     "Sensitivity to assumptions",
+     "It ignores cash",
+     "It cannot use WACC"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

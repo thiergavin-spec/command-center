@@ -1,0 +1,588 @@
+{
+ "generated_at": "@+0d 06:42",
+ "market": [
+  {
+   "name": "S&P 500",
+   "symbol": "^GSPC",
+   "price": 5231.4,
+   "prev": 5208.15,
+   "hist": [
+    5160.2,
+    5174.8,
+    5189.9,
+    5201.3,
+    5208.15,
+    5231.4
+   ],
+   "change": 23.25,
+   "pct": 0.4464,
+   "asof": "sample snapshot",
+   "source": "Sample data",
+   "delayed": false
+  },
+  {
+   "name": "Nasdaq",
+   "symbol": "^IXIC",
+   "price": 16420.55,
+   "prev": 16351.9,
+   "hist": [
+    16210.4,
+    16255.0,
+    16298.7,
+    16322.1,
+    16351.9,
+    16420.55
+   ],
+   "change": 68.65,
+   "pct": 0.4198,
+   "asof": "sample snapshot",
+   "source": "Sample data",
+   "delayed": false
+  },
+  {
+   "name": "Dow",
+   "symbol": "^DJI",
+   "price": 38910.2,
+   "prev": 38872.6,
+   "hist": [
+    38640.0,
+    38701.5,
+    38788.2,
+    38840.9,
+    38872.6,
+    38910.2
+   ],
+   "change": 37.6,
+   "pct": 0.0967,
+   "asof": "sample snapshot",
+   "source": "Sample data",
+   "delayed": false
+  },
+  {
+   "name": "Russell 2000",
+   "symbol": "^RUT",
+   "price": 2054.3,
+   "prev": 2061.8,
+   "hist": [
+    2031.0,
+    2040.7,
+    2052.4,
+    2066.0,
+    2061.8,
+    2054.3
+   ],
+   "change": -7.5,
+   "pct": -0.3638,
+   "asof": "sample snapshot",
+   "source": "Sample data",
+   "delayed": false
+  },
+  {
+   "name": "10Y Yield",
+   "symbol": "^TNX",
+   "price": 4.215,
+   "prev": 4.238,
+   "hist": [
+    4.3,
+    4.28,
+    4.26,
+    4.25,
+    4.238,
+    4.215
+   ],
+   "change": -0.023,
+   "pct": -0.5427,
+   "asof": "sample snapshot",
+   "source": "Sample data",
+   "delayed": false
+  },
+  {
+   "name": "VIX",
+   "symbol": "^VIX",
+   "price": 14.62,
+   "prev": 15.1,
+   "hist": [
+    16.4,
+    15.9,
+    15.6,
+    15.3,
+    15.1,
+    14.62
+   ],
+   "change": -0.48,
+   "pct": -3.1788,
+   "asof": "sample snapshot",
+   "source": "Sample data",
+   "delayed": false
+  },
+  {
+   "name": "WTI Oil",
+   "symbol": "CL=F",
+   "price": 78.44,
+   "prev": 77.9,
+   "hist": [
+    76.1,
+    76.8,
+    77.2,
+    77.5,
+    77.9,
+    78.44
+   ],
+   "change": 0.54,
+   "pct": 0.6932,
+   "asof": "sample snapshot",
+   "source": "Sample data",
+   "delayed": false
+  },
+  {
+   "name": "Gold",
+   "symbol": "GC=F",
+   "price": 2184.6,
+   "prev": 2171.3,
+   "hist": [
+    2150.2,
+    2158.9,
+    2163.4,
+    2168.8,
+    2171.3,
+    2184.6
+   ],
+   "change": 13.3,
+   "pct": 0.6125,
+   "asof": "sample snapshot",
+   "source": "Sample data",
+   "delayed": false
+  },
+  {
+   "name": "Bitcoin",
+   "symbol": "BTC-USD",
+   "price": 64210.0,
+   "prev": 63480.0,
+   "hist": [
+    61900.0,
+    62550.0,
+    63020.0,
+    62840.0,
+    63480.0,
+    64210.0
+   ],
+   "change": 730.0,
+   "pct": 1.15,
+   "asof": "sample snapshot",
+   "source": "Sample data",
+   "delayed": false
+  },
+  {
+   "name": "EUR/USD",
+   "symbol": "EURUSD=X",
+   "price": 1.0872,
+   "prev": 1.0859,
+   "hist": [
+    1.0815,
+    1.0832,
+    1.0841,
+    1.085,
+    1.0859,
+    1.0872
+   ],
+   "change": 0.0013,
+   "pct": 0.1197,
+   "asof": "sample snapshot",
+   "source": "Sample data",
+   "delayed": false
+  }
+ ],
+ "watchlist": [
+  {
+   "name": "ACME",
+   "symbol": "ACME",
+   "price": 142.3,
+   "prev": 140.9,
+   "hist": [
+    137.2,
+    138.5,
+    139.1,
+    140.2,
+    140.9,
+    142.3
+   ],
+   "change": 1.4,
+   "pct": 0.9936,
+   "asof": "sample snapshot",
+   "source": "Sample data",
+   "delayed": false
+  },
+  {
+   "name": "GLOBX",
+   "symbol": "GLOBX",
+   "price": 58.7,
+   "prev": 59.4,
+   "hist": [
+    60.9,
+    60.2,
+    59.8,
+    59.9,
+    59.4,
+    58.7
+   ],
+   "change": -0.7,
+   "pct": -1.1785,
+   "asof": "sample snapshot",
+   "source": "Sample data",
+   "delayed": false
+  }
+ ],
+ "events": [
+  {
+   "title": "ECON 201 Intermediate Microeconomics",
+   "start": "@+0d 09:30",
+   "end": "@+0d 10:45",
+   "allday": false,
+   "calendar": "Sample Calendar",
+   "location": "Hall B 204",
+   "kind": "event"
+  },
+  {
+   "title": "Coffee chat with Jordan Ellis",
+   "start": "@+0d 11:30",
+   "end": "@+0d 12:00",
+   "allday": false,
+   "calendar": "Sample Calendar",
+   "location": "Video call",
+   "kind": "event"
+  },
+  {
+   "title": "Finance Club general meeting",
+   "start": "@+0d 14:00",
+   "end": "@+0d 15:00",
+   "allday": false,
+   "calendar": "Sample Calendar",
+   "location": "Student Center 3",
+   "kind": "event"
+  },
+  {
+   "title": "STAT 210 study group",
+   "start": "@+0d 17:30",
+   "end": "@+0d 19:00",
+   "allday": false,
+   "calendar": "Sample Calendar",
+   "location": "Library, room 12",
+   "kind": "event"
+  },
+  {
+   "title": "FIN 301 Corporate Finance",
+   "start": "@+1d 10:00",
+   "end": "@+1d 11:15",
+   "allday": false,
+   "calendar": "Sample Calendar",
+   "location": "Hall A 110",
+   "kind": "event"
+  },
+  {
+   "title": "Resume workshop",
+   "start": "@+1d 16:00",
+   "end": "@+1d 17:00",
+   "allday": false,
+   "calendar": "Sample Calendar",
+   "location": "Career Center",
+   "kind": "event"
+  },
+  {
+   "title": "ECON 201 Intermediate Microeconomics",
+   "start": "@+2d 09:30",
+   "end": "@+2d 10:45",
+   "allday": false,
+   "calendar": "Sample Calendar",
+   "location": "Hall B 204",
+   "kind": "event"
+  },
+  {
+   "title": "Mock interview with a peer",
+   "start": "@+2d 15:30",
+   "end": "@+2d 16:30",
+   "allday": false,
+   "calendar": "Sample Calendar",
+   "location": "Library, room 3",
+   "kind": "event"
+  },
+  {
+   "title": "WRIT 105 Writing Seminar",
+   "start": "@+3d 13:00",
+   "end": "@+3d 14:15",
+   "allday": false,
+   "calendar": "Sample Calendar",
+   "location": "Humanities 22",
+   "kind": "event"
+  },
+  {
+   "title": "Networking night",
+   "start": "@+4d 18:00",
+   "end": "@+4d 20:00",
+   "allday": false,
+   "calendar": "Sample Calendar",
+   "location": "Downtown Hall",
+   "kind": "event"
+  }
+ ],
+ "deadlines": [
+  {
+   "title": "Problem Set 4",
+   "course": "STAT 210 Regression & Forecasting",
+   "start": "@+0d 23:59",
+   "allday": false,
+   "weight": "5% of course",
+   "source": "syllabus (sample)",
+   "kind": "deadline",
+   "calendar": "deadlines.md"
+  },
+  {
+   "title": "Case memo draft",
+   "course": "FIN 301 Corporate Finance",
+   "start": "@+2d 17:00",
+   "allday": false,
+   "weight": "10% of course",
+   "source": "syllabus (sample)",
+   "kind": "deadline",
+   "calendar": "deadlines.md"
+  },
+  {
+   "title": "Paper 2 outline",
+   "course": "WRIT 105 Writing Seminar",
+   "start": "@+3d 23:59",
+   "allday": false,
+   "weight": "5% of course",
+   "source": "syllabus (sample)",
+   "kind": "deadline",
+   "calendar": "deadlines.md"
+  },
+  {
+   "title": "Midterm exam",
+   "course": "ECON 201 Intermediate Microeconomics",
+   "start": "@+6d 09:30",
+   "allday": false,
+   "weight": "25% of course",
+   "source": "syllabus (sample)",
+   "kind": "deadline",
+   "calendar": "deadlines.md"
+  },
+  {
+   "title": "Data project proposal",
+   "course": "STAT 210 Regression & Forecasting",
+   "start": "@+9d 23:59",
+   "allday": false,
+   "weight": "10% of course",
+   "source": "syllabus (sample)",
+   "kind": "deadline",
+   "calendar": "deadlines.md"
+  },
+  {
+   "title": "Paper 2 final",
+   "course": "WRIT 105 Writing Seminar",
+   "start": "@+12d 23:59",
+   "allday": false,
+   "weight": "15% of course",
+   "source": "syllabus (sample)",
+   "kind": "deadline",
+   "calendar": "deadlines.md"
+  }
+ ],
+ "outreach": {
+  "owed": [
+   {
+    "name": "Jordan Ellis",
+    "firm": "Northwind Capital Partners",
+    "what": "follow-up",
+    "days": 0
+   },
+   {
+    "name": "Priya Raman",
+    "firm": "Harbor Ridge Securities",
+    "what": "follow-up",
+    "days": 1
+   }
+  ],
+  "needs_dates": [],
+  "rows": [
+   {
+    "Name": "Jordan Ellis",
+    "Firm/Org": "Northwind Capital Partners",
+    "Role": "Associate",
+    "Date contacted": "@-9d",
+    "Last touch": "@-2d",
+    "Status": "Chat scheduled",
+    "Notes": "Coffee chat today; ask about the summer analyst class."
+   },
+   {
+    "Name": "Priya Raman",
+    "Firm/Org": "Harbor Ridge Securities",
+    "Role": "Analyst",
+    "Date contacted": "@-14d",
+    "Last touch": "@-6d",
+    "Status": "Chatted",
+    "Notes": "Thank-you note still to send."
+   },
+   {
+    "Name": "Marcus Webb",
+    "Firm/Org": "Summit Lane & Co.",
+    "Role": "Vice President",
+    "Date contacted": "@-8d",
+    "Last touch": "@-8d",
+    "Status": "Cold",
+    "Notes": "Intro email sent; follow up Thursday."
+   },
+   {
+    "Name": "Elena Duarte",
+    "Firm/Org": "Fairmont Peak Advisors",
+    "Role": "Analyst",
+    "Date contacted": "@-20d",
+    "Last touch": "@-11d",
+    "Status": "Replied",
+    "Notes": "Suggested a call after midterms."
+   },
+   {
+    "Name": "Tom Okafor",
+    "Firm/Org": "Cedar Point Bancorp",
+    "Role": "Associate",
+    "Date contacted": "@-30d",
+    "Last touch": "@-22d",
+    "Status": "Dormant",
+    "Notes": "No reply after two follow-ups."
+   },
+   {
+    "Name": "Hannah Lindqvist",
+    "Firm/Org": "Northwind Capital Partners",
+    "Role": "Analyst",
+    "Date contacted": "@-5d",
+    "Last touch": "@-5d",
+    "Status": "Cold",
+    "Notes": "Asked about recruiting timeline."
+   },
+   {
+    "Name": "Wei Zhang",
+    "Firm/Org": "Harbor Ridge Securities",
+    "Role": "Vice President",
+    "Date contacted": "@-18d",
+    "Last touch": "@-4d",
+    "Status": "Thank-you sent",
+    "Notes": "Offered to review my resume."
+   },
+   {
+    "Name": "Sofia Rinaldi",
+    "Firm/Org": "Summit Lane & Co.",
+    "Role": "Associate",
+    "Date contacted": "@-3d",
+    "Last touch": "@-3d",
+    "Status": "Cold",
+    "Notes": "Sent intro; waiting."
+   }
+  ],
+  "week_count": 3
+ },
+ "weekly_goal": 5,
+ "ai": {
+  "generated_for": "@+0d",
+  "stories": [
+   {
+    "headline": "Sample: Northwind Industries lifts guidance on strong demand",
+    "why": "Illustrative item. Real briefs cite verified, recent sources.",
+    "source": "Example Wire",
+    "url": "https://example.com/northwind"
+   },
+   {
+    "headline": "Sample: Rate-cut hopes steady the bond market",
+    "why": "A lower 10-year yield tends to support growth multiples. Sample text only.",
+    "source": "Example Wire",
+    "url": "https://example.com/rates"
+   },
+   {
+    "headline": "Sample: Globex weighs sale of its packaging unit",
+    "why": "Carve-outs create work for M&A and leveraged finance teams. Sample text only.",
+    "source": "Example Journal",
+    "url": "https://example.com/globex"
+   }
+  ],
+  "deal": {
+   "headline": "Sample: Harbor Ridge Partners agrees to buy Fairview Software for $2.1bn",
+   "why": "A software take-private at a high multiple; a good LBO talking point. Fictional.",
+   "source": "Example Wire",
+   "url": "https://example.com/deal"
+  },
+  "talking_point": "A lower risk-free rate raises the present value of long-dated cash flows, which is why growth names reprice first when yields fall.",
+  "econ_calendar": [
+   {
+    "time": "8:30 AM",
+    "event": "Sample: Initial jobless claims",
+    "note": "Consensus is illustrative",
+    "url": ""
+   },
+   {
+    "time": "10:00 AM",
+    "event": "Sample: Consumer sentiment (prelim.)",
+    "note": "",
+    "url": ""
+   }
+  ],
+  "google_events": [],
+  "priorities": [],
+  "wsj_pick": {
+   "title": "Sample: Why the packaging carve-out matters",
+   "url": "https://example.com/pick",
+   "why": "Clear thesis: a conglomerate discount and a motivated seller."
+  },
+  "coffee_chats": [
+   {
+    "event": "Coffee chat with Jordan Ellis",
+    "start": "@+0d 11:30",
+    "person": "Jordan Ellis",
+    "tracker": {
+     "Name": "Jordan Ellis",
+     "Firm/Org": "Northwind Capital Partners",
+     "Role": "Associate",
+     "Date contacted": "@-9d",
+     "Last touch": "@-2d",
+     "Status": "Chat scheduled",
+     "Notes": "Coffee chat today; ask about the summer analyst class."
+    },
+    "news": [
+     {
+      "headline": "Sample: Northwind Capital closes its fourth fund",
+      "source": "Example Wire",
+      "url": "https://example.com/fund"
+     }
+    ],
+    "questions": [
+     "How did the team's deal flow change after the new fund closed?",
+     "What separates analysts who get early responsibility on live deals?"
+    ],
+    "note": ""
+   }
+  ],
+  "voice": "Sample briefing. Markets are modestly higher. Your top priority is Problem Set 4, due tonight.",
+  "warnings": []
+ },
+ "priorities": [
+  {
+   "title": "Problem Set 4",
+   "why": "STAT 210 \u00b7 due tonight at 11:59 PM",
+   "due": "@+0d 23:59"
+  },
+  {
+   "title": "Case memo draft",
+   "why": "FIN 301 \u00b7 10% of course",
+   "due": "@+2d 17:00"
+  },
+  {
+   "title": "Send thank-you to Priya Raman",
+   "why": "Chatted six days ago; thank-you is owed",
+   "due": "@+0d 17:00"
+  }
+ ],
+ "warnings": [],
+ "sources": [
+  {
+   "name": "Sample data (demo mode)",
+   "ok": true,
+   "detail": "nothing here is real"
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "accretion-dilution": {
+  "core": "Accretion/dilution compares the acquirer's pro forma EPS after a deal with its standalone EPS. A deal is accretive if EPS rises, dilutive if it falls. It depends on the price paid, the financing mix (cash, debt, stock), synergies and new D&A from write-ups.",
+  "model": "In an all-stock deal, compare P/E ratios: if the acquirer's P/E is higher than the P/E being paid, the deal is accretive. In a cash or debt deal, it is accretive if the target's earnings yield exceeds the after-tax cost of financing.",
+  "example": {
+   "setup": "Acquirer: net income $500mm, 140mm shares, price $55. Target: net income $110mm, bought for $1,000mm in stock.",
+   "steps": [
+    "Standalone EPS = 500 / 140 = $3.57.",
+    "New shares = 1,000 / 55 = 18.2mm.",
+    "Pro forma EPS = (500 + 110) / (140 + 18.2) = $3.86.",
+    "Accretion = 3.86 / 3.57 - 1 = 8.0%."
+   ],
+   "answer": "The deal is about 8% accretive."
+  },
+  "questions": [
+   "Walk me through a basic merger model.",
+   "When is an all-stock deal accretive?",
+   "When is a cash deal accretive?"
+  ],
+  "mistakes": [
+   "Forgetting foregone interest on cash used or interest on new debt.",
+   "Forgetting new D&A from asset write-ups.",
+   "Mixing pre-tax and after-tax figures."
+  ],
+  "reading": [
+   {
+    "title": "Macabacus: Accretion / dilution",
+    "url": "https://macabacus.com/merger-model/accretion-dilution"
+   },
+   {
+    "title": "Mergers & Inquisitions: IB interview questions and answers",
+    "url": "https://mergersandinquisitions.com/investment-banking-interview-questions-and-answers/"
+   },
+   {
+    "title": "Rosenbaum & Pearl, Investment Banking: Valuation, LBOs, and M&A, Chapter 7 (merger consequences)",
+    "url": ""
+   }
+  ],
+  "check": [
+   {
+    "q": "An all-stock deal is accretive when:",
+    "options": [
+     "Acquirer P/E exceeds the price-paid P/E",
+     "Acquirer P/E is lower than target's",
+     "Taxes are zero"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A debt-funded deal is accretive if:",
+    "options": [
+     "Target earnings yield exceeds after-tax cost of debt",
+     "Debt is large",
+     "Shares fall"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Pro forma EPS is:",
+    "options": [
+     "Combined net income / pro forma shares",
+     "Target EPS only",
+     "Acquirer EPS"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "ppa": {
+  "core": "Purchase price allocation assigns the price paid to the target's identifiable assets and liabilities at fair value; the excess is goodwill. Write-ups create deferred tax liabilities when not tax-deductible. Goodwill is not amortized under US GAAP but tested for impairment.",
+  "model": "Goodwill = purchase equity value - fair value of net identifiable assets, where net identifiable assets exclude old goodwill, include write-ups and net the DTL on those write-ups.",
+  "example": {
+   "setup": "Purchase price $2,000mm; target book equity $400mm including $50mm of goodwill; asset write-up $200mm; tax rate 25%.",
+   "steps": [
+    "Remove old goodwill: 400 - 50 = $350mm.",
+    "Add write-up $200mm and subtract DTL of $50mm (200 x 25%): fair value of net assets = $500mm.",
+    "Goodwill = 2,000 - 500 = $1,500mm."
+   ],
+   "answer": "New goodwill is $1,500mm."
+  },
+  "questions": [
+   "What is goodwill and how is it created?",
+   "Is goodwill amortized?",
+   "Why does a write-up create a DTL?"
+  ],
+  "mistakes": [
+   "Forgetting to eliminate the target's old goodwill.",
+   "Forgetting the DTL on write-ups.",
+   "Amortizing goodwill under US GAAP."
+  ],
+  "reading": [
+   {
+    "title": "Macabacus: Accretion / dilution",
+    "url": "https://macabacus.com/merger-model/accretion-dilution"
+   },
+   {
+    "title": "Mergers & Inquisitions: IB interview questions and answers",
+    "url": "https://mergersandinquisitions.com/investment-banking-interview-questions-and-answers/"
+   },
+   {
+    "title": "Breaking Into Wall Street: Accounting tutorials",
+    "url": "https://breakingintowallstreet.com/kb/accounting/"
+   }
+  ],
+  "check": [
+   {
+    "q": "Goodwill under US GAAP is:",
+    "options": [
+     "Amortized",
+     "Tested for impairment",
+     "Expensed immediately"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "A write-up creates:",
+    "options": [
+     "A DTL",
+     "Cash",
+     "Equity"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Old goodwill on the target's books is:",
+    "options": [
+     "Written off",
+     "Kept",
+     "Doubled"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "synergies": {
+  "core": "Synergies are benefits from combining companies. Cost synergies (eliminated overhead, procurement, facilities) are more reliable; revenue synergies (cross-selling, pricing) are harder to achieve. Integration costs, phase-in timing and a probability weight matter.",
+  "model": "Buyers pay a premium because they expect synergies. The more of the synergies the buyer pays away to the seller, the less accretion there is for the buyer's shareholders.",
+  "example": {
+   "setup": "Breakeven synergies: acquirer NI $500mm, 140mm shares at $55; target NI $60mm bought for $1,300mm in stock; tax 25%.",
+   "steps": [
+    "New shares = 1,300 / 55 = 23.6mm; pro forma shares = 163.6mm.",
+    "EPS-neutral NI = $3.57 x 163.6 = $584mm.",
+    "Shortfall = 584 - 560 = $24mm after tax; pre-tax = 24 / 0.75 = about $33mm."
+   ],
+   "answer": "About $33mm of pre-tax synergies are needed to break even."
+  },
+  "questions": [
+   "What types of synergies are there?",
+   "Which are more reliable and why?",
+   "How do you calculate breakeven synergies?"
+  ],
+  "mistakes": [
+   "Assuming full synergies immediately.",
+   "Ignoring one-time integration costs.",
+   "Counting revenue synergies at the same confidence as cost synergies."
+  ],
+  "reading": [
+   {
+    "title": "Macabacus: Accretion / dilution",
+    "url": "https://macabacus.com/merger-model/accretion-dilution"
+   },
+   {
+    "title": "Mergers & Inquisitions: IB interview questions and answers",
+    "url": "https://mergersandinquisitions.com/investment-banking-interview-questions-and-answers/"
+   },
+   {
+    "title": "Wall Street Prep: Precedent transaction analysis",
+    "url": "https://www.wallstreetprep.com/knowledge/precedent-transaction-analysis/"
+   }
+  ],
+  "check": [
+   {
+    "q": "The most reliable synergies are:",
+    "options": [
+     "Cost synergies",
+     "Revenue synergies",
+     "Both equal"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Integration costs are:",
+    "options": [
+     "One-time costs to achieve synergies",
+     "Always zero",
+     "Revenue"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Breakeven synergies are tax-affected by dividing by:",
+    "options": [
+     "(1 - t)",
+     "t",
+     "WACC"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "deal-structures": {
+  "core": "Deal structure covers what is bought (stock or assets), how it is paid (cash, stock or a mix), and how it is executed (negotiated merger or tender offer). Each choice affects tax treatment, risk and who shares in future upside.",
+  "model": "A stock purchase transfers the whole entity with its liabilities; an asset purchase lets the buyer pick assets and step up the tax basis. Cash fixes the price; stock shares risk and upside; earnouts bridge valuation gaps.",
+  "example": {
+   "setup": "A buyer wants to avoid unknown liabilities and step up asset basis for tax.",
+   "steps": [
+    "An asset purchase (or a 338(h)(10) election) gives a tax basis step-up and leaves liabilities behind.",
+    "The seller may face double taxation in a C-corp asset sale, so they price that in.",
+    "A stock purchase is simpler but inherits liabilities and has no step-up."
+   ],
+   "answer": "An asset deal gives the buyer a step-up, usually at the cost of seller tax friction."
+  },
+  "questions": [
+   "What is the difference between a stock purchase and an asset purchase?",
+   "Fixed vs. floating exchange ratio?",
+   "What is an earnout and why use one?"
+  ],
+  "mistakes": [
+   "Ignoring tax differences between structures.",
+   "Forgetting the shareholder vote and regulatory approvals.",
+   "Assuming all-stock always means a tax-free reorganization."
+  ],
+  "reading": [
+   {
+    "title": "Mergers & Inquisitions: IB interview questions and answers",
+    "url": "https://mergersandinquisitions.com/investment-banking-interview-questions-and-answers/"
+   },
+   {
+    "title": "Macabacus: Accretion / dilution",
+    "url": "https://macabacus.com/merger-model/accretion-dilution"
+   },
+   {
+    "title": "Rosenbaum & Pearl, Investment Banking: Valuation, LBOs, and M&A, Chapter 8 (M&A process and structures)",
+    "url": ""
+   }
+  ],
+  "check": [
+   {
+    "q": "An asset purchase usually gives the buyer a:",
+    "options": [
+     "Tax basis step-up",
+     "Liability transfer",
+     "No change"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A fixed exchange ratio means:",
+    "options": [
+     "Number of shares per target share is set",
+     "Price is fixed",
+     "Cash only"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "An earnout is:",
+    "options": [
+     "Deferred, contingent consideration",
+     "A loan",
+     "A dividend"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

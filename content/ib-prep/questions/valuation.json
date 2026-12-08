@@ -1,0 +1,379 @@
+[
+ {
+  "id": "val-001",
+  "sub": "comps",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Walk me through a trading comparables analysis.",
+  "a": "Select a peer set by industry, size, growth and geography; gather and clean (non-recurring items, calendarization) financials; compute equity value and EV; calculate multiples such as EV/EBITDA and P/E; take medians and quartiles; apply them to the target's metrics to get an implied value range.",
+  "rubric": [
+   "Peer selection",
+   "Clean and calendarize",
+   "Compute multiples",
+   "Apply to target"
+  ],
+  "verified": false
+ },
+ {
+  "id": "val-002",
+  "sub": "comps",
+  "diff": "basic",
+  "type": "concept",
+  "q": "How do you select comparable companies?",
+  "a": "Same industry and business model, similar size, growth, margins, geography and risk profile. Start with a broad screen and trim to the most relevant 6-10.",
+  "rubric": [
+   "Industry and business model",
+   "Size, growth, margins",
+   "Judgment on a tight set"
+  ],
+  "verified": false
+ },
+ {
+  "id": "val-003",
+  "sub": "comps",
+  "diff": "standard",
+  "type": "concept",
+  "q": "Why use the median rather than the mean?",
+  "a": "The median is less distorted by outliers, which are common in multiples.",
+  "rubric": [
+   "Outliers"
+  ],
+  "verified": false
+ },
+ {
+  "id": "val-004",
+  "sub": "comps",
+  "diff": "standard",
+  "type": "concept",
+  "q": "What is calendarization and why is it needed?",
+  "a": "Adjusting financials so every company is on the same fiscal period (e.g., calendar year), because peers have different fiscal year ends and multiples would otherwise not be comparable.",
+  "rubric": [
+   "Same period",
+   "Different fiscal year ends"
+  ],
+  "verified": false
+ },
+ {
+  "id": "val-005",
+  "sub": "comps",
+  "diff": "standard",
+  "type": "concept",
+  "q": "LTM or NTM multiples: which are more relevant?",
+  "a": "NTM (forward) multiples reflect expected performance and are common for growth companies; LTM is based on actual results and cleaner. Bankers often show both.",
+  "rubric": [
+   "Forward vs. actual",
+   "Both shown"
+  ],
+  "verified": false
+ },
+ {
+  "id": "val-006",
+  "sub": "comps",
+  "diff": "standard",
+  "type": "concept",
+  "q": "One comp trades at 25x EBITDA while the rest trade at 10-12x. What do you do?",
+  "a": "Investigate (depressed EBITDA, takeover speculation, a different business), and exclude it if it is not representative. Never keep an outlier without understanding it.",
+  "rubric": [
+   "Investigate",
+   "Exclude if unrepresentative"
+  ],
+  "verified": false
+ },
+ {
+  "id": "val-007",
+  "sub": "comps",
+  "diff": "hard",
+  "type": "concept",
+  "q": "The target grows faster with higher margins than its peers. Where in the peer range do you value it?",
+  "a": "Toward the upper quartile or top of the range. You can regress EV/EBITDA against growth or margin to quantify the premium.",
+  "rubric": [
+   "Upper end",
+   "Regression idea"
+  ],
+  "verified": false
+ },
+ {
+  "id": "val-008",
+  "sub": "comps",
+  "diff": "hard",
+  "type": "concept",
+  "q": "How do you value a company with negative EBITDA using comps?",
+  "a": "Use EV/Revenue (or EV/ARR, EV/users) and forward multiples when profitability arrives; compare to peers at similar growth. Adjust for growth and margin differences.",
+  "rubric": [
+   "Revenue-based",
+   "Forward",
+   "Growth adjustment"
+  ],
+  "verified": false
+ },
+ {
+  "id": "val-009",
+  "sub": "precedents",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Why do precedent transaction multiples usually exceed trading multiples?",
+  "a": "Buyers pay a control premium and for expected synergies, which trading multiples (minority stakes) do not include.",
+  "rubric": [
+   "Control premium",
+   "Synergies"
+  ],
+  "verified": false
+ },
+ {
+  "id": "val-010",
+  "sub": "precedents",
+  "diff": "basic",
+  "type": "concept",
+  "q": "What are the steps in a precedent transactions analysis?",
+  "a": "Screen for relevant deals by industry, size and date; gather deal values and target financials from filings and press releases; calculate multiples (EV/EBITDA, EV/Revenue) and premiums; take medians; apply to the target.",
+  "rubric": [
+   "Screen",
+   "Gather data",
+   "Compute multiples",
+   "Apply"
+  ],
+  "verified": false
+ },
+ {
+  "id": "val-011",
+  "sub": "precedents",
+  "diff": "standard",
+  "type": "concept",
+  "q": "How do deal timing and market conditions affect precedents?",
+  "a": "Multiples move with the market cycle, rates and credit availability; old deals from a different environment can mislead. Weight recent deals more and note unusual markets.",
+  "rubric": [
+   "Market cycle",
+   "Recent deals more relevant"
+  ],
+  "verified": false
+ },
+ {
+  "id": "val-012",
+  "sub": "precedents",
+  "diff": "standard",
+  "type": "concept",
+  "q": "What other metrics do you look at in precedents besides EV/EBITDA?",
+  "a": "EV/Revenue, EV/EBIT, and the premium paid to the unaffected share price (1-day, 30-day), as well as consideration mix.",
+  "rubric": [
+   "EV/Revenue",
+   "Premium"
+  ],
+  "verified": false
+ },
+ {
+  "id": "val-013",
+  "sub": "precedents",
+  "diff": "standard",
+  "type": "concept",
+  "q": "How do strategic buyers and financial sponsors differ in what they pay?",
+  "a": "Strategics can pay more because of synergies; sponsors are limited by what leverage and return targets allow. Compare each set separately.",
+  "rubric": [
+   "Synergies",
+   "Sponsor return constraint"
+  ],
+  "verified": false
+ },
+ {
+  "id": "val-014",
+  "sub": "precedents",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Precedents imply $1.5bn and trading comps imply $1.2bn. Which is more relevant on a sell-side pitch?",
+  "a": "On a sell-side, precedents are used to show what buyers pay for control, supporting a higher price, but they must be recent and truly comparable. Show both on the football field and explain the control premium.",
+  "rubric": [
+   "Control premium logic",
+   "Caveat on relevance"
+  ],
+  "verified": false
+ },
+ {
+  "id": "val-015",
+  "sub": "precedents",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Why might a precedent multiple be misleading when the buyer paid for large synergies?",
+  "a": "Another buyer without those synergies could not pay the same price, so the multiple overstates standalone value. Adjust by estimating synergy-adjusted multiples.",
+  "rubric": [
+   "Synergies embedded",
+   "Standalone value overstated"
+  ],
+  "verified": false
+ },
+ {
+  "id": "val-016",
+  "sub": "precedents",
+  "diff": "hard",
+  "type": "concept",
+  "q": "The offer is $65 and the unaffected price was $50. What premium is that and how do you use it?",
+  "a": "65/50 - 1 = 30%. Compare it to premiums in precedent deals (typically 20-40%, varying by deal) using the unaffected price before leaks; use it to benchmark offers.",
+  "rubric": [
+   "30%",
+   "Benchmark vs. precedents",
+   "Unaffected price"
+  ],
+  "verified": false
+ },
+ {
+  "id": "val-017",
+  "sub": "multiples",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Which multiple would you use for a mature industrial company?",
+  "a": "EV/EBITDA primarily, with EV/EBIT if depreciation differences matter, and P/E as a secondary check.",
+  "rubric": [
+   "EV/EBITDA",
+   "EV/EBIT or P/E"
+  ],
+  "verified": false
+ },
+ {
+  "id": "val-018",
+  "sub": "multiples",
+  "diff": "basic",
+  "type": "concept",
+  "q": "Why can't you use EV/EBITDA for banks?",
+  "a": "Interest is part of their core operations (deposits and loans), so EV and EBITDA are not meaningful. Banks are valued with P/E, P/B and P/TBV.",
+  "rubric": [
+   "Interest is operating",
+   "P/E, P/B, P/TBV"
+  ],
+  "verified": false
+ },
+ {
+  "id": "val-019",
+  "sub": "multiples",
+  "diff": "standard",
+  "type": "concept",
+  "q": "When is EV/Revenue useful?",
+  "a": "For unprofitable or high-growth companies where earnings are negative; it should be compared with growth and margin potential.",
+  "rubric": [
+   "Unprofitable",
+   "Growth"
+  ],
+  "verified": false
+ },
+ {
+  "id": "val-020",
+  "sub": "multiples",
+  "diff": "standard",
+  "type": "concept",
+  "q": "Why must the numerator and denominator be consistent?",
+  "a": "EV belongs to all capital providers and pairs with metrics before interest (EBITDA, EBIT, revenue). Equity value belongs to shareholders and pairs with after-interest metrics (net income, EPS).",
+  "rubric": [
+   "EV with pre-interest",
+   "Equity with post-interest"
+  ],
+  "verified": false
+ },
+ {
+  "id": "val-021",
+  "sub": "multiples",
+  "diff": "standard",
+  "type": "concept",
+  "q": "What multiples are used for REITs?",
+  "a": "P/FFO or P/AFFO and NAV, because depreciation of real estate distorts earnings.",
+  "rubric": [
+   "FFO",
+   "NAV"
+  ],
+  "verified": false
+ },
+ {
+  "id": "val-022",
+  "sub": "multiples",
+  "diff": "standard",
+  "type": "concept",
+  "q": "What multiples are used for oil and gas companies?",
+  "a": "EV/EBITDAX, EV/production, EV/proved reserves and NAV-based approaches.",
+  "rubric": [
+   "EBITDAX",
+   "Reserves"
+  ],
+  "verified": false
+ },
+ {
+  "id": "val-023",
+  "sub": "multiples",
+  "diff": "hard",
+  "type": "concept",
+  "q": "Two firms trade at the same EV/EBITDA but one has twice the capex intensity. Which is more valuable?",
+  "a": "The lower-capex business, because more EBITDA converts to free cash flow. EV/(EBITDA-capex) captures this.",
+  "rubric": [
+   "Capex intensity",
+   "FCF conversion"
+  ],
+  "verified": false
+ },
+ {
+  "id": "val-024",
+  "sub": "multiples",
+  "diff": "hard",
+  "type": "concept",
+  "q": "How do P/E and EV/EBITDA respond differently to leverage?",
+  "a": "EV/EBITDA is capital-structure neutral. P/E is affected by interest, taxes and D&A, so a levered company can show a different P/E for the same operating performance.",
+  "rubric": [
+   "EV neutral",
+   "P/E affected"
+  ],
+  "verified": false
+ },
+ {
+  "id": "val-025",
+  "sub": "multiples",
+  "diff": "hard",
+  "type": "concept",
+  "q": "A SaaS company trades at 8x revenue. How do you sanity check it?",
+  "a": "Compare against growth-adjusted peers, check gross margin, net revenue retention and the rule of 40, and cross-check against a DCF or EV/ARR.",
+  "rubric": [
+   "Growth adjustment",
+   "KPIs",
+   "Cross-check"
+  ],
+  "verified": false
+ },
+ {
+  "id": "val-026",
+  "sub": "comps",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "Walk me through how you would value a company using comps, from picking peers to an implied share price.",
+  "a": "Pick peers by industry and size, clean financials, calendarize, compute multiples, take the median, apply to the target's EBITDA to get EV, subtract net debt for equity value and divide by diluted shares.",
+  "rubric": [
+   "Complete steps",
+   "Equity bridge",
+   "Diluted shares"
+  ],
+  "verified": false
+ },
+ {
+  "id": "val-027",
+  "sub": "multiples",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "For each of a bank, a REIT, an early-stage software company and an industrial, tell me the primary multiple and why.",
+  "a": "Bank: P/E and P/TBV. REIT: P/FFO or NAV. Early-stage software: EV/Revenue or ARR. Industrial: EV/EBITDA.",
+  "rubric": [
+   "All four",
+   "Reasons"
+  ],
+  "verified": false
+ },
+ {
+  "id": "valuation-w-precedents",
+  "sub": "precedents",
+  "diff": "hard",
+  "type": "concept",
+  "walk": true,
+  "q": "Walk me through precedents out loud, as you would to a senior banker: the core idea, one worked example, and the mistakes to avoid. Keep it under two minutes.",
+  "a": "Precedent transactions value a company using the multiples paid in past acquisitions of similar businesses. They embed a control premium and the buyer's expected synergies, so they usually exceed trading multiples. Comps tell you what a minority stake trades at; precedents tell you what buyers actually paid for control. The difference is the premium for control and synergies. Example: Three recent deals for similar targets were done at 11x, 12x and 13x EBITDA. The target has $150mm EBITDA. Precedent-implied EV is $1,800mm, above the trading-implied $1,500mm. Common mistakes: Using stale deals from a very different market cycle.; Ignoring that a strategic buyer paid for synergies the target cannot deliver to others.; Mixing deals of very different size or business mix.",
+  "rubric": [
+   "States the core idea clearly and correctly",
+   "Works through an example with specific numbers or details",
+   "Names at least two common mistakes",
+   "Structured and under two minutes"
+  ],
+  "verified": false
+ }
+]

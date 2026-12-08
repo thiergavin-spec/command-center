@@ -1,0 +1,332 @@
+{
+ "sources-uses": {
+  "core": "Sources and uses is the funding table of an LBO. Uses are what you spend (purchase price, refinancing existing debt, fees, minimum cash). Sources are how you pay (debt tranches, sponsor equity, rollover). Sponsor equity is the plug so sources equal uses.",
+  "model": "Decide how much you can borrow (a multiple of EBITDA), add up everything you must pay, and the sponsor funds the difference.",
+  "example": {
+   "setup": "Purchase EV $1,000mm (10x EBITDA of $100mm), fees 3% of EV, debt 5x EBITDA.",
+   "steps": [
+    "Uses: $1,000mm + $30mm fees = $1,030mm.",
+    "Debt = 5 x 100 = $500mm.",
+    "Sponsor equity = 1,030 - 500 = $530mm."
+   ],
+   "answer": "Sponsor equity is $530mm, about 51% of total capitalization."
+  },
+  "questions": [
+   "Walk me through sources and uses.",
+   "Why do sponsors use leverage?",
+   "Why is sponsor equity the plug?"
+  ],
+  "mistakes": [
+   "Forgetting fees or refinancing existing debt in uses.",
+   "Using too much debt without checking interest coverage.",
+   "Not balancing sources and uses."
+  ],
+  "reading": [
+   {
+    "title": "Macabacus: LBO analysis",
+    "url": "https://macabacus.com/valuation/lbo-overview"
+   },
+   {
+    "title": "Wall Street Prep: Short-form LBO model",
+    "url": "https://www.wallstreetprep.com/knowledge/lbo-model/"
+   },
+   {
+    "title": "Mergers & Inquisitions: LBO modeling test",
+    "url": "https://mergersandinquisitions.com/lbo-modeling-test/"
+   }
+  ],
+  "check": [
+   {
+    "q": "In an LBO, the plug is usually:",
+    "options": [
+     "Senior debt",
+     "Sponsor equity",
+     "Fees"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Uses include:",
+    "options": [
+     "Purchase price and fees",
+     "Only fees",
+     "Cash flow"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Leverage boosts returns because:",
+    "options": [
+     "Debt is cheaper than equity and amplifies returns",
+     "It reduces fees",
+     "It removes risk"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "debt-schedule": {
+  "core": "The debt schedule tracks each tranche's balance, mandatory amortization, optional prepayment (cash sweep) and interest. Tranches are repaid in order of seniority, and interest is calculated on the beginning or average balance.",
+  "model": "Each year, cash flow after interest and mandatory repayments pays down debt. Less debt at exit means more equity value for the sponsor.",
+  "example": {
+   "setup": "Beginning debt $500mm at 8%, free cash flow before interest $60mm after tax on EBIT.",
+   "steps": [
+    "Interest on beginning balance = $40mm; after tax (25%) = $30mm.",
+    "Cash available for repayment = 60 - 30 = $30mm.",
+    "Ending debt = $470mm."
+   ],
+   "answer": "Debt falls to $470mm. Using the average balance would give a smaller interest charge and a circular reference."
+  },
+  "questions": [
+   "What is a cash sweep?",
+   "How do you calculate interest, and what is the circularity?",
+   "What is PIK interest?"
+  ],
+  "mistakes": [
+   "Repaying junior debt before senior debt.",
+   "Not accounting for mandatory amortization.",
+   "Ignoring the circularity from average-balance interest."
+  ],
+  "reading": [
+   {
+    "title": "Macabacus: LBO analysis",
+    "url": "https://macabacus.com/valuation/lbo-overview"
+   },
+   {
+    "title": "Wall Street Prep: Short-form LBO model",
+    "url": "https://www.wallstreetprep.com/knowledge/lbo-model/"
+   },
+   {
+    "title": "Mergers & Inquisitions: LBO modeling test",
+    "url": "https://mergersandinquisitions.com/lbo-modeling-test/"
+   }
+  ],
+  "check": [
+   {
+    "q": "Senior debt is repaid:",
+    "options": [
+     "After junior debt",
+     "Before junior debt",
+     "Never"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "PIK interest:",
+    "options": [
+     "Is paid in cash",
+     "Accrues to the balance",
+     "Is tax-free"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Average-balance interest creates:",
+    "options": [
+     "A circularity",
+     "No effect",
+     "Lower taxes"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "returns": {
+  "core": "Sponsor returns are measured by MOIC (exit equity / entry equity) and IRR (the annualized return). Exit equity = exit EV - net debt at exit. For a single entry and exit, IRR = MOIC^(1/years) - 1.",
+  "model": "Know the common benchmarks: 2x in 3 years is about 26%, 2x in 5 years about 15%, 2.5x in 5 years about 20%, 3x in 5 years about 25%. Sponsors typically target 20-25% IRR and about 2-3x MOIC.",
+  "example": {
+   "setup": "Entry equity $500mm; exit equity $1,250mm after 5 years.",
+   "steps": [
+    "MOIC = 1,250 / 500 = 2.5x.",
+    "IRR = 2.5^(1/5) - 1 = 20.1%."
+   ],
+   "answer": "MOIC 2.5x and IRR about 20%."
+  },
+  "questions": [
+   "How do you calculate IRR and MOIC?",
+   "What returns do sponsors target?",
+   "What if the exit multiple is lower than the entry multiple?"
+  ],
+  "mistakes": [
+   "Mixing up MOIC and IRR.",
+   "Using exit EV instead of exit equity.",
+   "Ignoring interim dividends when computing IRR."
+  ],
+  "reading": [
+   {
+    "title": "Macabacus: LBO analysis",
+    "url": "https://macabacus.com/valuation/lbo-overview"
+   },
+   {
+    "title": "Mergers & Inquisitions: LBO modeling test",
+    "url": "https://mergersandinquisitions.com/lbo-modeling-test/"
+   },
+   {
+    "title": "Wall Street Prep: Short-form LBO model",
+    "url": "https://www.wallstreetprep.com/knowledge/lbo-model/"
+   }
+  ],
+  "check": [
+   {
+    "q": "MOIC =",
+    "options": [
+     "Exit equity / entry equity",
+     "Exit EV / entry EV",
+     "IRR x years"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "IRR for 2x over 5 years is roughly:",
+    "options": [
+     "15%",
+     "30%",
+     "40%"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Exit equity equals:",
+    "options": [
+     "Exit EV minus net debt",
+     "Exit EV plus debt",
+     "Entry equity"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "paper-lbo": {
+  "core": "A paper LBO is a mental-math LBO done without a calculator, usually in 5-10 minutes. You compute entry EV, debt and equity, project EBITDA and debt paydown, then exit equity, MOIC and IRR using round numbers.",
+  "model": "Round aggressively and keep the structure: entry (EV, debt, equity) -> operations (EBITDA growth, cash flow used to pay debt) -> exit (EV, net debt, equity) -> returns.",
+  "example": {
+   "setup": "EBITDA $100mm, buy at 10x, 5x debt, EBITDA grows 5% a year, 40% of EBITDA repays debt, exit at 10x after 5 years.",
+   "steps": [
+    "Entry EV $1,000mm; debt $500mm; equity $500mm.",
+    "Year-5 EBITDA about $128mm; exit EV about $1,276mm.",
+    "Debt repaid: 40% x (105 + 110 + 116 + 122 + 128) = about $232mm, so exit debt about $268mm.",
+    "Exit equity about $1,008mm; MOIC about 2.0x; IRR about 15%."
+   ],
+   "answer": "About 2.0x MOIC and 15% IRR."
+  },
+  "questions": [
+   "What is a paper LBO test?",
+   "Walk me through the steps without a calculator.",
+   "How do you get IRR from MOIC quickly?"
+  ],
+  "mistakes": [
+   "Trying to be too precise instead of rounding.",
+   "Forgetting to subtract net debt at exit.",
+   "Not stating assumptions out loud."
+  ],
+  "reading": [
+   {
+    "title": "Mergers & Inquisitions: LBO modeling test",
+    "url": "https://mergersandinquisitions.com/lbo-modeling-test/"
+   },
+   {
+    "title": "Wall Street Prep: Short-form LBO model",
+    "url": "https://www.wallstreetprep.com/knowledge/lbo-model/"
+   },
+   {
+    "title": "Macabacus: LBO analysis",
+    "url": "https://macabacus.com/valuation/lbo-overview"
+   }
+  ],
+  "check": [
+   {
+    "q": "A paper LBO is done:",
+    "options": [
+     "With Excel",
+     "Without a calculator",
+     "Only in practice"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "After entry, the next step is:",
+    "options": [
+     "Project EBITDA and debt paydown",
+     "Compute IRR",
+     "Skip to exit"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Final answer is expressed as:",
+    "options": [
+     "MOIC and IRR",
+     "EPS",
+     "WACC"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "value-creation": {
+  "core": "LBO returns come from three levers: EBITDA growth (revenue growth and margin), multiple expansion, and debt paydown (deleveraging). Good LBO candidates have stable cash flows, low capex, strong management, defensible positions and a clear exit.",
+  "model": "Of the three levers, EBITDA growth and debt paydown are most controllable; multiple expansion depends on the market and is the least reliable to underwrite.",
+  "example": {
+   "setup": "Entry: EBITDA $100mm at 10x (EV $1,000mm), debt $500mm. Exit: EBITDA $150mm at 12x (EV $1,800mm), debt $300mm.",
+   "steps": [
+    "Entry equity $500mm; exit equity 1,800 - 300 = $1,500mm.",
+    "Gain = $1,000mm.",
+    "EBITDA growth: 50 x 10 = $500mm. Multiple expansion: 2 x 150 = $300mm. Debt paydown: $200mm."
+   ],
+   "answer": "Roughly half of the gain is EBITDA growth, 30% multiple expansion and 20% deleveraging."
+  },
+  "questions": [
+   "What are the three sources of LBO returns?",
+   "What makes a good LBO candidate?",
+   "Which return lever is least dependable?"
+  ],
+  "mistakes": [
+   "Relying on multiple expansion to hit returns.",
+   "Ignoring cyclicality when using high leverage.",
+   "Forgetting that high capex reduces debt paydown."
+  ],
+  "reading": [
+   {
+    "title": "Mergers & Inquisitions: LBO modeling test",
+    "url": "https://mergersandinquisitions.com/lbo-modeling-test/"
+   },
+   {
+    "title": "Macabacus: LBO analysis",
+    "url": "https://macabacus.com/valuation/lbo-overview"
+   },
+   {
+    "title": "Wall Street Prep: Short-form LBO model",
+    "url": "https://www.wallstreetprep.com/knowledge/lbo-model/"
+   }
+  ],
+  "check": [
+   {
+    "q": "The least controllable lever is:",
+    "options": [
+     "EBITDA growth",
+     "Multiple expansion",
+     "Debt paydown"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "A good LBO candidate has:",
+    "options": [
+     "Volatile cash flows",
+     "Stable cash flows and low capex",
+     "Heavy losses"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Debt paydown boosts equity value by:",
+    "options": [
+     "Reducing net debt",
+     "Raising EV",
+     "Cutting taxes"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

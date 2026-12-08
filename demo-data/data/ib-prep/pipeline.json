@@ -1,0 +1,52 @@
+{
+ "items": [
+  {
+   "id": "p1",
+   "firm": "Northwind Capital Partners",
+   "program": "Summer Analyst, M&A",
+   "stage": "Networking",
+   "dates": {},
+   "added": "@-20d"
+  },
+  {
+   "id": "p2",
+   "firm": "Harbor Ridge Securities",
+   "program": "Summer Analyst, Leveraged Finance",
+   "stage": "Applied",
+   "dates": {
+    "applied": "@-6d",
+    "deadline": "@+5d"
+   },
+   "added": "@-20d"
+  },
+  {
+   "id": "p3",
+   "firm": "Summit Lane & Co.",
+   "program": "Summer Analyst, Coverage",
+   "stage": "Researching",
+   "dates": {
+    "deadline": "@+21d"
+   },
+   "added": "@-20d"
+  },
+  {
+   "id": "p4",
+   "firm": "Fairmont Peak Advisors",
+   "program": "Spring Insight Program",
+   "stage": "Interviewing",
+   "dates": {
+    "applied": "@-18d",
+    "interview": "@+4d"
+   },
+   "added": "@-20d"
+  },
+  {
+   "id": "p5",
+   "firm": "Cedar Point Bancorp",
+   "program": "Summer Analyst, Capital Markets",
+   "stage": "Networking",
+   "dates": {},
+   "added": "@-20d"
+  }
+ ]
+}

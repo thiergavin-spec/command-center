@@ -1,0 +1,127 @@
+{
+ "recent-deals": {
+  "core": "Interviewers want to see that you follow the business: you can describe a real recent deal, why it happened, how it was priced and financed, and what you think. You need 2-3 deals you can discuss in depth, ideally in a sector you care about.",
+  "model": "Use a fixed template so you never ramble: who bought whom, headline price and premium, multiples, strategic rationale, financing, advisors if known, risks (regulatory, integration), and your view on whether it works.",
+  "example": {
+   "setup": "Pick one announced deal from the last 90 days and fill in the template.",
+   "steps": [
+    "Identify the press release or 8-K for the deal terms.",
+    "Compute the implied EV and EV/EBITDA from the disclosed price and financials.",
+    "Write two sentences on the rationale and two on the risks.",
+    "Rehearse it out loud in under 60 seconds."
+   ],
+   "answer": "You now have a prepared deal answer with real numbers."
+  },
+  "questions": [
+   "Tell me about a recent deal you have been following.",
+   "Why did the buyer do it, and do you think it was a good price?",
+   "What are the risks to closing?"
+  ],
+  "mistakes": [
+   "Naming a deal you cannot discuss beyond the headline.",
+   "Quoting numbers you did not verify.",
+   "Having no opinion."
+  ],
+  "reading": [
+   {
+    "title": "Mergers & Inquisitions: IB interview questions and answers",
+    "url": "https://mergersandinquisitions.com/investment-banking-interview-questions-and-answers/"
+   },
+   {
+    "title": "Breaking Into Wall Street: Valuation tutorials",
+    "url": "https://breakingintowallstreet.com/kb/valuation/"
+   }
+  ],
+  "check": [
+   {
+    "q": "A strong deal answer includes:",
+    "options": [
+     "Rationale, price, financing and risks",
+     "Only the buyer's name",
+     "Stock price today"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A reliable source for deal terms is:",
+    "options": [
+     "The company press release or filing",
+     "A rumor",
+     "A guess"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "You should be able to give your view:",
+    "options": [
+     "True",
+     "False",
+     "Only if asked twice"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "market-awareness": {
+  "core": "Market awareness means you can talk about where markets are, why, and what drives them: rates, inflation, earnings, credit conditions and M&A and IPO activity. You should know the key levels and the direction of travel without notes.",
+  "model": "Think of markets in a few layers: equities, rates, credit, commodities, FX and deal markets. For each, know the level, the recent move and the main driver.",
+  "example": {
+   "setup": "The 10-year Treasury yield has risen 50 basis points in a month.",
+   "steps": [
+    "Higher discount rates lower DCF valuations and equity multiples, especially for long-duration growth stocks.",
+    "Higher financing costs make LBOs and leveraged deals harder, reducing M&A volumes.",
+    "Banks' fee pools in capital markets can shrink while lending margins may improve."
+   ],
+   "answer": "Rising yields pressure valuations and deal activity."
+  },
+  "questions": [
+   "What is the market doing today and why?",
+   "How do rising interest rates affect valuations and M&A?",
+   "What does an inverted yield curve signal?"
+  ],
+  "mistakes": [
+   "Quoting levels you did not check this morning.",
+   "Giving a list of facts without a causal story.",
+   "Not knowing the Fed's current policy rate."
+  ],
+  "reading": [
+   {
+    "title": "Mergers & Inquisitions: IB interview questions and answers",
+    "url": "https://mergersandinquisitions.com/investment-banking-interview-questions-and-answers/"
+   },
+   {
+    "title": "Mergers & Inquisitions: IB recruitment guide",
+    "url": "https://mergersandinquisitions.com/investment-banking/recruitment/"
+   }
+  ],
+  "check": [
+   {
+    "q": "Higher interest rates generally:",
+    "options": [
+     "Lower valuations",
+     "Raise valuations",
+     "Do nothing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "An inverted yield curve means:",
+    "options": [
+     "Short-term yields exceed long-term yields",
+     "Long-term yields exceed short-term",
+     "Flat rates"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Higher rates tend to make LBOs:",
+    "options": [
+     "Harder",
+     "Easier",
+     "Unaffected"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}
